@@ -1,52 +1,36 @@
 {
-  "generated_at": "2026-11-29T10:24:00.233Z",
+  "generated_at": "2026-11-29T11:03:58.108Z",
   "collected": 140,
-  "published": 2,
+  "published": 1,
   "items": [
     {
       "source": "hackernews",
-      "title": "Get a Cable Modem Go to Jail",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "published_at": "2026-11-29T08:37:49Z",
+      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+      "url": "https://akkartik.name/post/straumli",
+      "published_at": "2026-11-26T06:08:18Z",
       "category": "other",
-      "summary": "讲述有线调制解调器相关法律风险与入狱案例。",
+      "summary": "回顾Vernor Vinge 1992年作品及相关技术思想。",
       "keywords": [
-        "Cable Modem",
-        "法律风险",
-        "电信",
-        "案例"
-      ],
-      "value_score": 50,
-      "application_suggestion": "用于电信设备合规、安全研究边界与法律风险警示。"
-    },
-    {
-      "source": "hackernews",
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "published_at": "2026-11-29T08:41:43Z",
-      "category": "other",
-      "summary": "科学家遭 ICE 逮捕引发科研界对移民执法风险的担忧。",
-      "keywords": [
-        "ICE",
-        "科研人员",
-        "移民执法",
-        "学术界"
+        "Vernor Vinge",
+        "科幻",
+        "技术思想",
+        "1992"
       ],
       "value_score": 45,
-      "application_suggestion": "供科研机构做合规审查、人员风险预警与政策跟踪。"
+      "application_suggestion": "用于科幻与技术趋势研讨、AI安全思想溯源。"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 2,
+    "published": 1,
     "analyzed_ok": 140,
     "pending": 0,
     "source_distribution": {
-      "hackernews": 2
+      "hackernews": 1
     },
     "category_distribution": {
-      "other": 2
+      "other": 1
     },
     "collected_source_distribution": {
       "arxiv": 30,
@@ -58,10 +42,10 @@
     "collected_category_distribution": {
       "paper": 34,
       "model": 31,
-      "product": 28,
+      "product": 26,
       "tool": 18,
-      "other": 15,
-      "framework": 11,
+      "other": 16,
+      "framework": 12,
       "industry": 3
     }
   },
@@ -138,8 +122,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-11-29T10:24:00.233Z",
-    "last_run_at": "2026-11-29T10:21:21.622Z",
+    "generated_at": "2026-11-29T11:03:58.108Z",
+    "last_run_at": "2026-11-29T11:01:20.365Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -177,41 +161,25 @@
   "history": [
     {
       "date": "2026-11-29",
-      "generated_at": "2026-11-29T10:24:00.233Z",
+      "generated_at": "2026-11-29T11:03:58.108Z",
       "total": 140,
-      "published": 2,
+      "published": 1,
       "items": [
         {
           "source": "hackernews",
-          "title": "Get a Cable Modem Go to Jail",
-          "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-          "published_at": "2026-11-29T08:37:49Z",
+          "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+          "url": "https://akkartik.name/post/straumli",
+          "published_at": "2026-11-26T06:08:18Z",
           "category": "other",
-          "summary": "讲述有线调制解调器相关法律风险与入狱案例。",
+          "summary": "回顾Vernor Vinge 1992年作品及相关技术思想。",
           "keywords": [
-            "Cable Modem",
-            "法律风险",
-            "电信",
-            "案例"
-          ],
-          "value_score": 50,
-          "application_suggestion": "用于电信设备合规、安全研究边界与法律风险警示。"
-        },
-        {
-          "source": "hackernews",
-          "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-          "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-          "published_at": "2026-11-29T08:41:43Z",
-          "category": "other",
-          "summary": "科学家遭 ICE 逮捕引发科研界对移民执法风险的担忧。",
-          "keywords": [
-            "ICE",
-            "科研人员",
-            "移民执法",
-            "学术界"
+            "Vernor Vinge",
+            "科幻",
+            "技术思想",
+            "1992"
           ],
           "value_score": 45,
-          "application_suggestion": "供科研机构做合规审查、人员风险预警与政策跟踪。"
+          "application_suggestion": "用于科幻与技术趋势研讨、AI安全思想溯源。"
         }
       ]
     }
