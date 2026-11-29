@@ -1,0 +1,820 @@
+{
+  "generated_at": "2026-11-29T07:55:32.830Z",
+  "collected": 120,
+  "published": 50,
+  "items": [
+    {
+      "source": "github",
+      "title": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "published_at": "2026-11-28T22:10:12Z",
+      "category": "framework",
+      "summary": "Hugging Face模型定义框架，支持文本、视觉、音频和多模态模型的训练与推理。",
+      "keywords": [
+        "model framework",
+        "multimodal",
+        "training",
+        "inference",
+        "Hugging Face"
+      ],
+      "value_score": 98,
+      "application_suggestion": "统一加载、微调与部署多模态预训练模型。"
+    },
+    {
+      "source": "huggingface",
+      "title": "Qwen/Qwen3.8-27B",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "published_at": "2026-08-05T08:22:59.000Z",
+      "category": "model",
+      "summary": "通义千问Qwen3.8-27B多模态模型，下载量与社区热度极高。",
+      "keywords": [
+        "Qwen3.8-27B",
+        "多模态",
+        "图文理解",
+        "通义千问"
+      ],
+      "value_score": 96,
+      "application_suggestion": "企业多模态助手、文档理解、视觉问答。"
+    },
+    {
+      "source": "github",
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "published_at": "2026-11-29T04:18:31Z",
+      "category": "tool",
+      "summary": "本地运行和管理Inkling、Kimi、GLM、DeepSeek、Qwen等大模型的工具。",
+      "keywords": [
+        "local LLM",
+        "model runtime",
+        "inference",
+        "DeepSeek",
+        "Qwen"
+      ],
+      "value_score": 95,
+      "application_suggestion": "本地私有化部署与快速试验多种大模型。"
+    },
+    {
+      "source": "github",
+      "title": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "published_at": "2026-11-29T04:18:03Z",
+      "category": "framework",
+      "summary": "高吞吐、内存高效的LLM推理与服务引擎，支持大模型部署和批量推理。",
+      "keywords": [
+        "LLM推理",
+        "推理服务",
+        "高吞吐",
+        "vLLM"
+      ],
+      "value_score": 95,
+      "application_suggestion": "用于大模型API服务部署、私有化推理加速与批处理。"
+    },
+    {
+      "source": "huggingface",
+      "title": "facebook/sam3",
+      "url": "https://huggingface.co/facebook/sam3",
+      "published_at": "2025-11-07T05:17:48.000Z",
+      "category": "model",
+      "summary": "Meta 发布 SAM3 掩码生成模型，下载和点赞极高，图像分割能力强。",
+      "keywords": [
+        "SAM3",
+        "图像分割",
+        "掩码生成",
+        "Meta"
+      ],
+      "value_score": 95,
+      "application_suggestion": "自动标注、抠图、医学与遥感图像分割。"
+    },
+    {
+      "source": "github",
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "published_at": "2026-11-29T07:42:22Z",
+      "category": "framework",
+      "summary": "可视化构建智能体工作流与RAG管线，支持多模型、多工具及多种部署。",
+      "keywords": [
+        "Agentic workflow",
+        "RAG",
+        "LLMOps",
+        "self-hosted"
+      ],
+      "value_score": 94,
+      "application_suggestion": "企业快速搭建RAG应用和代理工作流并上线。"
+    },
+    {
+      "source": "github",
+      "title": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "published_at": "2026-11-28T04:47:43Z",
+      "category": "tool",
+      "summary": "开源Python库与云服务，让AI智能体操控浏览器完成网页自动化任务。",
+      "keywords": [
+        "浏览器智能体",
+        "Web自动化",
+        "Python库",
+        "云端Agent"
+      ],
+      "value_score": 92,
+      "application_suggestion": "用于网页操作自动化、数据采集与业务流程代理。"
+    },
+    {
+      "source": "github",
+      "title": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "published_at": "2026-11-29T07:11:55Z",
+      "category": "framework",
+      "summary": "字节开源的长程SuperAgent框架，支持研究、编码与多工具协作。",
+      "keywords": [
+        "SuperAgent",
+        "多智能体",
+        "沙箱",
+        "字节跳动"
+      ],
+      "value_score": 92,
+      "application_suggestion": "用于构建小时级复杂任务自动研究与开发流程。"
+    },
+    {
+      "source": "huggingface",
+      "title": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "published_at": "2026-07-23T07:55:24.000Z",
+      "category": "model",
+      "summary": "Lightricks 图生视频模型 LTX-2.5，下载与点赞极高，视频生成热度突出。",
+      "keywords": [
+        "图生视频",
+        "LTX-2.5",
+        "视频生成",
+        "多模态"
+      ],
+      "value_score": 92,
+      "application_suggestion": "短视频创作、广告素材与影视预演。"
+    },
+    {
+      "source": "huggingface",
+      "title": "facebook/sam-3d-body-dinov3",
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+      "published_at": "2025-11-17T18:44:24.000Z",
+      "category": "model",
+      "summary": "Meta SAM 3D Body结合DINOv3，面向人体三维建模与分割。",
+      "keywords": [
+        "SAM",
+        "3D人体",
+        "DINOv3",
+        "分割"
+      ],
+      "value_score": 91,
+      "application_suggestion": "虚拟人、动作捕捉、健身姿态分析。"
+    },
+    {
+      "source": "github",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "published_at": "2026-11-28T13:04:53Z",
+      "category": "tool",
+      "summary": "统一API搜索、抓取并接入550+数据源，为代理提供知识基础设施。",
+      "keywords": [
+        "web scraping",
+        "search API",
+        "knowledge infrastructure",
+        "data providers"
+      ],
+      "value_score": 90,
+      "application_suggestion": "为RAG和智能体接入实时网页与多源数据。"
+    },
+    {
+      "source": "github",
+      "title": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "published_at": "2026-11-27T16:00:01Z",
+      "category": "product",
+      "summary": "支持Ollama和OpenAI API等后端的用户友好AI交互界面。",
+      "keywords": [
+        "AI interface",
+        "Ollama",
+        "OpenAI API",
+        "self-hosted"
+      ],
+      "value_score": 90,
+      "application_suggestion": "为团队提供私有化大模型聊天与管理工作台。"
+    },
+    {
+      "source": "github",
+      "title": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "published_at": "2026-11-28T22:37:30Z",
+      "category": "framework",
+      "summary": "面向智能体应用开发的工程平台与框架，支持工具调用、编排和LLM应用构建。",
+      "keywords": [
+        "Agent",
+        "LLM",
+        "开发框架",
+        "LangChain"
+      ],
+      "value_score": 90,
+      "application_suggestion": "用于企业智能体编排、RAG与工具调用应用开发。"
+    },
+    {
+      "source": "github",
+      "title": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "published_at": "2026-11-29T00:38:36Z",
+      "category": "framework",
+      "summary": "开源AI驱动软件开发智能体平台，支持自动化编码与任务执行。",
+      "keywords": [
+        "AI Agent",
+        "软件开发",
+        "自动化编码",
+        "OpenHands"
+      ],
+      "value_score": 90,
+      "application_suggestion": "用于搭建企业级自动编码、测试与运维智能体。"
+    },
+    {
+      "source": "github",
+      "title": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "published_at": "2026-11-29T05:21:52Z",
+      "category": "tool",
+      "summary": "在送入LLM前压缩工具输出、日志与RAG片段，显著降低token。",
+      "keywords": [
+        "上下文压缩",
+        "Token优化",
+        "MCP",
+        "RAG"
+      ],
+      "value_score": 90,
+      "application_suggestion": "接入Agent和RAG管线，降低上下文成本与延迟。"
+    },
+    {
+      "source": "github",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "published_at": "2026-11-29T07:52:54Z",
+      "category": "framework",
+      "summary": "开源自主AI代理平台，提供工具让用户构建和运行可访问的AI应用。",
+      "keywords": [
+        "autonomous agent",
+        "AI platform",
+        "open source",
+        "Python"
+      ],
+      "value_score": 88,
+      "application_suggestion": "快速搭建自动化任务与自主代理原型。"
+    },
+    {
+      "source": "github",
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "published_at": "2026-11-28T20:36:44Z",
+      "category": "tool",
+      "summary": "将代码库、文档、SQL、配置和PDF转为可查询知识图谱的本地智能体技能，AST解析且无向量库。",
+      "keywords": [
+        "知识图谱",
+        "代码解析",
+        "AST",
+        "Claude Code"
+      ],
+      "value_score": 88,
+      "application_suggestion": "用于代码库理解、架构审计与跨文档检索。"
+    },
+    {
+      "source": "github",
+      "title": "rasbt/LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "published_at": "2026-11-26T15:25:17Z",
+      "category": "other",
+      "summary": "从零用PyTorch逐步实现类ChatGPT大模型的教学项目与代码实践。",
+      "keywords": [
+        "LLM",
+        "PyTorch",
+        "从零实现",
+        "教程"
+      ],
+      "value_score": 88,
+      "application_suggestion": "用于大模型原理教学、团队培训与实验复现。"
+    },
+    {
+      "source": "github",
+      "title": "rtk-ai/rtk",
+      "url": "https://github.com/rtk-ai/rtk",
+      "published_at": "2026-11-29T02:05:18Z",
+      "category": "tool",
+      "summary": "Rust单文件CLI代理，可减少常见开发命令的LLM token消耗60-90%。",
+      "keywords": [
+        "Token优化",
+        "CLI代理",
+        "Rust",
+        "开发者工具"
+      ],
+      "value_score": 88,
+      "application_suggestion": "接入编码代理与终端工具，降低API成本。"
+    },
+    {
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "published_at": "2026-11-17T00:26:57.000Z",
+      "category": "model",
+      "summary": "Thinking Machines 多模态图文理解模型 Inkling-2-Mini，热度与下载量高。",
+      "keywords": [
+        "多模态",
+        "图文理解",
+        "Inkling-2-Mini",
+        "高热度"
+      ],
+      "value_score": 88,
+      "application_suggestion": "图文问答、文档理解与视觉助手。"
+    },
+    {
+      "source": "huggingface",
+      "title": "apple/DepthPro2",
+      "url": "https://huggingface.co/apple/DepthPro2",
+      "published_at": "2026-11-03T16:55:03.000Z",
+      "category": "model",
+      "summary": "苹果DepthPro2深度估计模型，支持图像深度预测，社区关注度高。",
+      "keywords": [
+        "DepthPro2",
+        "深度估计",
+        "Apple",
+        "单目深度"
+      ],
+      "value_score": 88,
+      "application_suggestion": "3D重建、AR/VR、自动驾驶感知。"
+    },
+    {
+      "source": "huggingface",
+      "title": "black-forest-labs/flux-3-image-klein-comfy",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+      "published_at": "2026-10-14T12:00:13.000Z",
+      "category": "model",
+      "summary": "Black Forest Labs 的 Flux 3 Klein Comfy 图生图模型，下载量和点赞极高。",
+      "keywords": [
+        "FLUX.3",
+        "图生图",
+        "ComfyUI",
+        "图像编辑"
+      ],
+      "value_score": 88,
+      "application_suggestion": "电商修图、创意图像编辑与 ComfyUI 工作流集成。"
+    },
+    {
+      "source": "github",
+      "title": "unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "published_at": "2026-11-23T06:00:27Z",
+      "category": "tool",
+      "summary": "面向AI智能体的开源网页抓取与搜索API，可自托管或云服务。",
+      "keywords": [
+        "网页抓取",
+        "RAG",
+        "API",
+        "Crawl4AI"
+      ],
+      "value_score": 87,
+      "application_suggestion": "为RAG和Agent提供网页数据采集与搜索能力。"
+    },
+    {
+      "source": "hackernews",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "published_at": "2026-11-29T06:58:25Z",
+      "category": "paper",
+      "summary": "论文讨论FP64、INT8与FP4/6/8在AI计算中的适用场景及精度效率取舍。",
+      "keywords": [
+        "FP64",
+        "INT8",
+        "FP4",
+        "AI计算",
+        "精度权衡"
+      ],
+      "value_score": 86,
+      "application_suggestion": "辅助AI硬件与模型量化精度策略制定。"
+    },
+    {
+      "source": "github",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "published_at": "2026-11-23T04:55:48Z",
+      "category": "tool",
+      "summary": "面向Claude Code等编码代理的驾驭层优化系统，涵盖技能、记忆与安全。",
+      "keywords": [
+        "agent harness",
+        "Claude Code",
+        "memory",
+        "security",
+        "coding agent"
+      ],
+      "value_score": 86,
+      "application_suggestion": "优化团队编码代理的记忆、技能与安全策略。"
+    },
+    {
+      "source": "github",
+      "title": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "published_at": "2026-11-25T07:27:54Z",
+      "category": "framework",
+      "summary": "面向金融研究与交易的多智能体框架，探索智能体在金融分析中的应用。",
+      "keywords": [
+        "金融智能体",
+        "多智能体",
+        "量化交易",
+        "研究框架"
+      ],
+      "value_score": 86,
+      "application_suggestion": "用于金融研报分析、策略回测与交易决策辅助。"
+    },
+    {
+      "source": "github",
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "published_at": "2026-11-28T17:02:58Z",
+      "category": "tool",
+      "summary": "将想法、方案或代码库生成交互图与单页答案的智能体技能，支持架构诊断。",
+      "keywords": [
+        "架构图",
+        "可视化",
+        "Agent Skill",
+        "代码理解"
+      ],
+      "value_score": 86,
+      "application_suggestion": "用于架构评审、PR讲解、方案汇报与知识可视化。"
+    },
+    {
+      "source": "github",
+      "title": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "published_at": "2026-11-29T00:04:00Z",
+      "category": "tool",
+      "summary": "根据主题或关键词，一键自动生成高清短视频的AI自动化工作流。",
+      "keywords": [
+        "短视频生成",
+        "自动化",
+        "AI工作流",
+        "AIGC"
+      ],
+      "value_score": 85,
+      "application_suggestion": "用于批量短视频内容生产与营销素材生成。"
+    },
+    {
+      "source": "arxiv",
+      "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
+      "url": "https://arxiv.org/abs/2611.34875v1",
+      "published_at": "2026-11-25T18:37:06Z",
+      "category": "paper",
+      "summary": "提出Delta Residue Attribution追踪编码智能体补丁中不必要编辑，实证分析过度编辑来源。",
+      "keywords": [
+        "coding agents",
+        "over-editing",
+        "patch attribution",
+        "empirical study",
+        "repository-level"
+      ],
+      "value_score": 85,
+      "application_suggestion": "用于代码智能体补丁精简、评测与训练反馈，减少无关修改。"
+    },
+    {
+      "source": "arxiv",
+      "title": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
+      "url": "https://arxiv.org/abs/2611.34862v1",
+      "published_at": "2026-11-25T18:29:36Z",
+      "category": "paper",
+      "summary": "首个基于9个BOP数据集的单目3D/2D目标指代基准，含VLM生成并人工校验指代表达和6DoF真值。",
+      "keywords": [
+        "单目3D定位",
+        "目标指代",
+        "VLM评测",
+        "BOP数据集",
+        "6DoF位姿"
+      ],
+      "value_score": 85,
+      "application_suggestion": "用于机器人抓取、工业质检中的开放词汇3D目标定位评测与选型。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "published_at": "2026-11-29T04:52:21Z",
+      "category": "tool",
+      "summary": "开源RK3588 QEMU模拟器，可直接运行未修改的Armbian镜像，便于开发测试。",
+      "keywords": [
+        "RK3588",
+        "QEMU",
+        "Armbian",
+        "模拟器",
+        "ARM"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于ARM开发板仿真、CI与系统调试。"
+    },
+    {
+      "source": "github",
+      "title": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "published_at": "2026-11-29T07:27:28Z",
+      "category": "product",
+      "summary": "用于工作场景中管理AI智能体的开源应用平台，支持任务与协作管理。",
+      "keywords": [
+        "Agent管理",
+        "工作流",
+        "开源应用",
+        "团队协作"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于团队智能体任务分配、监控与协作管理。"
+    },
+    {
+      "source": "github",
+      "title": "shareAI-lab/learn-claude-code",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "published_at": "2026-11-15T13:41:46Z",
+      "category": "framework",
+      "summary": "用Bash从零实现的迷你Claude Code式Agent Harness教学项目。",
+      "keywords": [
+        "Agent Harness",
+        "Bash",
+        "Claude Code",
+        "教学"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于学习Agent执行框架并快速原型验证。"
+    },
+    {
+      "source": "huggingface",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "published_at": "2026-11-20T13:09:48.000Z",
+      "category": "model",
+      "summary": "Unsloth 发布 Inkling-2-Mini 的 GGUF 量化版，下载量极高，便于本地多模态部署。",
+      "keywords": [
+        "GGUF",
+        "量化",
+        "本地部署",
+        "多模态"
+      ],
+      "value_score": 84,
+      "application_suggestion": "本地图文推理与边缘设备多模态部署。"
+    },
+    {
+      "source": "huggingface",
+      "title": "sand-ai/MAGI-2-preview",
+      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+      "published_at": "2026-08-03T12:34:20.000Z",
+      "category": "model",
+      "summary": "MAGI-2预览版图文生成视频模型，支持视频内容创作。",
+      "keywords": [
+        "MAGI-2",
+        "文生视频",
+        "多模态",
+        "视频生成"
+      ],
+      "value_score": 84,
+      "application_suggestion": "短视频生成、广告创意、影视预演。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering",
+      "url": "https://arxiv.org/abs/2611.34841v1",
+      "published_at": "2026-11-25T18:19:02Z",
+      "category": "paper",
+      "summary": "提出知识库梯度下降与自结构化学习，用问答指导可编辑图模式或链接文档知识库的结构构建。",
+      "keywords": [
+        "知识库构建",
+        "自结构化学习",
+        "问答",
+        "图模式",
+        "检索增强"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于企业知识库自动结构化、RAG问答系统知识组织优化。"
+    },
+    {
+      "source": "arxiv",
+      "title": "TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination",
+      "url": "https://arxiv.org/abs/2611.34762v1",
+      "published_at": "2026-11-25T17:30:37Z",
+      "category": "paper",
+      "summary": "研究智能体使用外部记忆时的使用期幻觉，用激活引导与知识编辑缓解。",
+      "keywords": [
+        "记忆幻觉",
+        "激活引导",
+        "知识编辑",
+        "LLM智能体"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于智能体长期记忆系统，减少记忆忽略与错用。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "url": "https://arxiv.org/abs/2611.34813v1",
+      "published_at": "2026-11-25T18:01:22Z",
+      "category": "paper",
+      "summary": "比较编码智能体与视频生成模型的视觉推理，发现用代码求解视觉任务比原生视频生成更可靠。",
+      "keywords": [
+        "编码智能体",
+        "视觉推理",
+        "视频模型",
+        "代码求解",
+        "基准比较"
+      ],
+      "value_score": 83,
+      "application_suggestion": "用于需要可解释视觉推理的图表理解、视觉问答与自动化分析。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "published_at": "2026-11-29T05:43:28Z",
+      "category": "paper",
+      "summary": "介绍Posit算术如何以可变精度挑战传统浮点，在数值计算中兼顾精度与能效。",
+      "keywords": [
+        "Posit",
+        "浮点运算",
+        "数值计算",
+        "能效"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于边缘AI与高精度低功耗数值库研发。"
+    },
+    {
+      "source": "github",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "published_at": "2026-11-29T07:50:01Z",
+      "category": "framework",
+      "summary": "可随使用成长的自改进AI代理，强调个性化与持续学习。",
+      "keywords": [
+        "agent",
+        "self-improving",
+        "personalization",
+        "Python"
+      ],
+      "value_score": 82,
+      "application_suggestion": "搭建可持续学习成长的个人或团队助理代理。"
+    },
+    {
+      "source": "github",
+      "title": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "published_at": "2026-11-29T07:20:38Z",
+      "category": "tool",
+      "summary": "面向编码智能体的省Token技能与本地代理，压缩输出且保留原文可恢复能力。",
+      "keywords": [
+        "Token优化",
+        "编码智能体",
+        "本地代理",
+        "输出压缩"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于降低Agent调用成本并提升长上下文处理效率。"
+    },
+    {
+      "source": "github",
+      "title": "datawhalechina/hello-agents",
+      "url": "https://github.com/datawhalechina/hello-agents",
+      "published_at": "2026-11-13T12:20:01Z",
+      "category": "other",
+      "summary": "从零构建智能体的原理与实践开源教程，适合入门学习。",
+      "keywords": [
+        "智能体",
+        "教程",
+        "Datawhale",
+        "实践"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于团队智能体入门培训与实验课程。"
+    },
+    {
+      "source": "huggingface",
+      "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "published_at": "2026-09-24T21:13:25.000Z",
+      "category": "model",
+      "summary": "NVIDIA 30B MoE 文生图模型 Nemotron-Labs-Image，参数规模大。",
+      "keywords": [
+        "文生图",
+        "NVIDIA",
+        "MoE",
+        "30B"
+      ],
+      "value_score": 82,
+      "application_suggestion": "高质量图像生成与企业级视觉内容创作。"
+    },
+    {
+      "source": "huggingface",
+      "title": "baidu/ERNIE-5.5-Flash-Preview",
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "published_at": "2026-11-23T09:00:29.000Z",
+      "category": "model",
+      "summary": "百度ERNIE-5.5-Flash预览版文本生成模型，轻量高效。",
+      "keywords": [
+        "ERNIE-5.5",
+        "文本生成",
+        "百度",
+        "大模型"
+      ],
+      "value_score": 82,
+      "application_suggestion": "智能客服、内容生成、知识问答。"
+    },
+    {
+      "source": "arxiv",
+      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+      "url": "https://arxiv.org/abs/2611.34920v1",
+      "published_at": "2026-11-25T18:58:42Z",
+      "category": "paper",
+      "summary": "提出μ-Bench闭环全双工多用户语音交互基准，评估共享空间中多用户任务完成能力。",
+      "keywords": [
+        "μ-Bench",
+        "voice agents",
+        "multi-user",
+        "benchmark",
+        "full-duplex"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于智能音箱、车载语音等多用户权限与协作能力评测。"
+    },
+    {
+      "source": "arxiv",
+      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+      "url": "https://arxiv.org/abs/2611.34852v1",
+      "published_at": "2026-11-25T18:25:30Z",
+      "category": "paper",
+      "summary": "面向专业深度研究智能体的知识中心基准，以结构化知识覆盖与探索深度为核心评估报告质量。",
+      "keywords": [
+        "深度研究智能体",
+        "知识覆盖",
+        "基准评测",
+        "报告生成",
+        "知识树"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于评估和优化企业研究、咨询报告生成智能体的知识覆盖能力。"
+    },
+    {
+      "source": "arxiv",
+      "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
+      "url": "https://arxiv.org/abs/2611.34777v1",
+      "published_at": "2026-11-25T17:38:00Z",
+      "category": "paper",
+      "summary": "针对长程智能体强化学习全失败组问题，用失败轨迹在线构造局部训练目标。",
+      "keywords": [
+        "强化学习",
+        "长程智能体",
+        "稀疏奖励",
+        "SPLICE"
+      ],
+      "value_score": 82,
+      "application_suggestion": "集成到智能体强化学习训练流程，缓解稀疏奖励。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2611.34756v1",
+      "published_at": "2026-11-25T17:27:31Z",
+      "category": "paper",
+      "summary": "针对长程智能体在线蒸馏成本高，提出覆盖采集与证据回放的高效蒸馏方法。",
+      "keywords": [
+        "在线蒸馏",
+        "前缀回放",
+        "长程智能体",
+        "高效训练"
+      ],
+      "value_score": 81,
+      "application_suggestion": "用于智能体策略蒸馏，降低长尾环境 rollout 成本。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "published_at": "2026-11-28T10:37:40Z",
+      "category": "paper",
+      "summary": "初步研究任务框架如何影响Claude Code行为，涉及提示词对AI编程工具的影响。",
+      "keywords": [
+        "Claude Code",
+        "任务框架",
+        "提示词",
+        "AI编程",
+        "行为研究"
+      ],
+      "value_score": 80,
+      "application_suggestion": "优化AI编程提示词与任务描述规范，测试可靠性和安全性。"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Rise of Low Precision Floating Point",
+      "url": "https://arxiv.org/abs/2611.00301",
+      "published_at": "2026-11-25T00:17:54Z",
+      "category": "paper",
+      "summary": "综述低精度浮点发展，分析FP8/FP4等在AI计算中的精度与效率权衡。",
+      "keywords": [
+        "低精度浮点",
+        "FP8",
+        "AI计算",
+        "数值格式"
+      ],
+      "value_score": 80,
+      "application_suggestion": "指导AI芯片与推理框架的精度选型。"
+    }
+  ],
+  "note": "Public sources only. Summaries are AI-generated from public titles/snippets; see each item link for the original source."
+}
