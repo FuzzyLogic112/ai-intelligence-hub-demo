@@ -1,23 +1,24 @@
 {
-  "generated_at": "2026-11-29T11:03:58.108Z",
+  "generated_at": "2026-11-29T11:42:56.238Z",
   "collected": 140,
   "published": 1,
   "items": [
     {
       "source": "hackernews",
-      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-      "url": "https://akkartik.name/post/straumli",
-      "published_at": "2026-11-26T06:08:18Z",
-      "category": "other",
-      "summary": "回顾Vernor Vinge 1992年作品及相关技术思想。",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "published_at": "2026-11-29T10:46:31Z",
+      "category": "product",
+      "summary": "报告 Antigravity ACP 自定义代理消耗4倍配额的问题",
       "keywords": [
-        "Vernor Vinge",
-        "科幻",
-        "技术思想",
-        "1992"
+        "Google Antigravity",
+        "ACP",
+        "配额",
+        "自定义代理",
+        "CLI"
       ],
-      "value_score": 45,
-      "application_suggestion": "用于科幻与技术趋势研讨、AI安全思想溯源。"
+      "value_score": 55,
+      "application_suggestion": "用于AI编码代理成本监控与配额策略优化"
     }
   ],
   "stats": {
@@ -30,7 +31,7 @@
       "hackernews": 1
     },
     "category_distribution": {
-      "other": 1
+      "product": 1
     },
     "collected_source_distribution": {
       "arxiv": 30,
@@ -40,13 +41,13 @@
       "shopify-allbirds": 20
     },
     "collected_category_distribution": {
-      "paper": 34,
-      "model": 31,
-      "product": 26,
-      "tool": 18,
+      "paper": 33,
+      "model": 30,
+      "product": 27,
+      "tool": 17,
       "other": 16,
-      "framework": 12,
-      "industry": 3
+      "framework": 13,
+      "industry": 4
     }
   },
   "sources": [
@@ -122,8 +123,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-11-29T11:03:58.108Z",
-    "last_run_at": "2026-11-29T11:01:20.365Z",
+    "generated_at": "2026-11-29T11:42:56.238Z",
+    "last_run_at": "2026-11-29T11:40:13.591Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -161,25 +162,26 @@
   "history": [
     {
       "date": "2026-11-29",
-      "generated_at": "2026-11-29T11:03:58.108Z",
+      "generated_at": "2026-11-29T11:42:56.238Z",
       "total": 140,
       "published": 1,
       "items": [
         {
           "source": "hackernews",
-          "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-          "url": "https://akkartik.name/post/straumli",
-          "published_at": "2026-11-26T06:08:18Z",
-          "category": "other",
-          "summary": "回顾Vernor Vinge 1992年作品及相关技术思想。",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "published_at": "2026-11-29T10:46:31Z",
+          "category": "product",
+          "summary": "报告 Antigravity ACP 自定义代理消耗4倍配额的问题",
           "keywords": [
-            "Vernor Vinge",
-            "科幻",
-            "技术思想",
-            "1992"
+            "Google Antigravity",
+            "ACP",
+            "配额",
+            "自定义代理",
+            "CLI"
           ],
-          "value_score": 45,
-          "application_suggestion": "用于科幻与技术趋势研讨、AI安全思想溯源。"
+          "value_score": 55,
+          "application_suggestion": "用于AI编码代理成本监控与配额策略优化"
         }
       ]
     }
