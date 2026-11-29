@@ -1,395 +1,376 @@
 {
-  "generated_at": "2026-11-29T09:50:21.890Z",
+  "generated_at": "2026-11-29T10:02:53.697Z",
   "collected": 140,
-  "published": 21,
+  "published": 20,
   "items": [
     {
-      "source": "github-ecommerce",
-      "title": "medusajs/medusa",
-      "url": "https://github.com/medusajs/medusa",
-      "published_at": "2026-11-28T19:14:28Z",
-      "category": "framework",
-      "summary": "面向代理与开发者的高灵活无头电商平台，TypeScript实现，星标约3.7万。",
-      "keywords": [
-        "Medusa",
-        "无头电商",
-        "TypeScript",
-        "开源",
-        "开发者"
-      ],
-      "value_score": 88,
-      "application_suggestion": "用于搭建无头商城、B2B订货或多前端电商中台。"
-    },
-    {
-      "source": "github-ecommerce",
-      "title": "saleor/saleor",
-      "url": "https://github.com/saleor/saleor",
-      "published_at": "2026-11-27T10:56:14Z",
-      "category": "framework",
-      "summary": "高性能可组合无头电商API，Python实现，便于自定义前端与多渠道销售。",
-      "keywords": [
-        "Saleor",
-        "无头电商",
-        "GraphQL",
-        "Python",
-        "API优先"
-      ],
-      "value_score": 85,
-      "application_suggestion": "用于构建API优先的多渠道商城和可组合电商架构。"
-    },
-    {
-      "source": "github-ecommerce",
-      "title": "vendurehq/vendure",
-      "url": "https://github.com/vendurehq/vendure",
-      "published_at": "2026-11-29T07:25:48Z",
-      "category": "framework",
-      "summary": "TypeScript/NestJS构建的开源无头电商平台，提供GraphQL API与可扩展架构。",
-      "keywords": [
-        "Vendure",
-        "无头电商",
-        "TypeScript",
-        "GraphQL",
-        "NestJS"
-      ],
-      "value_score": 85,
-      "application_suggestion": "适合构建前后端分离、多终端电商应用与定制化商城。"
-    },
-    {
-      "source": "github-ecommerce",
-      "title": "bagisto/bagisto",
-      "url": "https://github.com/bagisto/bagisto",
-      "published_at": "2026-11-25T11:23:38Z",
+      "source": "shopify-allbirds",
+      "title": "Women's Trail Runner - Medium Grey (Rugged Khaki Sole)",
+      "url": "https://www.allbirds.com/products/womens-trail-runners-swt-medium-grey-rugged-khaki",
+      "published_at": "2026-11-27T16:40:06-08:00",
       "category": "product",
-      "summary": "基于Laravel的开源电商与多商户市场平台，支持百万级SKU，适合企业级。",
+      "summary": "Allbirds女款Trail Runner越野跑鞋，中灰配卡其底，87美元，碳足迹8.78。",
       "keywords": [
-        "Bagisto",
-        "Laravel",
-        "多商户",
-        "开源电商",
-        "企业级"
+        "Allbirds",
+        "Trail Runner",
+        "越野跑鞋",
+        "女款",
+        "清仓"
       ],
-      "value_score": 82,
-      "application_suggestion": "适合多商户市场、企业电商及大SKU目录部署。"
+      "value_score": 20,
+      "application_suggestion": "用于户外鞋类选品与促销清仓监控。"
     },
     {
-      "source": "github-ecommerce",
-      "title": "nopSolutions/nopCommerce",
-      "url": "https://github.com/nopSolutions/nopCommerce",
-      "published_at": "2026-11-27T16:46:14Z",
+      "source": "shopify-allbirds",
+      "title": "Women's SuperLight Tree Runner - Natural Black (Blizzard Sole)",
+      "url": "https://www.allbirds.com/products/womens-superlight-tree-runners-natural-black",
+      "published_at": "2026-11-27T16:08:52-08:00",
       "category": "product",
-      "summary": "基于ASP.NET Core的开源电商购物车系统，功能完整、社区活跃。",
+      "summary": "Allbirds女款SuperLight Tree Runner，自然黑配Blizzard底，57美元，碳足迹2.9。",
       "keywords": [
-        "nopCommerce",
-        "ASP.NET Core",
-        "开源电商",
-        "购物车",
-        "C#"
+        "Allbirds",
+        "SuperLight",
+        "Tree Runner",
+        "女款",
+        "折扣"
       ],
-      "value_score": 82,
-      "application_suggestion": "适合.NET团队快速搭建B2C商城或二次开发电商平台。"
+      "value_score": 19,
+      "application_suggestion": "用于轻量跑鞋竞品与折扣库存分析。"
     },
     {
-      "source": "github-ecommerce",
-      "title": "Sylius/Sylius",
-      "url": "https://github.com/Sylius/Sylius",
-      "published_at": "2026-11-29T02:08:12Z",
-      "category": "framework",
-      "summary": "基于PHP/Symfony/API Platform的无头开源电商平台，面向定制化电商。",
-      "keywords": [
-        "Sylius",
-        "无头电商",
-        "Symfony",
-        "PHP",
-        "API Platform"
-      ],
-      "value_score": 82,
-      "application_suggestion": "用于Symfony技术栈构建可定制、API优先的电商系统。"
-    },
-    {
-      "source": "github-ecommerce",
-      "title": "spree/spree",
-      "url": "https://github.com/spree/spree",
-      "published_at": "2026-11-29T08:43:55Z",
-      "category": "framework",
-      "summary": "开源DTC/B2B/市场/全渠道电商平台，提供REST API、TS SDK和Next.js店面。",
-      "keywords": [
-        "Spree",
-        "DTC",
-        "B2B",
-        "REST API",
-        "Next.js"
-      ],
-      "value_score": 80,
-      "application_suggestion": "适合自托管DTC/B2B商城与全渠道订单系统。"
-    },
-    {
-      "source": "github-ecommerce",
-      "title": "PrestaShop/PrestaShop",
-      "url": "https://github.com/PrestaShop/PrestaShop",
-      "published_at": "2026-11-28T08:53:35Z",
+      "source": "shopify-allbirds",
+      "title": "Men's Tree Runner - Mist (White Sole)",
+      "url": "https://www.allbirds.com/products/mens-tree-runners-mist",
+      "published_at": "2026-11-28T08:14:02-08:00",
       "category": "product",
-      "summary": "PHP开源电商建站平台，模块生态丰富，适合搭建在线商店。",
+      "summary": "Allbirds男士Tree Runner跑鞋，Mist配色白底，售价60美元，碳足迹4.52。",
       "keywords": [
-        "PrestaShop",
-        "PHP",
-        "开源电商",
-        "在线商店",
-        "模块化"
+        "Allbirds",
+        "Tree Runner",
+        "跑鞋",
+        "男士",
+        "低碳"
       ],
-      "value_score": 80,
-      "application_suggestion": "用于中小商户快速部署多语言电商网站并扩展支付物流模块。"
+      "value_score": 18,
+      "application_suggestion": "用于电商选品、价格与碳足迹标签分析。"
     },
     {
-      "source": "github-ecommerce",
-      "title": "django-oscar/django-oscar",
-      "url": "https://github.com/django-oscar/django-oscar",
-      "published_at": "2026-10-28T13:07:52Z",
-      "category": "framework",
-      "summary": "Django领域驱动电商框架，适合构建可定制在线商店与市场。",
-      "keywords": [
-        "Django Oscar",
-        "电商框架",
-        "Django",
-        "领域驱动",
-        "Python"
-      ],
-      "value_score": 79,
-      "application_suggestion": "用于Python/Django团队开发可扩展电商、市场或B2B平台。"
-    },
-    {
-      "source": "github-ecommerce",
-      "title": "vercel/commerce",
-      "url": "https://github.com/vercel/commerce",
-      "published_at": "2026-10-19T17:00:06Z",
-      "category": "framework",
-      "summary": "Next.js Commerce官方电商店面模板，适合快速搭建高性能无头商店前端。",
-      "keywords": [
-        "Next.js Commerce",
-        "电商模板",
-        "无头电商",
-        "Vercel",
-        "前端"
-      ],
-      "value_score": 78,
-      "application_suggestion": "用于快速搭建Next.js无头电商店面原型或生产前端。"
-    },
-    {
-      "source": "github-ecommerce",
-      "title": "woocommerce/woocommerce",
-      "url": "https://github.com/woocommerce/woocommerce",
-      "published_at": "2026-11-29T02:37:57Z",
+      "source": "shopify-allbirds",
+      "title": "Women's Wool Runner-up Mizzle - Tuke Jo (Cream Sole)",
+      "url": "https://www.allbirds.com/products/womens-wool-runner-up-mizzles-tuke-jo",
+      "published_at": "2026-11-27T16:08:45-08:00",
       "category": "product",
-      "summary": "基于WordPress的可定制开源电商平台，插件生态丰富，适合快速建站。",
+      "summary": "Allbirds女款Wool Runner-up Mizzle限量款，Tuke Jo配奶油底，60美元，碳足迹10.47。",
       "keywords": [
-        "WooCommerce",
-        "WordPress",
-        "开源电商",
-        "插件生态",
-        "建站"
+        "Allbirds",
+        "Wool Runner-up",
+        "限量",
+        "女款",
+        "羊毛"
       ],
-      "value_score": 78,
-      "application_suggestion": "适合基于WordPress快速搭建中小型商城或内容电商。"
+      "value_score": 18,
+      "application_suggestion": "用于限量鞋款与羊毛材质商品分析。"
     },
     {
-      "source": "github-ecommerce",
-      "title": "idurar/idurar-erp-crm",
-      "url": "https://github.com/idurar/idurar-erp-crm",
-      "published_at": "2026-08-14T23:02:15Z",
+      "source": "shopify-allbirds",
+      "title": "Women's Tree Runner - Blizzard/Hanami Night (Blizzard Sole)",
+      "url": "https://www.allbirds.com/products/womens-tree-runners-blizzard-hanami-night",
+      "published_at": "2026-11-27T15:40:49-08:00",
       "category": "product",
-      "summary": "基于Node.js和React的开源ERP/CRM，涵盖会计、发票与客户管理。",
+      "summary": "Allbirds女款Tree Runner限量款，Blizzard/Hanami Night配色，60美元，碳足迹4.52。",
       "keywords": [
-        "ERP",
-        "CRM",
-        "Node.js",
-        "React",
-        "开源"
+        "Allbirds",
+        "Tree Runner",
+        "限量",
+        "女款",
+        "蓝白配色"
       ],
-      "value_score": 78,
-      "application_suggestion": "适合中小企业部署轻量ERP/CRM，集成开票与客户管理流程。"
+      "value_score": 18,
+      "application_suggestion": "用于限量跑鞋与配色趋势分析。"
     },
     {
-      "source": "github-ecommerce",
-      "title": "aimeos/aimeos-laravel",
-      "url": "https://github.com/aimeos/aimeos-laravel",
-      "published_at": "2026-11-22T11:03:09Z",
-      "category": "framework",
-      "summary": "Laravel电商扩展包，支持高性能商店、市场平台与复杂B2B应用。",
-      "keywords": [
-        "Aimeos",
-        "Laravel",
-        "电商扩展",
-        "B2B",
-        "市场平台"
-      ],
-      "value_score": 78,
-      "application_suggestion": "用于Laravel项目快速集成电商、B2B与多商户市场能力。"
-    },
-    {
-      "source": "github-ecommerce",
-      "title": "solidusio/solidus",
-      "url": "https://github.com/solidusio/solidus",
-      "published_at": "2026-11-27T22:57:13Z",
-      "category": "framework",
-      "summary": "Ruby开源电商框架，面向高定制与行业创新场景，社区生态成熟。",
-      "keywords": [
-        "Solidus",
-        "Ruby",
-        "电商框架",
-        "开源",
-        "定制化"
-      ],
-      "value_score": 78,
-      "application_suggestion": "用于Ruby技术栈构建可定制电商平台或迁移Spree项目。"
-    },
-    {
-      "source": "github-ecommerce",
-      "title": "evershopcommerce/evershop",
-      "url": "https://github.com/evershopcommerce/evershop",
-      "published_at": "2026-11-28T10:21:11Z",
+      "source": "shopify-allbirds",
+      "title": "Women's Wool Runner Mizzles - Natural Black (Natural Black Sole)",
+      "url": "https://www.allbirds.com/products/womens-wool-runner-mizzles-natural-black-1",
+      "published_at": "2026-11-27T15:51:33-08:00",
       "category": "product",
-      "summary": "TypeScript电商平台，星标约1万，适合构建现代可定制在线商店。",
+      "summary": "Allbirds女款Wool Runner Mizzles，自然黑配色，售价99美元，羊毛经典款。",
       "keywords": [
-        "EverShop",
-        "TypeScript",
-        "开源电商",
-        "在线商店",
-        "可定制"
+        "Allbirds",
+        "Wool Runner Mizzles",
+        "女款",
+        "羊毛",
+        "保暖"
       ],
-      "value_score": 76,
-      "application_suggestion": "适合TypeScript团队搭建轻量现代电商站点。"
+      "value_score": 17,
+      "application_suggestion": "用于保暖鞋款竞品与价格带分析。"
     },
     {
-      "source": "github-ecommerce",
-      "title": "aimeos/aimeos",
-      "url": "https://github.com/aimeos/aimeos",
-      "published_at": "2026-11-13T18:31:40Z",
+      "source": "shopify-allbirds",
+      "title": "Women's Canvas Piper - Medium Grey (Light Grey Sole)",
+      "url": "https://www.allbirds.com/products/womens-canvas-pipers-medium-grey",
+      "published_at": "2026-11-27T16:01:17-08:00",
       "category": "product",
-      "summary": "基于Laravel与Aimeos框架的集成在线商店，支持高性能与B2B场景。",
+      "summary": "Allbirds女款Canvas Piper，中灰配浅灰底，售价35美元，帆布材质，碳足迹4.83。",
       "keywords": [
-        "Aimeos",
-        "Laravel",
-        "在线商店",
-        "B2B",
-        "开源电商"
+        "Allbirds",
+        "Canvas Piper",
+        "帆布鞋",
+        "女款",
+        "折扣"
       ],
-      "value_score": 76,
-      "application_suggestion": "适合快速搭建Laravel电商前台并复用Aimeos电商能力。"
+      "value_score": 14,
+      "application_suggestion": "用于帆布鞋折扣与库存选品分析。"
     },
     {
-      "source": "github-ecommerce",
-      "title": "magento/magento2",
-      "url": "https://github.com/magento/magento2",
-      "published_at": "2026-11-27T15:18:19Z",
+      "source": "shopify-allbirds",
+      "title": "Women's Recycled Tee - Logo - Heathered Grey",
+      "url": "https://www.allbirds.com/products/womens-recycled-tee-logo",
+      "published_at": "2026-11-27T16:08:50-08:00",
       "category": "product",
-      "summary": "Adobe开源电商平台，功能成熟生态大，但仓库文本主要展示贡献者许可协议。",
+      "summary": "Allbirds女款Recycled Tee Logo，杂灰配色，售价12美元，棉质，碳足迹5.9。",
       "keywords": [
-        "Magento",
-        "Adobe",
-        "开源电商",
-        "PHP",
-        "企业商城"
+        "Allbirds",
+        "Recycled Tee",
+        "女款",
+        "T恤",
+        "可持续"
       ],
-      "value_score": 75,
-      "application_suggestion": "适合中大型企业商城，但需评估Adobe许可与维护成本。"
+      "value_score": 12,
+      "application_suggestion": "用于服饰促销与可持续材质商品分析。"
     },
     {
-      "source": "github-ecommerce",
-      "title": "cporter202/API-mega-list",
-      "url": "https://github.com/cporter202/API-mega-list",
-      "published_at": "2026-11-27T16:43:15Z",
-      "category": "other",
-      "summary": "汇集大量可直接使用API的GitHub清单，便于快速构建自动化与应用。",
+      "source": "shopify-allbirds",
+      "title": "Women's Recycled Tee - Logo - Natural Black",
+      "url": "https://www.allbirds.com/products/womens-recycled-tee-logo-natural-black",
+      "published_at": "2026-11-27T16:08:47-08:00",
+      "category": "product",
+      "summary": "Allbirds女款Recycled Tee Logo，自然黑配色，售价12美元，棉质，碳足迹5.9。",
       "keywords": [
-        "API清单",
-        "开发资源",
-        "自动化",
-        "GitHub",
-        "集成"
+        "Allbirds",
+        "Recycled Tee",
+        "女款",
+        "T恤",
+        "促销"
       ],
-      "value_score": 75,
-      "application_suggestion": "作为API选型与快速原型开发的参考资源库，提升集成效率。"
+      "value_score": 12,
+      "application_suggestion": "用于服饰促销与可持续材质商品分析。"
     },
     {
-      "source": "github-ecommerce",
-      "title": "vuestorefront/vue-storefront",
-      "url": "https://github.com/vuestorefront/vue-storefront",
-      "published_at": "2026-06-09T12:03:34Z",
-      "category": "framework",
-      "summary": "Alokai前端即服务方案，连接可组合电商技术栈，加速构建可扩展电商前端。",
+      "source": "shopify-allbirds",
+      "title": "Women's Recycled Tee - Logo - Natural White",
+      "url": "https://www.allbirds.com/products/womens-recycled-tee-logo-natural-white",
+      "published_at": "2026-11-27T16:08:45-08:00",
+      "category": "product",
+      "summary": "Allbirds女款Recycled Tee Logo，自然白配色，售价12美元，棉质，碳足迹5.9。",
       "keywords": [
-        "Vue Storefront",
-        "Alokai",
-        "可组合电商",
-        "前端即服务",
-        "电商前端"
+        "Allbirds",
+        "Recycled Tee",
+        "女款",
+        "T恤",
+        "白色"
       ],
-      "value_score": 72,
-      "application_suggestion": "用于整合后端电商API，快速交付可组合前端店面。"
+      "value_score": 12,
+      "application_suggestion": "用于服饰促销与可持续材质商品分析。"
     },
     {
-      "source": "hackernews",
-      "title": "Decoding the Sound of Golf Club Tags",
-      "url": "https://ossgolf.com/posts/osstaglab/",
-      "published_at": "2026-11-25T18:46:54Z",
-      "category": "other",
-      "summary": "通过声音解码高尔夫球杆标签，探索音频信号分析与识别方法。",
+      "source": "shopify-allbirds",
+      "title": "Women's Tree Breezer - Warm Camel (Dark Anthracite Sole)",
+      "url": "https://www.allbirds.com/products/womens-tree-breezer-warm-camel-dark",
+      "published_at": "2026-11-23T13:07:18-08:00",
+      "category": "product",
+      "summary": "Allbirds女款Tree Breezer休闲鞋，暖驼色，售价73.5美元，Tree材质，碳评分2.7，清仓。",
       "keywords": [
-        "声音解码",
-        "高尔夫",
-        "音频分析",
-        "信号处理"
+        "Allbirds",
+        "Tree Breezer",
+        "女鞋",
+        "碳评分",
+        "清仓"
       ],
-      "value_score": 50,
-      "application_suggestion": "可用于音频信号识别、体育器材标签检测与防伪。"
+      "value_score": 12,
+      "application_suggestion": "用于鞋类商品价格监控与可持续标签分析。"
     },
     {
-      "source": "github-ecommerce",
-      "title": "reactioncommerce/reaction",
-      "url": "https://github.com/reactioncommerce/reaction",
-      "published_at": "2026-03-01T22:35:00Z",
-      "category": "other",
-      "summary": "Mailchimp Open Commerce已停止维护，原为Node.js/React/GraphQL无头电商平台。",
+      "source": "shopify-allbirds",
+      "title": "Women's Tree Glider - Warm White/Multi (Natural White Sole)",
+      "url": "https://www.allbirds.com/products/womens-tree-glider-warm-white-burnt-olive",
+      "published_at": "2026-11-23T13:06:59-08:00",
+      "category": "product",
+      "summary": "Allbirds女款Tree Glider休闲鞋，白/多色，售价98美元，限量，碳评分4.19，清仓。",
       "keywords": [
-        "Reaction Commerce",
-        "已停维护",
-        "无头电商",
-        "GraphQL",
-        "Node.js"
+        "Allbirds",
+        "Tree Glider",
+        "女鞋",
+        "限量",
+        "碳评分"
       ],
-      "value_score": 35,
-      "application_suggestion": "不建议新项目采用，仅可参考其无头架构或迁移旧系统。"
+      "value_score": 12,
+      "application_suggestion": "用于竞品鞋款定价与限量商品追踪。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Anytime Crew Sock - Spice (Blizzard Sole)",
+      "url": "https://www.allbirds.com/products/anytime-crew-sock-heathered-spice",
+      "published_at": "2026-11-20T10:14:14-08:00",
+      "category": "product",
+      "summary": "Allbirds Anytime中筒袜，香料红/暴雪底，售价9美元，棉质，碳评分1.71，限量清仓。",
+      "keywords": [
+        "Allbirds",
+        "中筒袜",
+        "棉质",
+        "碳评分",
+        "清仓"
+      ],
+      "value_score": 7,
+      "application_suggestion": "用于袜类商品分类、价格与库存监控。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Anytime Crew Sock - Ochre (Blizzard Sole)",
+      "url": "https://www.allbirds.com/products/anytime-crew-sock-heathered-ochre",
+      "published_at": "2026-11-20T10:14:08-08:00",
+      "category": "product",
+      "summary": "Allbirds Anytime中筒袜，赭黄/暴雪底，售价9美元，棉质，碳评分1.71，限量清仓。",
+      "keywords": [
+        "Allbirds",
+        "中筒袜",
+        "赭黄",
+        "限量",
+        "碳评分"
+      ],
+      "value_score": 7,
+      "application_suggestion": "用于袜类SKU属性抽取与竞品监控。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Anytime Crew Sock - Natural Grey Heather/Natural White",
+      "url": "https://www.allbirds.com/products/anytime-crew-sock-natural-grey-heather",
+      "published_at": "2026-11-20T10:14:04-08:00",
+      "category": "product",
+      "summary": "Allbirds Anytime中筒袜，自然灰杂色/白，售价9美元，棉质，碳评分1.71，限量清仓。",
+      "keywords": [
+        "Allbirds",
+        "中筒袜",
+        "灰色",
+        "限量",
+        "碳评分"
+      ],
+      "value_score": 7,
+      "application_suggestion": "用于袜类商品数据清洗与价格追踪。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Anytime Ankle Sock - Natural Grey Heather",
+      "url": "https://www.allbirds.com/products/anytime-ankle-sock-natural-grey-heather",
+      "published_at": "2026-11-20T10:14:12-08:00",
+      "category": "product",
+      "summary": "Allbirds Anytime踝袜，自然灰杂色，售价8美元，棉质，碳评分1，经典款清仓。",
+      "keywords": [
+        "Allbirds",
+        "踝袜",
+        "棉质",
+        "碳评分",
+        "清仓"
+      ],
+      "value_score": 6,
+      "application_suggestion": "用于基础袜类商品价格与属性分析。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Anytime Ankle Sock - Blizzard (Spice Sole)",
+      "url": "https://www.allbirds.com/products/anytime-ankle-sock-heathered-blizzard-spice",
+      "published_at": "2026-11-20T10:14:06-08:00",
+      "category": "product",
+      "summary": "Allbirds Anytime踝袜，暴雪/香料底，售价8美元，棉质，碳评分1，限量清仓。",
+      "keywords": [
+        "Allbirds",
+        "踝袜",
+        "暴雪色",
+        "限量",
+        "碳评分"
+      ],
+      "value_score": 6,
+      "application_suggestion": "用于袜类商品价格监控与标签分析。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Anytime No Show Heel Grip Sock - Ochre (Blizzard Sole)",
+      "url": "https://www.allbirds.com/products/anytime-no-show-heel-grip-heathered-ochre",
+      "published_at": "2026-11-20T10:13:59-08:00",
+      "category": "product",
+      "summary": "Allbirds Anytime隐形后跟防滑袜，赭黄/暴雪底，售价7美元，棉质，限量清仓。",
+      "keywords": [
+        "Allbirds",
+        "隐形袜",
+        "防滑",
+        "限量",
+        "清仓"
+      ],
+      "value_score": 5,
+      "application_suggestion": "用于隐形袜细分品类与商品标签分析。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Anytime No Show Heel Grip Sock - Natural Black",
+      "url": "https://www.allbirds.com/products/anytime-no-show-heel-grip-natural-black",
+      "published_at": "2026-11-20T10:13:55-08:00",
+      "category": "product",
+      "summary": "Allbirds Anytime隐形后跟防滑袜，自然黑，售价7美元，棉质，经典款清仓。",
+      "keywords": [
+        "Allbirds",
+        "隐形袜",
+        "自然黑",
+        "棉质",
+        "清仓"
+      ],
+      "value_score": 5,
+      "application_suggestion": "用于基础款袜类价格与库存监控。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Anytime No Show Sock - Blizzard/Thunder Green",
+      "url": "https://www.allbirds.com/products/anytime-no-show-sock-blizzard-thunder-green",
+      "published_at": "2026-11-20T10:13:49-08:00",
+      "category": "product",
+      "summary": "Allbirds Anytime隐形袜，暴雪/雷绿，售价7美元，棉质，碳评分0.71，限量清仓。",
+      "keywords": [
+        "Allbirds",
+        "隐形袜",
+        "雷绿",
+        "限量",
+        "碳评分"
+      ],
+      "value_score": 5,
+      "application_suggestion": "用于袜类商品颜色属性与碳标签分析。"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 21,
+    "published": 20,
     "analyzed_ok": 140,
     "pending": 0,
     "source_distribution": {
-      "github-ecommerce": 20,
-      "hackernews": 1
+      "shopify-allbirds": 20
     },
     "category_distribution": {
-      "framework": 10,
-      "product": 8,
-      "other": 3
+      "product": 20
     },
     "collected_source_distribution": {
       "arxiv": 30,
       "github": 30,
       "hackernews": 30,
       "huggingface": 30,
-      "github-ecommerce": 20
+      "shopify-allbirds": 20
     },
     "collected_category_distribution": {
-      "paper": 34,
+      "paper": 35,
       "model": 30,
-      "framework": 22,
-      "other": 19,
-      "tool": 16,
-      "product": 15,
-      "industry": 4
+      "product": 30,
+      "tool": 15,
+      "framework": 13,
+      "other": 12,
+      "industry": 5
     }
   },
   "sources": [
@@ -454,19 +435,19 @@
       "collected_count": 0
     },
     {
-      "id": "github-ecommerce",
-      "name": "GitHub 电商开源项目",
-      "type": "github_search",
+      "id": "shopify-allbirds",
+      "name": "Allbirds 竞品产品（Shopify 公开数据）",
+      "type": "shopify_products",
       "category": "商业及竞品情报",
       "enabled": true,
-      "endpoint_host": "api.github.com",
-      "limit": 20,
+      "endpoint_host": "www.allbirds.com",
+      "limit": 30,
       "collected_count": 20
     }
   ],
   "status": {
-    "generated_at": "2026-11-29T09:50:21.890Z",
-    "last_run_at": "2026-11-29T09:47:57.288Z",
+    "generated_at": "2026-11-29T10:02:53.697Z",
+    "last_run_at": "2026-11-29T10:00:33.005Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -487,7 +468,7 @@
       "github": 30,
       "hackernews": 30,
       "huggingface": 30,
-      "github-ecommerce": 20
+      "shopify-allbirds": 20
     },
     "provider": "",
     "model": "",
@@ -504,365 +485,349 @@
   "history": [
     {
       "date": "2026-11-29",
-      "generated_at": "2026-11-29T09:50:21.890Z",
+      "generated_at": "2026-11-29T10:02:53.697Z",
       "total": 140,
-      "published": 21,
+      "published": 20,
       "items": [
         {
-          "source": "github-ecommerce",
-          "title": "medusajs/medusa",
-          "url": "https://github.com/medusajs/medusa",
-          "published_at": "2026-11-28T19:14:28Z",
-          "category": "framework",
-          "summary": "面向代理与开发者的高灵活无头电商平台，TypeScript实现，星标约3.7万。",
-          "keywords": [
-            "Medusa",
-            "无头电商",
-            "TypeScript",
-            "开源",
-            "开发者"
-          ],
-          "value_score": 88,
-          "application_suggestion": "用于搭建无头商城、B2B订货或多前端电商中台。"
-        },
-        {
-          "source": "github-ecommerce",
-          "title": "saleor/saleor",
-          "url": "https://github.com/saleor/saleor",
-          "published_at": "2026-11-27T10:56:14Z",
-          "category": "framework",
-          "summary": "高性能可组合无头电商API，Python实现，便于自定义前端与多渠道销售。",
-          "keywords": [
-            "Saleor",
-            "无头电商",
-            "GraphQL",
-            "Python",
-            "API优先"
-          ],
-          "value_score": 85,
-          "application_suggestion": "用于构建API优先的多渠道商城和可组合电商架构。"
-        },
-        {
-          "source": "github-ecommerce",
-          "title": "vendurehq/vendure",
-          "url": "https://github.com/vendurehq/vendure",
-          "published_at": "2026-11-29T07:25:48Z",
-          "category": "framework",
-          "summary": "TypeScript/NestJS构建的开源无头电商平台，提供GraphQL API与可扩展架构。",
-          "keywords": [
-            "Vendure",
-            "无头电商",
-            "TypeScript",
-            "GraphQL",
-            "NestJS"
-          ],
-          "value_score": 85,
-          "application_suggestion": "适合构建前后端分离、多终端电商应用与定制化商城。"
-        },
-        {
-          "source": "github-ecommerce",
-          "title": "bagisto/bagisto",
-          "url": "https://github.com/bagisto/bagisto",
-          "published_at": "2026-11-25T11:23:38Z",
+          "source": "shopify-allbirds",
+          "title": "Women's Trail Runner - Medium Grey (Rugged Khaki Sole)",
+          "url": "https://www.allbirds.com/products/womens-trail-runners-swt-medium-grey-rugged-khaki",
+          "published_at": "2026-11-27T16:40:06-08:00",
           "category": "product",
-          "summary": "基于Laravel的开源电商与多商户市场平台，支持百万级SKU，适合企业级。",
+          "summary": "Allbirds女款Trail Runner越野跑鞋，中灰配卡其底，87美元，碳足迹8.78。",
           "keywords": [
-            "Bagisto",
-            "Laravel",
-            "多商户",
-            "开源电商",
-            "企业级"
+            "Allbirds",
+            "Trail Runner",
+            "越野跑鞋",
+            "女款",
+            "清仓"
           ],
-          "value_score": 82,
-          "application_suggestion": "适合多商户市场、企业电商及大SKU目录部署。"
+          "value_score": 20,
+          "application_suggestion": "用于户外鞋类选品与促销清仓监控。"
         },
         {
-          "source": "github-ecommerce",
-          "title": "nopSolutions/nopCommerce",
-          "url": "https://github.com/nopSolutions/nopCommerce",
-          "published_at": "2026-11-27T16:46:14Z",
+          "source": "shopify-allbirds",
+          "title": "Women's SuperLight Tree Runner - Natural Black (Blizzard Sole)",
+          "url": "https://www.allbirds.com/products/womens-superlight-tree-runners-natural-black",
+          "published_at": "2026-11-27T16:08:52-08:00",
           "category": "product",
-          "summary": "基于ASP.NET Core的开源电商购物车系统，功能完整、社区活跃。",
+          "summary": "Allbirds女款SuperLight Tree Runner，自然黑配Blizzard底，57美元，碳足迹2.9。",
           "keywords": [
-            "nopCommerce",
-            "ASP.NET Core",
-            "开源电商",
-            "购物车",
-            "C#"
+            "Allbirds",
+            "SuperLight",
+            "Tree Runner",
+            "女款",
+            "折扣"
           ],
-          "value_score": 82,
-          "application_suggestion": "适合.NET团队快速搭建B2C商城或二次开发电商平台。"
+          "value_score": 19,
+          "application_suggestion": "用于轻量跑鞋竞品与折扣库存分析。"
         },
         {
-          "source": "github-ecommerce",
-          "title": "Sylius/Sylius",
-          "url": "https://github.com/Sylius/Sylius",
-          "published_at": "2026-11-29T02:08:12Z",
-          "category": "framework",
-          "summary": "基于PHP/Symfony/API Platform的无头开源电商平台，面向定制化电商。",
-          "keywords": [
-            "Sylius",
-            "无头电商",
-            "Symfony",
-            "PHP",
-            "API Platform"
-          ],
-          "value_score": 82,
-          "application_suggestion": "用于Symfony技术栈构建可定制、API优先的电商系统。"
-        },
-        {
-          "source": "github-ecommerce",
-          "title": "spree/spree",
-          "url": "https://github.com/spree/spree",
-          "published_at": "2026-11-29T08:43:55Z",
-          "category": "framework",
-          "summary": "开源DTC/B2B/市场/全渠道电商平台，提供REST API、TS SDK和Next.js店面。",
-          "keywords": [
-            "Spree",
-            "DTC",
-            "B2B",
-            "REST API",
-            "Next.js"
-          ],
-          "value_score": 80,
-          "application_suggestion": "适合自托管DTC/B2B商城与全渠道订单系统。"
-        },
-        {
-          "source": "github-ecommerce",
-          "title": "PrestaShop/PrestaShop",
-          "url": "https://github.com/PrestaShop/PrestaShop",
-          "published_at": "2026-11-28T08:53:35Z",
+          "source": "shopify-allbirds",
+          "title": "Men's Tree Runner - Mist (White Sole)",
+          "url": "https://www.allbirds.com/products/mens-tree-runners-mist",
+          "published_at": "2026-11-28T08:14:02-08:00",
           "category": "product",
-          "summary": "PHP开源电商建站平台，模块生态丰富，适合搭建在线商店。",
+          "summary": "Allbirds男士Tree Runner跑鞋，Mist配色白底，售价60美元，碳足迹4.52。",
           "keywords": [
-            "PrestaShop",
-            "PHP",
-            "开源电商",
-            "在线商店",
-            "模块化"
+            "Allbirds",
+            "Tree Runner",
+            "跑鞋",
+            "男士",
+            "低碳"
           ],
-          "value_score": 80,
-          "application_suggestion": "用于中小商户快速部署多语言电商网站并扩展支付物流模块。"
+          "value_score": 18,
+          "application_suggestion": "用于电商选品、价格与碳足迹标签分析。"
         },
         {
-          "source": "github-ecommerce",
-          "title": "django-oscar/django-oscar",
-          "url": "https://github.com/django-oscar/django-oscar",
-          "published_at": "2026-10-28T13:07:52Z",
-          "category": "framework",
-          "summary": "Django领域驱动电商框架，适合构建可定制在线商店与市场。",
-          "keywords": [
-            "Django Oscar",
-            "电商框架",
-            "Django",
-            "领域驱动",
-            "Python"
-          ],
-          "value_score": 79,
-          "application_suggestion": "用于Python/Django团队开发可扩展电商、市场或B2B平台。"
-        },
-        {
-          "source": "github-ecommerce",
-          "title": "vercel/commerce",
-          "url": "https://github.com/vercel/commerce",
-          "published_at": "2026-10-19T17:00:06Z",
-          "category": "framework",
-          "summary": "Next.js Commerce官方电商店面模板，适合快速搭建高性能无头商店前端。",
-          "keywords": [
-            "Next.js Commerce",
-            "电商模板",
-            "无头电商",
-            "Vercel",
-            "前端"
-          ],
-          "value_score": 78,
-          "application_suggestion": "用于快速搭建Next.js无头电商店面原型或生产前端。"
-        },
-        {
-          "source": "github-ecommerce",
-          "title": "woocommerce/woocommerce",
-          "url": "https://github.com/woocommerce/woocommerce",
-          "published_at": "2026-11-29T02:37:57Z",
+          "source": "shopify-allbirds",
+          "title": "Women's Wool Runner-up Mizzle - Tuke Jo (Cream Sole)",
+          "url": "https://www.allbirds.com/products/womens-wool-runner-up-mizzles-tuke-jo",
+          "published_at": "2026-11-27T16:08:45-08:00",
           "category": "product",
-          "summary": "基于WordPress的可定制开源电商平台，插件生态丰富，适合快速建站。",
+          "summary": "Allbirds女款Wool Runner-up Mizzle限量款，Tuke Jo配奶油底，60美元，碳足迹10.47。",
           "keywords": [
-            "WooCommerce",
-            "WordPress",
-            "开源电商",
-            "插件生态",
-            "建站"
+            "Allbirds",
+            "Wool Runner-up",
+            "限量",
+            "女款",
+            "羊毛"
           ],
-          "value_score": 78,
-          "application_suggestion": "适合基于WordPress快速搭建中小型商城或内容电商。"
+          "value_score": 18,
+          "application_suggestion": "用于限量鞋款与羊毛材质商品分析。"
         },
         {
-          "source": "github-ecommerce",
-          "title": "idurar/idurar-erp-crm",
-          "url": "https://github.com/idurar/idurar-erp-crm",
-          "published_at": "2026-08-14T23:02:15Z",
+          "source": "shopify-allbirds",
+          "title": "Women's Tree Runner - Blizzard/Hanami Night (Blizzard Sole)",
+          "url": "https://www.allbirds.com/products/womens-tree-runners-blizzard-hanami-night",
+          "published_at": "2026-11-27T15:40:49-08:00",
           "category": "product",
-          "summary": "基于Node.js和React的开源ERP/CRM，涵盖会计、发票与客户管理。",
+          "summary": "Allbirds女款Tree Runner限量款，Blizzard/Hanami Night配色，60美元，碳足迹4.52。",
           "keywords": [
-            "ERP",
-            "CRM",
-            "Node.js",
-            "React",
-            "开源"
+            "Allbirds",
+            "Tree Runner",
+            "限量",
+            "女款",
+            "蓝白配色"
           ],
-          "value_score": 78,
-          "application_suggestion": "适合中小企业部署轻量ERP/CRM，集成开票与客户管理流程。"
+          "value_score": 18,
+          "application_suggestion": "用于限量跑鞋与配色趋势分析。"
         },
         {
-          "source": "github-ecommerce",
-          "title": "aimeos/aimeos-laravel",
-          "url": "https://github.com/aimeos/aimeos-laravel",
-          "published_at": "2026-11-22T11:03:09Z",
-          "category": "framework",
-          "summary": "Laravel电商扩展包，支持高性能商店、市场平台与复杂B2B应用。",
-          "keywords": [
-            "Aimeos",
-            "Laravel",
-            "电商扩展",
-            "B2B",
-            "市场平台"
-          ],
-          "value_score": 78,
-          "application_suggestion": "用于Laravel项目快速集成电商、B2B与多商户市场能力。"
-        },
-        {
-          "source": "github-ecommerce",
-          "title": "solidusio/solidus",
-          "url": "https://github.com/solidusio/solidus",
-          "published_at": "2026-11-27T22:57:13Z",
-          "category": "framework",
-          "summary": "Ruby开源电商框架，面向高定制与行业创新场景，社区生态成熟。",
-          "keywords": [
-            "Solidus",
-            "Ruby",
-            "电商框架",
-            "开源",
-            "定制化"
-          ],
-          "value_score": 78,
-          "application_suggestion": "用于Ruby技术栈构建可定制电商平台或迁移Spree项目。"
-        },
-        {
-          "source": "github-ecommerce",
-          "title": "evershopcommerce/evershop",
-          "url": "https://github.com/evershopcommerce/evershop",
-          "published_at": "2026-11-28T10:21:11Z",
+          "source": "shopify-allbirds",
+          "title": "Women's Wool Runner Mizzles - Natural Black (Natural Black Sole)",
+          "url": "https://www.allbirds.com/products/womens-wool-runner-mizzles-natural-black-1",
+          "published_at": "2026-11-27T15:51:33-08:00",
           "category": "product",
-          "summary": "TypeScript电商平台，星标约1万，适合构建现代可定制在线商店。",
+          "summary": "Allbirds女款Wool Runner Mizzles，自然黑配色，售价99美元，羊毛经典款。",
           "keywords": [
-            "EverShop",
-            "TypeScript",
-            "开源电商",
-            "在线商店",
-            "可定制"
+            "Allbirds",
+            "Wool Runner Mizzles",
+            "女款",
+            "羊毛",
+            "保暖"
           ],
-          "value_score": 76,
-          "application_suggestion": "适合TypeScript团队搭建轻量现代电商站点。"
+          "value_score": 17,
+          "application_suggestion": "用于保暖鞋款竞品与价格带分析。"
         },
         {
-          "source": "github-ecommerce",
-          "title": "aimeos/aimeos",
-          "url": "https://github.com/aimeos/aimeos",
-          "published_at": "2026-11-13T18:31:40Z",
+          "source": "shopify-allbirds",
+          "title": "Women's Canvas Piper - Medium Grey (Light Grey Sole)",
+          "url": "https://www.allbirds.com/products/womens-canvas-pipers-medium-grey",
+          "published_at": "2026-11-27T16:01:17-08:00",
           "category": "product",
-          "summary": "基于Laravel与Aimeos框架的集成在线商店，支持高性能与B2B场景。",
+          "summary": "Allbirds女款Canvas Piper，中灰配浅灰底，售价35美元，帆布材质，碳足迹4.83。",
           "keywords": [
-            "Aimeos",
-            "Laravel",
-            "在线商店",
-            "B2B",
-            "开源电商"
+            "Allbirds",
+            "Canvas Piper",
+            "帆布鞋",
+            "女款",
+            "折扣"
           ],
-          "value_score": 76,
-          "application_suggestion": "适合快速搭建Laravel电商前台并复用Aimeos电商能力。"
+          "value_score": 14,
+          "application_suggestion": "用于帆布鞋折扣与库存选品分析。"
         },
         {
-          "source": "github-ecommerce",
-          "title": "magento/magento2",
-          "url": "https://github.com/magento/magento2",
-          "published_at": "2026-11-27T15:18:19Z",
+          "source": "shopify-allbirds",
+          "title": "Women's Recycled Tee - Logo - Heathered Grey",
+          "url": "https://www.allbirds.com/products/womens-recycled-tee-logo",
+          "published_at": "2026-11-27T16:08:50-08:00",
           "category": "product",
-          "summary": "Adobe开源电商平台，功能成熟生态大，但仓库文本主要展示贡献者许可协议。",
+          "summary": "Allbirds女款Recycled Tee Logo，杂灰配色，售价12美元，棉质，碳足迹5.9。",
           "keywords": [
-            "Magento",
-            "Adobe",
-            "开源电商",
-            "PHP",
-            "企业商城"
+            "Allbirds",
+            "Recycled Tee",
+            "女款",
+            "T恤",
+            "可持续"
           ],
-          "value_score": 75,
-          "application_suggestion": "适合中大型企业商城，但需评估Adobe许可与维护成本。"
+          "value_score": 12,
+          "application_suggestion": "用于服饰促销与可持续材质商品分析。"
         },
         {
-          "source": "github-ecommerce",
-          "title": "cporter202/API-mega-list",
-          "url": "https://github.com/cporter202/API-mega-list",
-          "published_at": "2026-11-27T16:43:15Z",
-          "category": "other",
-          "summary": "汇集大量可直接使用API的GitHub清单，便于快速构建自动化与应用。",
+          "source": "shopify-allbirds",
+          "title": "Women's Recycled Tee - Logo - Natural Black",
+          "url": "https://www.allbirds.com/products/womens-recycled-tee-logo-natural-black",
+          "published_at": "2026-11-27T16:08:47-08:00",
+          "category": "product",
+          "summary": "Allbirds女款Recycled Tee Logo，自然黑配色，售价12美元，棉质，碳足迹5.9。",
           "keywords": [
-            "API清单",
-            "开发资源",
-            "自动化",
-            "GitHub",
-            "集成"
+            "Allbirds",
+            "Recycled Tee",
+            "女款",
+            "T恤",
+            "促销"
           ],
-          "value_score": 75,
-          "application_suggestion": "作为API选型与快速原型开发的参考资源库，提升集成效率。"
+          "value_score": 12,
+          "application_suggestion": "用于服饰促销与可持续材质商品分析。"
         },
         {
-          "source": "github-ecommerce",
-          "title": "vuestorefront/vue-storefront",
-          "url": "https://github.com/vuestorefront/vue-storefront",
-          "published_at": "2026-06-09T12:03:34Z",
-          "category": "framework",
-          "summary": "Alokai前端即服务方案，连接可组合电商技术栈，加速构建可扩展电商前端。",
+          "source": "shopify-allbirds",
+          "title": "Women's Recycled Tee - Logo - Natural White",
+          "url": "https://www.allbirds.com/products/womens-recycled-tee-logo-natural-white",
+          "published_at": "2026-11-27T16:08:45-08:00",
+          "category": "product",
+          "summary": "Allbirds女款Recycled Tee Logo，自然白配色，售价12美元，棉质，碳足迹5.9。",
           "keywords": [
-            "Vue Storefront",
-            "Alokai",
-            "可组合电商",
-            "前端即服务",
-            "电商前端"
+            "Allbirds",
+            "Recycled Tee",
+            "女款",
+            "T恤",
+            "白色"
           ],
-          "value_score": 72,
-          "application_suggestion": "用于整合后端电商API，快速交付可组合前端店面。"
+          "value_score": 12,
+          "application_suggestion": "用于服饰促销与可持续材质商品分析。"
         },
         {
-          "source": "hackernews",
-          "title": "Decoding the Sound of Golf Club Tags",
-          "url": "https://ossgolf.com/posts/osstaglab/",
-          "published_at": "2026-11-25T18:46:54Z",
-          "category": "other",
-          "summary": "通过声音解码高尔夫球杆标签，探索音频信号分析与识别方法。",
+          "source": "shopify-allbirds",
+          "title": "Women's Tree Breezer - Warm Camel (Dark Anthracite Sole)",
+          "url": "https://www.allbirds.com/products/womens-tree-breezer-warm-camel-dark",
+          "published_at": "2026-11-23T13:07:18-08:00",
+          "category": "product",
+          "summary": "Allbirds女款Tree Breezer休闲鞋，暖驼色，售价73.5美元，Tree材质，碳评分2.7，清仓。",
           "keywords": [
-            "声音解码",
-            "高尔夫",
-            "音频分析",
-            "信号处理"
+            "Allbirds",
+            "Tree Breezer",
+            "女鞋",
+            "碳评分",
+            "清仓"
           ],
-          "value_score": 50,
-          "application_suggestion": "可用于音频信号识别、体育器材标签检测与防伪。"
+          "value_score": 12,
+          "application_suggestion": "用于鞋类商品价格监控与可持续标签分析。"
         },
         {
-          "source": "github-ecommerce",
-          "title": "reactioncommerce/reaction",
-          "url": "https://github.com/reactioncommerce/reaction",
-          "published_at": "2026-03-01T22:35:00Z",
-          "category": "other",
-          "summary": "Mailchimp Open Commerce已停止维护，原为Node.js/React/GraphQL无头电商平台。",
+          "source": "shopify-allbirds",
+          "title": "Women's Tree Glider - Warm White/Multi (Natural White Sole)",
+          "url": "https://www.allbirds.com/products/womens-tree-glider-warm-white-burnt-olive",
+          "published_at": "2026-11-23T13:06:59-08:00",
+          "category": "product",
+          "summary": "Allbirds女款Tree Glider休闲鞋，白/多色，售价98美元，限量，碳评分4.19，清仓。",
           "keywords": [
-            "Reaction Commerce",
-            "已停维护",
-            "无头电商",
-            "GraphQL",
-            "Node.js"
+            "Allbirds",
+            "Tree Glider",
+            "女鞋",
+            "限量",
+            "碳评分"
           ],
-          "value_score": 35,
-          "application_suggestion": "不建议新项目采用，仅可参考其无头架构或迁移旧系统。"
+          "value_score": 12,
+          "application_suggestion": "用于竞品鞋款定价与限量商品追踪。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Anytime Crew Sock - Spice (Blizzard Sole)",
+          "url": "https://www.allbirds.com/products/anytime-crew-sock-heathered-spice",
+          "published_at": "2026-11-20T10:14:14-08:00",
+          "category": "product",
+          "summary": "Allbirds Anytime中筒袜，香料红/暴雪底，售价9美元，棉质，碳评分1.71，限量清仓。",
+          "keywords": [
+            "Allbirds",
+            "中筒袜",
+            "棉质",
+            "碳评分",
+            "清仓"
+          ],
+          "value_score": 7,
+          "application_suggestion": "用于袜类商品分类、价格与库存监控。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Anytime Crew Sock - Ochre (Blizzard Sole)",
+          "url": "https://www.allbirds.com/products/anytime-crew-sock-heathered-ochre",
+          "published_at": "2026-11-20T10:14:08-08:00",
+          "category": "product",
+          "summary": "Allbirds Anytime中筒袜，赭黄/暴雪底，售价9美元，棉质，碳评分1.71，限量清仓。",
+          "keywords": [
+            "Allbirds",
+            "中筒袜",
+            "赭黄",
+            "限量",
+            "碳评分"
+          ],
+          "value_score": 7,
+          "application_suggestion": "用于袜类SKU属性抽取与竞品监控。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Anytime Crew Sock - Natural Grey Heather/Natural White",
+          "url": "https://www.allbirds.com/products/anytime-crew-sock-natural-grey-heather",
+          "published_at": "2026-11-20T10:14:04-08:00",
+          "category": "product",
+          "summary": "Allbirds Anytime中筒袜，自然灰杂色/白，售价9美元，棉质，碳评分1.71，限量清仓。",
+          "keywords": [
+            "Allbirds",
+            "中筒袜",
+            "灰色",
+            "限量",
+            "碳评分"
+          ],
+          "value_score": 7,
+          "application_suggestion": "用于袜类商品数据清洗与价格追踪。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Anytime Ankle Sock - Natural Grey Heather",
+          "url": "https://www.allbirds.com/products/anytime-ankle-sock-natural-grey-heather",
+          "published_at": "2026-11-20T10:14:12-08:00",
+          "category": "product",
+          "summary": "Allbirds Anytime踝袜，自然灰杂色，售价8美元，棉质，碳评分1，经典款清仓。",
+          "keywords": [
+            "Allbirds",
+            "踝袜",
+            "棉质",
+            "碳评分",
+            "清仓"
+          ],
+          "value_score": 6,
+          "application_suggestion": "用于基础袜类商品价格与属性分析。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Anytime Ankle Sock - Blizzard (Spice Sole)",
+          "url": "https://www.allbirds.com/products/anytime-ankle-sock-heathered-blizzard-spice",
+          "published_at": "2026-11-20T10:14:06-08:00",
+          "category": "product",
+          "summary": "Allbirds Anytime踝袜，暴雪/香料底，售价8美元，棉质，碳评分1，限量清仓。",
+          "keywords": [
+            "Allbirds",
+            "踝袜",
+            "暴雪色",
+            "限量",
+            "碳评分"
+          ],
+          "value_score": 6,
+          "application_suggestion": "用于袜类商品价格监控与标签分析。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Anytime No Show Heel Grip Sock - Ochre (Blizzard Sole)",
+          "url": "https://www.allbirds.com/products/anytime-no-show-heel-grip-heathered-ochre",
+          "published_at": "2026-11-20T10:13:59-08:00",
+          "category": "product",
+          "summary": "Allbirds Anytime隐形后跟防滑袜，赭黄/暴雪底，售价7美元，棉质，限量清仓。",
+          "keywords": [
+            "Allbirds",
+            "隐形袜",
+            "防滑",
+            "限量",
+            "清仓"
+          ],
+          "value_score": 5,
+          "application_suggestion": "用于隐形袜细分品类与商品标签分析。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Anytime No Show Heel Grip Sock - Natural Black",
+          "url": "https://www.allbirds.com/products/anytime-no-show-heel-grip-natural-black",
+          "published_at": "2026-11-20T10:13:55-08:00",
+          "category": "product",
+          "summary": "Allbirds Anytime隐形后跟防滑袜，自然黑，售价7美元，棉质，经典款清仓。",
+          "keywords": [
+            "Allbirds",
+            "隐形袜",
+            "自然黑",
+            "棉质",
+            "清仓"
+          ],
+          "value_score": 5,
+          "application_suggestion": "用于基础款袜类价格与库存监控。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Anytime No Show Sock - Blizzard/Thunder Green",
+          "url": "https://www.allbirds.com/products/anytime-no-show-sock-blizzard-thunder-green",
+          "published_at": "2026-11-20T10:13:49-08:00",
+          "category": "product",
+          "summary": "Allbirds Anytime隐形袜，暴雪/雷绿，售价7美元，棉质，碳评分0.71，限量清仓。",
+          "keywords": [
+            "Allbirds",
+            "隐形袜",
+            "雷绿",
+            "限量",
+            "碳评分"
+          ],
+          "value_score": 5,
+          "application_suggestion": "用于袜类商品颜色属性与碳标签分析。"
         }
       ]
     }
