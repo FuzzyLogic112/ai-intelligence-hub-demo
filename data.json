@@ -1,53 +1,511 @@
 {
-  "generated_at": "2026-11-30T02:05:40.567Z",
+  "generated_at": "2026-11-30T02:27:16.759Z",
   "collected": 140,
-  "published": 2,
+  "published": 30,
   "items": [
     {
-      "source": "hackernews",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "published_at": "2026-11-30T00:53:27Z",
-      "category": "industry",
-      "summary": "报道称 Nvidia 第四季度游戏 GPU 供应再削减 20-30%，或加剧缺货与价格波动。",
+      "source": "arxiv",
+      "title": "From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search",
+      "url": "https://arxiv.org/abs/2611.35508v1",
+      "published_at": "2026-11-26T04:08:13Z",
+      "category": "paper",
+      "summary": "联合挖掘商品与用户交互，学习行为驱动的VLM排序，实现电商图搜从相似到精确匹配。",
       "keywords": [
-        "Nvidia",
-        "GPU供应",
-        "游戏显卡",
-        "Q4",
-        "缺货"
+        "e-commerce search",
+        "VLM ranking",
+        "multimodal retrieval",
+        "user behavior"
       ],
-      "value_score": 78,
-      "application_suggestion": "关注显卡库存与价格走势，提前调整采购、定价和供应链计划。"
+      "value_score": 86,
+      "application_suggestion": "用于电商以图搜同款，利用行为信号提升规格精确匹配与排序。"
     },
     {
-      "source": "hackernews",
-      "title": "Marmot, an Alternative Go Compiler",
-      "url": "https://marmot.gaurav.zip/",
-      "published_at": "2026-11-27T12:18:04Z",
-      "category": "tool",
-      "summary": "Marmot：替代性 Go 编译器，可能提供不同实现路径与优化方案。",
+      "source": "arxiv",
+      "title": "Where, What, and How to Forget: A Causal-Geometric Framework for Selective Capability Unlearning",
+      "url": "https://arxiv.org/abs/2611.35555v1",
+      "published_at": "2026-11-26T05:03:35Z",
+      "category": "paper",
+      "summary": "提出因果几何框架定位能力中介表示并选择性遗忘，兼顾抗恢复与保留其他功能。",
       "keywords": [
-        "Go编译器",
-        "Marmot",
-        "替代实现",
-        "编译优化"
+        "capability unlearning",
+        "causal geometry",
+        "LLM safety",
+        "model editing"
       ],
-      "value_score": 70,
-      "application_suggestion": "可用于研究 Go 编译优化、构建实验性工具链或评估迁移可行性。"
+      "value_score": 85,
+      "application_suggestion": "用于大模型敏感能力卸载与合规治理，减少对通用能力的误伤。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Noise-Enabled Event-Domain Computing for Memristive Neural Hardware",
+      "url": "https://arxiv.org/abs/2611.35442v1",
+      "published_at": "2026-11-26T02:52:11Z",
+      "category": "paper",
+      "summary": "利用器件噪声在忆阻阵列产生随机事件，实现事件域神经计算。",
+      "keywords": [
+        "忆阻器",
+        "事件域计算",
+        "噪声",
+        "神经形态硬件",
+        "随机事件"
+      ],
+      "value_score": 85,
+      "application_suggestion": "用于低功耗神经形态芯片与模拟存内计算系统。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Endogenous Forgetting in RL Post-Training",
+      "url": "https://arxiv.org/abs/2611.35529v1",
+      "published_at": "2026-11-26T04:31:05Z",
+      "category": "paper",
+      "summary": "研究RL后训练中因数据分布非平稳导致的内生遗忘，并通过控制实验分析其机制。",
+      "keywords": [
+        "RL post-training",
+        "catastrophic forgetting",
+        "LLM",
+        "data distribution"
+      ],
+      "value_score": 84,
+      "application_suggestion": "设计持续强化学习训练策略，缓解能力遗忘并保持旧行为。"
+    },
+    {
+      "source": "arxiv",
+      "title": "TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair",
+      "url": "https://arxiv.org/abs/2611.35485v1",
+      "published_at": "2026-11-26T03:45:15Z",
+      "category": "paper",
+      "summary": "提出TIDIER/SSM，基于知识引导检测、解释并修复文生图仇恨与偏见。",
+      "keywords": [
+        "文生图安全",
+        "仇恨检测",
+        "语义安全边界",
+        "多模态知识",
+        "偏见修复"
+      ],
+      "value_score": 84,
+      "application_suggestion": "部署于文生图平台内容审核与生成后修复。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Four Tokens to Find Waldo: Steering Deterministic Visual Search in Frozen VLMs",
+      "url": "https://arxiv.org/abs/2611.35551v1",
+      "published_at": "2026-11-26T04:58:51Z",
+      "category": "paper",
+      "summary": "用四个令牌引导冻结VLM进行确定性视觉搜索，避免全骨干强化学习并降低延迟。",
+      "keywords": [
+        "VLM",
+        "visual search",
+        "frozen model",
+        "prompt steering"
+      ],
+      "value_score": 83,
+      "application_suggestion": "用于电商、文档图像等细粒度目标检索，实现低延迟视觉搜索。"
+    },
+    {
+      "source": "arxiv",
+      "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+      "url": "https://arxiv.org/abs/2611.35465v1",
+      "published_at": "2026-11-26T03:23:48Z",
+      "category": "paper",
+      "summary": "提出VideoNPC，用多模态记忆与预测控制进行长视频证据导航理解。",
+      "keywords": [
+        "长视频理解",
+        "智能体",
+        "多模态记忆",
+        "预测控制",
+        "证据检索"
+      ],
+      "value_score": 83,
+      "application_suggestion": "用于长视频问答、监控检索与会议/课程内容分析。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)",
+      "url": "https://arxiv.org/abs/2611.35556v1",
+      "published_at": "2026-11-26T05:09:43Z",
+      "category": "paper",
+      "summary": "研究LLM智能体何时自愿通信及通信对任务表现的影响，并基于人类社会学习理论检验其条件。",
+      "keywords": [
+        "LLM agents",
+        "voluntary communication",
+        "social learning",
+        "multi-agent"
+      ],
+      "value_score": 82,
+      "application_suggestion": "设计多智能体消息板与协作机制，降低通信成本并提升任务表现。"
+    },
+    {
+      "source": "arxiv",
+      "title": "DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
+      "url": "https://arxiv.org/abs/2611.35509v1",
+      "published_at": "2026-11-26T04:08:59Z",
+      "category": "paper",
+      "summary": "DuoEdit仅学习删除与插入两个基元操作，实现组合式局部视频编辑并协调场景效果。",
+      "keywords": [
+        "video editing",
+        "local editing",
+        "primitive operators",
+        "compositional"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于短视频与影视后期局部对象增删及场景协调编辑。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Integrating Simulation and Machine Learning for Autonomous Aerial Combat Agents",
+      "url": "https://arxiv.org/abs/2611.35490v1",
+      "published_at": "2026-11-26T03:53:21Z",
+      "category": "paper",
+      "summary": "结合仿真与机器学习，构建超视距空战决策支持与自主框架。",
+      "keywords": [
+        "空战仿真",
+        "机器学习",
+        "自主决策",
+        "决策支持",
+        "BVR"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于空战训练仿真、战术决策辅助与无人机自主控制。"
+    },
+    {
+      "source": "arxiv",
+      "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+      "url": "https://arxiv.org/abs/2611.35455v1",
+      "published_at": "2026-11-26T03:05:27Z",
+      "category": "paper",
+      "summary": "过程级研究测试时学习对深度研究智能体的改变，并提出FINDER修复。",
+      "keywords": [
+        "测试时学习",
+        "深度研究",
+        "智能体",
+        "过程分析",
+        "故障修复"
+      ],
+      "value_score": 82,
+      "application_suggestion": "改进检索研究智能体的经验学习与错误修复机制。"
+    },
+    {
+      "source": "arxiv",
+      "title": "SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair",
+      "url": "https://arxiv.org/abs/2611.35437v1",
+      "published_at": "2026-11-26T02:44:09Z",
+      "category": "paper",
+      "summary": "提出IP级RTL安全基准，统一评测大模型漏洞检测、定位与修复能力。",
+      "keywords": [
+        "RTL安全",
+        "LLM",
+        "漏洞检测",
+        "基准测试",
+        "IP级"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于RTL安全评测、漏洞定位与自动修复流程验证。"
+    },
+    {
+      "source": "arxiv",
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "url": "https://arxiv.org/abs/2611.35375v1",
+      "published_at": "2026-11-26T00:51:31Z",
+      "category": "paper",
+      "summary": "研究可执行世界状态程序何时提升视频推理、生成与具身规划表现。",
+      "keywords": [
+        "视频推理",
+        "世界状态",
+        "可执行程序",
+        "具身规划"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于视频理解生成及具身智能规划系统构建。"
+    },
+    {
+      "source": "arxiv",
+      "title": "TASTE: Time-Aware Sequential Evidence Selection with Adaptive Stopping for Time-Sensitive Question Answering",
+      "url": "https://arxiv.org/abs/2611.35454v1",
+      "published_at": "2026-11-26T03:05:17Z",
+      "category": "paper",
+      "summary": "提出TASTE，联合学习时序证据选择与自适应停止，提升时间敏感问答。",
+      "keywords": [
+        "时间敏感问答",
+        "证据选择",
+        "自适应停止",
+        "时序特征"
+      ],
+      "value_score": 81,
+      "application_suggestion": "用于新闻核查、时效问答与动态知识检索系统。"
+    },
+    {
+      "source": "arxiv",
+      "title": "STAGE-Med: A Multi-Agent Framework for Interactive Medical Diagnosis Based on Structured Action Spaces and Global Exploration",
+      "url": "https://arxiv.org/abs/2611.35332v1",
+      "published_at": "2026-11-25T23:50:53Z",
+      "category": "framework",
+      "summary": "提出结构化动作空间与全局探索的医疗多智能体交互诊断框架。",
+      "keywords": [
+        "医疗诊断",
+        "多智能体",
+        "结构化动作空间",
+        "全局探索"
+      ],
+      "value_score": 81,
+      "application_suggestion": "用于临床辅助诊断与病例推理流程优化。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies",
+      "url": "https://arxiv.org/abs/2611.35547v1",
+      "published_at": "2026-11-26T04:53:37Z",
+      "category": "paper",
+      "summary": "研究多智能体社会多样性、交互拓扑与地位如何导致集体智能或集体错误。",
+      "keywords": [
+        "multi-agent",
+        "collective intelligence",
+        "social epistemology",
+        "diversity"
+      ],
+      "value_score": 80,
+      "application_suggestion": "优化多智能体角色配置与交互拓扑，抑制群体错误并提升协作质量。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Beyond Automation: How LLMs Change Human Penetration Testing",
+      "url": "https://arxiv.org/abs/2611.35470v1",
+      "published_at": "2026-11-26T03:26:40Z",
+      "category": "paper",
+      "summary": "通过调查与对照实验，揭示LLM如何改变人工渗透测试协作流程。",
+      "keywords": [
+        "LLM",
+        "渗透测试",
+        "人机协作",
+        "网络安全",
+        "实证研究"
+      ],
+      "value_score": 80,
+      "application_suggestion": "设计LLM辅助渗透测试流程、培训与安全评估工具。"
+    },
+    {
+      "source": "arxiv",
+      "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+      "url": "https://arxiv.org/abs/2611.35443v1",
+      "published_at": "2026-11-26T02:52:14Z",
+      "category": "paper",
+      "summary": "研究持久智能体记忆中被更正事实的后代结论修复，比较谱系与陈旧状态。",
+      "keywords": [
+        "智能体记忆",
+        "依赖修复",
+        "陈旧状态",
+        "溯源图",
+        "LLM"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于长期记忆智能体的知识更新与错误结论修复。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Token-Level Credit Assignment via In-Context Value Learning",
+      "url": "https://arxiv.org/abs/2611.35388v1",
+      "published_at": "2026-11-26T01:18:09Z",
+      "category": "paper",
+      "summary": "通过上下文价值学习实现长程任务中的token级信用分配，稳定强化学习训练。",
+      "keywords": [
+        "强化学习",
+        "信用分配",
+        "价值函数",
+        "长程任务"
+      ],
+      "value_score": 80,
+      "application_suggestion": "提升LLM推理与长任务RLHF训练的稳定性和效率。"
+    },
+    {
+      "source": "arxiv",
+      "title": "When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation",
+      "url": "https://arxiv.org/abs/2611.35494v1",
+      "published_at": "2026-11-26T03:56:20Z",
+      "category": "paper",
+      "summary": "提出租赁合同解释可信度评估框架，从法律正确性、证据完整性与拒答适当性衡量。",
+      "keywords": [
+        "trustworthiness",
+        "lease interpretation",
+        "LLM evaluation",
+        "legal AI"
+      ],
+      "value_score": 79,
+      "application_suggestion": "用于法律合同问答系统可信度审核与高风险场景评测。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+      "url": "https://arxiv.org/abs/2611.35460v1",
+      "published_at": "2026-11-26T03:11:57Z",
+      "category": "paper",
+      "summary": "构建Game408数据集，细粒度监督长程叙事游戏中的线索推理与行动。",
+      "keywords": [
+        "叙事游戏",
+        "长程推理",
+        "数据集",
+        "智能体",
+        "行动执行"
+      ],
+      "value_score": 79,
+      "application_suggestion": "训练游戏AI、叙事推理智能体与复杂任务规划评测。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+      "url": "https://arxiv.org/abs/2611.35363v1",
+      "published_at": "2026-11-26T00:31:11Z",
+      "category": "paper",
+      "summary": "提出知识图谱引导的本地LLM代理，解释智能家居时序行为。",
+      "keywords": [
+        "知识图谱",
+        "本地LLM",
+        "智能家居",
+        "行为监测"
+      ],
+      "value_score": 79,
+      "application_suggestion": "用于隐私保护的居家养老行为监测与异常预警。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
+      "url": "https://arxiv.org/abs/2611.35512v1",
+      "published_at": "2026-11-26T04:10:53Z",
+      "category": "paper",
+      "summary": "提出可复用参数化词控件，将提示词属性映射为连续视觉控制，并支持跨模型迁移。",
+      "keywords": [
+        "text-to-image",
+        "attribute control",
+        "prompt interface",
+        "multimodal"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于图像生成工具中颜色、位置等属性的精细化交互控制。"
+    },
+    {
+      "source": "arxiv",
+      "title": "AI writing on social media is associated with greater engagement and productivity",
+      "url": "https://arxiv.org/abs/2611.35492v1",
+      "published_at": "2026-11-26T03:54:46Z",
+      "category": "paper",
+      "summary": "分析LinkedIn近百万帖子，发现AI写作与更高互动和生产力相关。",
+      "keywords": [
+        "AI写作",
+        "社交媒体",
+        "互动率",
+        "生产力",
+        "LinkedIn"
+      ],
+      "value_score": 78,
+      "application_suggestion": "指导企业社媒内容策略，评估AI写作对互动影响。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Scaling Dataset Distillation to Large Vision-Language Models with Language-Label Mixing",
+      "url": "https://arxiv.org/abs/2611.35415v1",
+      "published_at": "2026-11-26T02:07:08Z",
+      "category": "paper",
+      "summary": "将数据蒸馏扩展到大型视觉语言模型，用语言标签混合提升少样本性能。",
+      "keywords": [
+        "数据蒸馏",
+        "视觉语言模型",
+        "标签混合",
+        "预训练模型"
+      ],
+      "value_score": 78,
+      "application_suggestion": "降低VLM微调数据成本，用于少样本下游适配。"
+    },
+    {
+      "source": "arxiv",
+      "title": "MoEXViz: Interactive Visualizations of Sparse Mixture-of-Experts",
+      "url": "https://arxiv.org/abs/2611.35407v1",
+      "published_at": "2026-11-26T01:49:52Z",
+      "category": "tool",
+      "summary": "开源浏览器端稀疏MoE可视化平台，支持路由、专家与计算路径分析。",
+      "keywords": [
+        "稀疏MoE",
+        "可视化",
+        "路由分析",
+        "开源工具"
+      ],
+      "value_score": 76,
+      "application_suggestion": "用于MoE模型审计、调试、可解释分析与教学。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Statistical Guarantees for Probabilistic Circuit Parameter Learning",
+      "url": "https://arxiv.org/abs/2611.35434v1",
+      "published_at": "2026-11-26T02:39:03Z",
+      "category": "paper",
+      "summary": "研究概率电路参数学习的统计保证，给出样本复杂度等理论分析。",
+      "keywords": [
+        "概率电路",
+        "参数学习",
+        "样本复杂度",
+        "统计保证"
+      ],
+      "value_score": 74,
+      "application_suggestion": "为概率电路训练评估与模型选择提供理论依据。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Knowing Without Naming: Availability Without Accessibility in Language Models, and the Tip-of-the-Tongue Talk That Misses It",
+      "url": "https://arxiv.org/abs/2611.35380v1",
+      "published_at": "2026-11-26T01:07:30Z",
+      "category": "paper",
+      "summary": "研究语言模型“知道但说不出”现象，并检验其自我报告是否可靠。",
+      "keywords": [
+        "语言模型",
+        "舌尖现象",
+        "知识可及性",
+        "双语评测"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于诊断模型知识提取与自我认知可靠性。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
+      "url": "https://arxiv.org/abs/2611.35539v1",
+      "published_at": "2026-11-26T04:44:55Z",
+      "category": "paper",
+      "summary": "提出基于自传组织的人工智能功能自我框架，讨论实现多重性、内容相似与道德考量。",
+      "keywords": [
+        "AI welfare",
+        "functional self",
+        "moral considerability",
+        "agent identity"
+      ],
+      "value_score": 68,
+      "application_suggestion": "用于AI福利与伦理评估，以及智能体身份连续性设计。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Customer Segmentation and Purchase Prediction Using Explainable AI",
+      "url": "https://arxiv.org/abs/2611.35373v1",
+      "published_at": "2026-11-26T00:44:48Z",
+      "category": "paper",
+      "summary": "用可解释AI评估客户分群对购买预测的增益及模型解释性差异。",
+      "keywords": [
+        "客户分群",
+        "购买预测",
+        "可解释AI",
+        "分类器"
+      ],
+      "value_score": 68,
+      "application_suggestion": "用于零售客户洞察与营销预测模型评估。"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 2,
-    "analyzed_ok": 2,
+    "published": 30,
+    "analyzed_ok": 30,
     "pending": 0,
     "source_distribution": {
-      "hackernews": 2
+      "arxiv": 30
     },
     "category_distribution": {
-      "industry": 1,
+      "paper": 28,
+      "framework": 1,
       "tool": 1
     },
     "collected_source_distribution": {
@@ -58,8 +516,9 @@
       "shopify-allbirds": 20
     },
     "collected_category_distribution": {
-      "other": 138,
-      "industry": 1,
+      "other": 110,
+      "paper": 28,
+      "framework": 1,
       "tool": 1
     }
   },
@@ -136,8 +595,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-11-30T02:05:40.567Z",
-    "last_run_at": "2026-11-30T02:05:34.721Z",
+    "generated_at": "2026-11-30T02:27:16.759Z",
+    "last_run_at": "2026-11-30T02:26:41.050Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -145,14 +604,14 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 1.4,
+    "llm_success_rate": 21.4,
     "total": 140,
-    "analyzed_ok": 2,
+    "analyzed_ok": 30,
     "pending": 0,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 138,
-      "ok": 2
+      "duplicate_history": 110,
+      "ok": 30
     },
     "by_source": {
       "arxiv": 30,
@@ -176,42 +635,499 @@
   "history": [
     {
       "date": "2026-11-30",
-      "generated_at": "2026-11-30T02:05:40.567Z",
+      "generated_at": "2026-11-30T02:27:16.759Z",
       "total": 140,
-      "published": 2,
+      "published": 30,
       "items": [
         {
-          "source": "hackernews",
-          "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-          "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-          "published_at": "2026-11-30T00:53:27Z",
-          "category": "industry",
-          "summary": "报道称 Nvidia 第四季度游戏 GPU 供应再削减 20-30%，或加剧缺货与价格波动。",
+          "source": "arxiv",
+          "title": "From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search",
+          "url": "https://arxiv.org/abs/2611.35508v1",
+          "published_at": "2026-11-26T04:08:13Z",
+          "category": "paper",
+          "summary": "联合挖掘商品与用户交互，学习行为驱动的VLM排序，实现电商图搜从相似到精确匹配。",
           "keywords": [
-            "Nvidia",
-            "GPU供应",
-            "游戏显卡",
-            "Q4",
-            "缺货"
+            "e-commerce search",
+            "VLM ranking",
+            "multimodal retrieval",
+            "user behavior"
           ],
-          "value_score": 78,
-          "application_suggestion": "关注显卡库存与价格走势，提前调整采购、定价和供应链计划。"
+          "value_score": 86,
+          "application_suggestion": "用于电商以图搜同款，利用行为信号提升规格精确匹配与排序。"
         },
         {
-          "source": "hackernews",
-          "title": "Marmot, an Alternative Go Compiler",
-          "url": "https://marmot.gaurav.zip/",
-          "published_at": "2026-11-27T12:18:04Z",
-          "category": "tool",
-          "summary": "Marmot：替代性 Go 编译器，可能提供不同实现路径与优化方案。",
+          "source": "arxiv",
+          "title": "Where, What, and How to Forget: A Causal-Geometric Framework for Selective Capability Unlearning",
+          "url": "https://arxiv.org/abs/2611.35555v1",
+          "published_at": "2026-11-26T05:03:35Z",
+          "category": "paper",
+          "summary": "提出因果几何框架定位能力中介表示并选择性遗忘，兼顾抗恢复与保留其他功能。",
           "keywords": [
-            "Go编译器",
-            "Marmot",
-            "替代实现",
-            "编译优化"
+            "capability unlearning",
+            "causal geometry",
+            "LLM safety",
+            "model editing"
           ],
-          "value_score": 70,
-          "application_suggestion": "可用于研究 Go 编译优化、构建实验性工具链或评估迁移可行性。"
+          "value_score": 85,
+          "application_suggestion": "用于大模型敏感能力卸载与合规治理，减少对通用能力的误伤。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Noise-Enabled Event-Domain Computing for Memristive Neural Hardware",
+          "url": "https://arxiv.org/abs/2611.35442v1",
+          "published_at": "2026-11-26T02:52:11Z",
+          "category": "paper",
+          "summary": "利用器件噪声在忆阻阵列产生随机事件，实现事件域神经计算。",
+          "keywords": [
+            "忆阻器",
+            "事件域计算",
+            "噪声",
+            "神经形态硬件",
+            "随机事件"
+          ],
+          "value_score": 85,
+          "application_suggestion": "用于低功耗神经形态芯片与模拟存内计算系统。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Endogenous Forgetting in RL Post-Training",
+          "url": "https://arxiv.org/abs/2611.35529v1",
+          "published_at": "2026-11-26T04:31:05Z",
+          "category": "paper",
+          "summary": "研究RL后训练中因数据分布非平稳导致的内生遗忘，并通过控制实验分析其机制。",
+          "keywords": [
+            "RL post-training",
+            "catastrophic forgetting",
+            "LLM",
+            "data distribution"
+          ],
+          "value_score": 84,
+          "application_suggestion": "设计持续强化学习训练策略，缓解能力遗忘并保持旧行为。"
+        },
+        {
+          "source": "arxiv",
+          "title": "TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair",
+          "url": "https://arxiv.org/abs/2611.35485v1",
+          "published_at": "2026-11-26T03:45:15Z",
+          "category": "paper",
+          "summary": "提出TIDIER/SSM，基于知识引导检测、解释并修复文生图仇恨与偏见。",
+          "keywords": [
+            "文生图安全",
+            "仇恨检测",
+            "语义安全边界",
+            "多模态知识",
+            "偏见修复"
+          ],
+          "value_score": 84,
+          "application_suggestion": "部署于文生图平台内容审核与生成后修复。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Four Tokens to Find Waldo: Steering Deterministic Visual Search in Frozen VLMs",
+          "url": "https://arxiv.org/abs/2611.35551v1",
+          "published_at": "2026-11-26T04:58:51Z",
+          "category": "paper",
+          "summary": "用四个令牌引导冻结VLM进行确定性视觉搜索，避免全骨干强化学习并降低延迟。",
+          "keywords": [
+            "VLM",
+            "visual search",
+            "frozen model",
+            "prompt steering"
+          ],
+          "value_score": 83,
+          "application_suggestion": "用于电商、文档图像等细粒度目标检索，实现低延迟视觉搜索。"
+        },
+        {
+          "source": "arxiv",
+          "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+          "url": "https://arxiv.org/abs/2611.35465v1",
+          "published_at": "2026-11-26T03:23:48Z",
+          "category": "paper",
+          "summary": "提出VideoNPC，用多模态记忆与预测控制进行长视频证据导航理解。",
+          "keywords": [
+            "长视频理解",
+            "智能体",
+            "多模态记忆",
+            "预测控制",
+            "证据检索"
+          ],
+          "value_score": 83,
+          "application_suggestion": "用于长视频问答、监控检索与会议/课程内容分析。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)",
+          "url": "https://arxiv.org/abs/2611.35556v1",
+          "published_at": "2026-11-26T05:09:43Z",
+          "category": "paper",
+          "summary": "研究LLM智能体何时自愿通信及通信对任务表现的影响，并基于人类社会学习理论检验其条件。",
+          "keywords": [
+            "LLM agents",
+            "voluntary communication",
+            "social learning",
+            "multi-agent"
+          ],
+          "value_score": 82,
+          "application_suggestion": "设计多智能体消息板与协作机制，降低通信成本并提升任务表现。"
+        },
+        {
+          "source": "arxiv",
+          "title": "DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
+          "url": "https://arxiv.org/abs/2611.35509v1",
+          "published_at": "2026-11-26T04:08:59Z",
+          "category": "paper",
+          "summary": "DuoEdit仅学习删除与插入两个基元操作，实现组合式局部视频编辑并协调场景效果。",
+          "keywords": [
+            "video editing",
+            "local editing",
+            "primitive operators",
+            "compositional"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于短视频与影视后期局部对象增删及场景协调编辑。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Integrating Simulation and Machine Learning for Autonomous Aerial Combat Agents",
+          "url": "https://arxiv.org/abs/2611.35490v1",
+          "published_at": "2026-11-26T03:53:21Z",
+          "category": "paper",
+          "summary": "结合仿真与机器学习，构建超视距空战决策支持与自主框架。",
+          "keywords": [
+            "空战仿真",
+            "机器学习",
+            "自主决策",
+            "决策支持",
+            "BVR"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于空战训练仿真、战术决策辅助与无人机自主控制。"
+        },
+        {
+          "source": "arxiv",
+          "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+          "url": "https://arxiv.org/abs/2611.35455v1",
+          "published_at": "2026-11-26T03:05:27Z",
+          "category": "paper",
+          "summary": "过程级研究测试时学习对深度研究智能体的改变，并提出FINDER修复。",
+          "keywords": [
+            "测试时学习",
+            "深度研究",
+            "智能体",
+            "过程分析",
+            "故障修复"
+          ],
+          "value_score": 82,
+          "application_suggestion": "改进检索研究智能体的经验学习与错误修复机制。"
+        },
+        {
+          "source": "arxiv",
+          "title": "SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair",
+          "url": "https://arxiv.org/abs/2611.35437v1",
+          "published_at": "2026-11-26T02:44:09Z",
+          "category": "paper",
+          "summary": "提出IP级RTL安全基准，统一评测大模型漏洞检测、定位与修复能力。",
+          "keywords": [
+            "RTL安全",
+            "LLM",
+            "漏洞检测",
+            "基准测试",
+            "IP级"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于RTL安全评测、漏洞定位与自动修复流程验证。"
+        },
+        {
+          "source": "arxiv",
+          "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+          "url": "https://arxiv.org/abs/2611.35375v1",
+          "published_at": "2026-11-26T00:51:31Z",
+          "category": "paper",
+          "summary": "研究可执行世界状态程序何时提升视频推理、生成与具身规划表现。",
+          "keywords": [
+            "视频推理",
+            "世界状态",
+            "可执行程序",
+            "具身规划"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于视频理解生成及具身智能规划系统构建。"
+        },
+        {
+          "source": "arxiv",
+          "title": "TASTE: Time-Aware Sequential Evidence Selection with Adaptive Stopping for Time-Sensitive Question Answering",
+          "url": "https://arxiv.org/abs/2611.35454v1",
+          "published_at": "2026-11-26T03:05:17Z",
+          "category": "paper",
+          "summary": "提出TASTE，联合学习时序证据选择与自适应停止，提升时间敏感问答。",
+          "keywords": [
+            "时间敏感问答",
+            "证据选择",
+            "自适应停止",
+            "时序特征"
+          ],
+          "value_score": 81,
+          "application_suggestion": "用于新闻核查、时效问答与动态知识检索系统。"
+        },
+        {
+          "source": "arxiv",
+          "title": "STAGE-Med: A Multi-Agent Framework for Interactive Medical Diagnosis Based on Structured Action Spaces and Global Exploration",
+          "url": "https://arxiv.org/abs/2611.35332v1",
+          "published_at": "2026-11-25T23:50:53Z",
+          "category": "framework",
+          "summary": "提出结构化动作空间与全局探索的医疗多智能体交互诊断框架。",
+          "keywords": [
+            "医疗诊断",
+            "多智能体",
+            "结构化动作空间",
+            "全局探索"
+          ],
+          "value_score": 81,
+          "application_suggestion": "用于临床辅助诊断与病例推理流程优化。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies",
+          "url": "https://arxiv.org/abs/2611.35547v1",
+          "published_at": "2026-11-26T04:53:37Z",
+          "category": "paper",
+          "summary": "研究多智能体社会多样性、交互拓扑与地位如何导致集体智能或集体错误。",
+          "keywords": [
+            "multi-agent",
+            "collective intelligence",
+            "social epistemology",
+            "diversity"
+          ],
+          "value_score": 80,
+          "application_suggestion": "优化多智能体角色配置与交互拓扑，抑制群体错误并提升协作质量。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Beyond Automation: How LLMs Change Human Penetration Testing",
+          "url": "https://arxiv.org/abs/2611.35470v1",
+          "published_at": "2026-11-26T03:26:40Z",
+          "category": "paper",
+          "summary": "通过调查与对照实验，揭示LLM如何改变人工渗透测试协作流程。",
+          "keywords": [
+            "LLM",
+            "渗透测试",
+            "人机协作",
+            "网络安全",
+            "实证研究"
+          ],
+          "value_score": 80,
+          "application_suggestion": "设计LLM辅助渗透测试流程、培训与安全评估工具。"
+        },
+        {
+          "source": "arxiv",
+          "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+          "url": "https://arxiv.org/abs/2611.35443v1",
+          "published_at": "2026-11-26T02:52:14Z",
+          "category": "paper",
+          "summary": "研究持久智能体记忆中被更正事实的后代结论修复，比较谱系与陈旧状态。",
+          "keywords": [
+            "智能体记忆",
+            "依赖修复",
+            "陈旧状态",
+            "溯源图",
+            "LLM"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于长期记忆智能体的知识更新与错误结论修复。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Token-Level Credit Assignment via In-Context Value Learning",
+          "url": "https://arxiv.org/abs/2611.35388v1",
+          "published_at": "2026-11-26T01:18:09Z",
+          "category": "paper",
+          "summary": "通过上下文价值学习实现长程任务中的token级信用分配，稳定强化学习训练。",
+          "keywords": [
+            "强化学习",
+            "信用分配",
+            "价值函数",
+            "长程任务"
+          ],
+          "value_score": 80,
+          "application_suggestion": "提升LLM推理与长任务RLHF训练的稳定性和效率。"
+        },
+        {
+          "source": "arxiv",
+          "title": "When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation",
+          "url": "https://arxiv.org/abs/2611.35494v1",
+          "published_at": "2026-11-26T03:56:20Z",
+          "category": "paper",
+          "summary": "提出租赁合同解释可信度评估框架，从法律正确性、证据完整性与拒答适当性衡量。",
+          "keywords": [
+            "trustworthiness",
+            "lease interpretation",
+            "LLM evaluation",
+            "legal AI"
+          ],
+          "value_score": 79,
+          "application_suggestion": "用于法律合同问答系统可信度审核与高风险场景评测。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+          "url": "https://arxiv.org/abs/2611.35460v1",
+          "published_at": "2026-11-26T03:11:57Z",
+          "category": "paper",
+          "summary": "构建Game408数据集，细粒度监督长程叙事游戏中的线索推理与行动。",
+          "keywords": [
+            "叙事游戏",
+            "长程推理",
+            "数据集",
+            "智能体",
+            "行动执行"
+          ],
+          "value_score": 79,
+          "application_suggestion": "训练游戏AI、叙事推理智能体与复杂任务规划评测。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+          "url": "https://arxiv.org/abs/2611.35363v1",
+          "published_at": "2026-11-26T00:31:11Z",
+          "category": "paper",
+          "summary": "提出知识图谱引导的本地LLM代理，解释智能家居时序行为。",
+          "keywords": [
+            "知识图谱",
+            "本地LLM",
+            "智能家居",
+            "行为监测"
+          ],
+          "value_score": 79,
+          "application_suggestion": "用于隐私保护的居家养老行为监测与异常预警。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
+          "url": "https://arxiv.org/abs/2611.35512v1",
+          "published_at": "2026-11-26T04:10:53Z",
+          "category": "paper",
+          "summary": "提出可复用参数化词控件，将提示词属性映射为连续视觉控制，并支持跨模型迁移。",
+          "keywords": [
+            "text-to-image",
+            "attribute control",
+            "prompt interface",
+            "multimodal"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于图像生成工具中颜色、位置等属性的精细化交互控制。"
+        },
+        {
+          "source": "arxiv",
+          "title": "AI writing on social media is associated with greater engagement and productivity",
+          "url": "https://arxiv.org/abs/2611.35492v1",
+          "published_at": "2026-11-26T03:54:46Z",
+          "category": "paper",
+          "summary": "分析LinkedIn近百万帖子，发现AI写作与更高互动和生产力相关。",
+          "keywords": [
+            "AI写作",
+            "社交媒体",
+            "互动率",
+            "生产力",
+            "LinkedIn"
+          ],
+          "value_score": 78,
+          "application_suggestion": "指导企业社媒内容策略，评估AI写作对互动影响。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Scaling Dataset Distillation to Large Vision-Language Models with Language-Label Mixing",
+          "url": "https://arxiv.org/abs/2611.35415v1",
+          "published_at": "2026-11-26T02:07:08Z",
+          "category": "paper",
+          "summary": "将数据蒸馏扩展到大型视觉语言模型，用语言标签混合提升少样本性能。",
+          "keywords": [
+            "数据蒸馏",
+            "视觉语言模型",
+            "标签混合",
+            "预训练模型"
+          ],
+          "value_score": 78,
+          "application_suggestion": "降低VLM微调数据成本，用于少样本下游适配。"
+        },
+        {
+          "source": "arxiv",
+          "title": "MoEXViz: Interactive Visualizations of Sparse Mixture-of-Experts",
+          "url": "https://arxiv.org/abs/2611.35407v1",
+          "published_at": "2026-11-26T01:49:52Z",
+          "category": "tool",
+          "summary": "开源浏览器端稀疏MoE可视化平台，支持路由、专家与计算路径分析。",
+          "keywords": [
+            "稀疏MoE",
+            "可视化",
+            "路由分析",
+            "开源工具"
+          ],
+          "value_score": 76,
+          "application_suggestion": "用于MoE模型审计、调试、可解释分析与教学。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Statistical Guarantees for Probabilistic Circuit Parameter Learning",
+          "url": "https://arxiv.org/abs/2611.35434v1",
+          "published_at": "2026-11-26T02:39:03Z",
+          "category": "paper",
+          "summary": "研究概率电路参数学习的统计保证，给出样本复杂度等理论分析。",
+          "keywords": [
+            "概率电路",
+            "参数学习",
+            "样本复杂度",
+            "统计保证"
+          ],
+          "value_score": 74,
+          "application_suggestion": "为概率电路训练评估与模型选择提供理论依据。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Knowing Without Naming: Availability Without Accessibility in Language Models, and the Tip-of-the-Tongue Talk That Misses It",
+          "url": "https://arxiv.org/abs/2611.35380v1",
+          "published_at": "2026-11-26T01:07:30Z",
+          "category": "paper",
+          "summary": "研究语言模型“知道但说不出”现象，并检验其自我报告是否可靠。",
+          "keywords": [
+            "语言模型",
+            "舌尖现象",
+            "知识可及性",
+            "双语评测"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于诊断模型知识提取与自我认知可靠性。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
+          "url": "https://arxiv.org/abs/2611.35539v1",
+          "published_at": "2026-11-26T04:44:55Z",
+          "category": "paper",
+          "summary": "提出基于自传组织的人工智能功能自我框架，讨论实现多重性、内容相似与道德考量。",
+          "keywords": [
+            "AI welfare",
+            "functional self",
+            "moral considerability",
+            "agent identity"
+          ],
+          "value_score": 68,
+          "application_suggestion": "用于AI福利与伦理评估，以及智能体身份连续性设计。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Customer Segmentation and Purchase Prediction Using Explainable AI",
+          "url": "https://arxiv.org/abs/2611.35373v1",
+          "published_at": "2026-11-26T00:44:48Z",
+          "category": "paper",
+          "summary": "用可解释AI评估客户分群对购买预测的增益及模型解释性差异。",
+          "keywords": [
+            "客户分群",
+            "购买预测",
+            "可解释AI",
+            "分类器"
+          ],
+          "value_score": 68,
+          "application_suggestion": "用于零售客户洞察与营销预测模型评估。"
         }
       ]
     },
