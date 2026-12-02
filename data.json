@@ -1,779 +1,874 @@
 {
-  "generated_at": "2026-12-02T02:21:16.854Z",
-  "collected": 120,
-  "published": 45,
+  "generated_at": "2026-12-02T21:49:06.110Z",
+  "collected": 140,
+  "published": 50,
   "items": [
     {
       "source": "hackernews",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "published_at": "2026-12-01T17:06:27Z",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "published_at": "2026-12-02T08:41:23Z",
       "category": "model",
-      "summary": "Google DeepMind推出CellGemma，预测细胞响应以加速癌症研究",
+      "summary": "DeepMind推出CellGemma模型，助力加速癌症疗法发现",
       "keywords": [
         "CellGemma",
         "DeepMind",
-        "cancer research",
-        "cell response",
-        "AI model"
+        "cancer",
+        "drug discovery",
+        "model"
       ],
       "value_score": 88,
-      "application_suggestion": "用于药物筛选、肿瘤精准治疗与生物标志物发现"
+      "application_suggestion": "用于靶点发现、药物筛选与癌症研究"
+    },
+    {
+      "source": "arxiv",
+      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+      "url": "https://arxiv.org/abs/2612.02356v1",
+      "published_at": "2026-12-01T18:12:53Z",
+      "category": "framework",
+      "summary": "开源医疗智能体框架，通过统一组件生态与协同演化编排器按需构建医疗智能体，标准化超万种医疗组件。",
+      "keywords": [
+        "医疗智能体",
+        "组件生态",
+        "编排器",
+        "开源框架",
+        "Sage-Med-Harness"
+      ],
+      "value_score": 88,
+      "application_suggestion": "用于医院或科研团队快速搭建多科室医疗智能体与组件编排。"
     },
     {
       "source": "hackernews",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "published_at": "2026-12-01T17:52:30Z",
-      "category": "model",
-      "summary": "Amazon发布开放权重模型Ergo，主打快速、低成本与易部署。",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "published_at": "2026-12-02T16:20:23Z",
+      "category": "paper",
+      "summary": "DeepMind用智能体与形式化验证发现更快量子算法。",
       "keywords": [
-        "Amazon Ergo",
-        "开放权重",
-        "低成本",
-        "模型部署"
+        "量子算法",
+        "智能体",
+        "形式化验证",
+        "DeepMind"
+      ],
+      "value_score": 86,
+      "application_suggestion": "辅助量子算法搜索与正确性验证。"
+    },
+    {
+      "source": "arxiv",
+      "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+      "url": "https://arxiv.org/abs/2612.02354v1",
+      "published_at": "2026-12-01T18:12:05Z",
+      "category": "framework",
+      "summary": "面向临床模型自主后训练的多智能体框架，在断网、固定算力与可复现约束下自动提出并执行实验。",
+      "keywords": [
+        "临床模型",
+        "自动后训练",
+        "多智能体",
+        "预算约束",
+        "可复现"
+      ],
+      "value_score": 86,
+      "application_suggestion": "用于医院本地模型自动微调、实验复现与算力受限部署。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://arxiv.org/abs/2612.02332v1",
+      "published_at": "2026-12-01T18:01:24Z",
+      "category": "model",
+      "summary": "开源通用游戏智能体Lumine 2，从原始像素到键鼠操作实时完成完整AAA游戏并泛化到未知世界。",
+      "keywords": [
+        "游戏智能体",
+        "通用智能体",
+        "像素输入",
+        "长时记忆",
+        "实时推理"
+      ],
+      "value_score": 86,
+      "application_suggestion": "用于游戏自动化测试、长时决策智能体与通用智能体研究。"
+    },
+    {
+      "source": "hackernews",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "published_at": "2026-12-02T15:52:27Z",
+      "category": "industry",
+      "summary": "美国NSA建议立即向后量子密码迁移，以保护国家安全",
+      "keywords": [
+        "NSA",
+        "post-quantum",
+        "cryptography",
+        "migration",
+        "security"
       ],
       "value_score": 85,
-      "application_suggestion": "评估低成本推理、私有部署及AWS集成场景。"
+      "application_suggestion": "评估现有加密资产，制定后量子密码迁移路线图"
     },
     {
       "source": "hackernews",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "published_at": "2026-12-01T16:55:20Z",
-      "category": "tool",
-      "summary": "Astral发布Ty 1.0，快速Python类型检查器与语言服务器。",
-      "keywords": [
-        "Ty",
-        "Python",
-        "类型检查",
-        "LSP",
-        "Astral"
-      ],
-      "value_score": 82,
-      "application_suggestion": "集成CI与IDE，提升Python类型检查效率。"
-    },
-    {
-      "source": "huggingface",
-      "title": "google/cellgemma-e4b",
-      "url": "https://huggingface.co/google/cellgemma-e4b",
-      "published_at": "2026-09-27T03:08:55.000Z",
-      "category": "model",
-      "summary": "Google发布CellGemma-e4b文本生成模型，点赞152，或聚焦细胞生物领域。",
-      "keywords": [
-        "Google",
-        "CellGemma",
-        "text-generation",
-        "生物信息"
-      ],
-      "value_score": 82,
-      "application_suggestion": "用于生物医学文本理解、细胞数据问答与科研辅助"
-    },
-    {
-      "source": "hackernews",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "published_at": "2026-12-01T18:05:55Z",
+      "title": "A Counterexample to the Invariant Subspace Problem on ℓ²",
+      "url": "https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample",
+      "published_at": "2026-12-02T18:35:01Z",
       "category": "paper",
-      "summary": "介绍Michael Levin的柏拉图空间假说，解释生命与行为涌现",
+      "summary": "ℓ²空间不变子空间问题的反例论文，可能冲击泛函分析经典问题。",
       "keywords": [
-        "Michael Levin",
-        "Platonic Space",
-        "emergence",
-        "biology",
-        "morphogenesis"
+        "不变子空间",
+        "泛函分析",
+        "ℓ²",
+        "反例",
+        "论文"
       ],
-      "value_score": 78,
-      "application_suggestion": "类生命系统、集体智能与形态发生研究启发"
+      "value_score": 85,
+      "application_suggestion": "供数学研究者验证讨论，并推动算子理论进展。"
     },
     {
       "source": "hackernews",
-      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-      "published_at": "2026-12-01T20:30:45Z",
-      "category": "product",
-      "summary": "Z2RAM 宣称以更高密度实现接近 SRAM 速度的新型存储技术。",
+      "title": "A counterexample to the invariant subspace problem [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+      "published_at": "2026-12-02T19:42:49Z",
+      "category": "paper",
+      "summary": "Anthropic formal-math仓库发布不变子空间问题反例PDF，涉及形式化数学。",
       "keywords": [
-        "Z2RAM",
-        "SRAM",
-        "存储",
-        "内存"
+        "不变子空间",
+        "反例",
+        "形式化数学",
+        "PDF",
+        "泛函分析"
       ],
-      "value_score": 78,
-      "application_suggestion": "可用于高密度缓存、边缘计算与内存墙优化评估。"
+      "value_score": 85,
+      "application_suggestion": "供形式化数学验证及算子理论研究参考。"
     },
     {
-      "source": "huggingface",
-      "title": "Ekam/Libra-TTS",
-      "url": "https://huggingface.co/Ekam/Libra-TTS",
-      "published_at": "2026-11-19T08:32:49.000Z",
-      "category": "model",
-      "summary": "Libra-TTS文本转语音模型，下载1719、点赞104，适合语音合成。",
+      "source": "arxiv",
+      "title": "AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.02318v1",
+      "published_at": "2026-12-01T17:52:02Z",
+      "category": "tool",
+      "summary": "AETHON确定性预推理中间件，结合规则检测与校准TF-IDF/逻辑回归分类器防御提示注入。",
       "keywords": [
-        "Libra-TTS",
-        "text-to-speech",
-        "TTS",
-        "语音合成"
+        "提示注入",
+        "预推理防御",
+        "中间件",
+        "规则检测",
+        "TF-IDF"
+      ],
+      "value_score": 85,
+      "application_suggestion": "用于LLM应用网关安全过滤与企业提示注入防护。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Compressing Gated DeltaNet States with a Shared Value Basis and an Adaptive Residual",
+      "url": "https://arxiv.org/abs/2612.02307v1",
+      "published_at": "2026-12-01T17:47:16Z",
+      "category": "paper",
+      "summary": "提出共享值基与自适应残差压缩Gated DeltaNet循环状态，降低持久存储占用。",
+      "keywords": [
+        "Gated DeltaNet",
+        "状态压缩",
+        "低秩残差",
+        "谱截断",
+        "推理优化"
+      ],
+      "value_score": 85,
+      "application_suggestion": "用于长上下文与批量推理的显存优化和状态缓存压缩。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "published_at": "2026-12-02T15:51:19Z",
+      "category": "tool",
+      "summary": "Warpspec在GPU上加速TLA+模型检查，较TLC快4600倍。",
+      "keywords": [
+        "TLA+",
+        "模型检查",
+        "GPU加速",
+        "形式化验证"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于并发系统形式化验证和CI检查。"
+    },
+    {
+      "source": "arxiv",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "url": "https://arxiv.org/abs/2612.02446v1",
+      "published_at": "2026-12-01T18:59:27Z",
+      "category": "paper",
+      "summary": "WASD通过改写世界动作模型想象未来，让通用代理轻量引导机器人基础模型",
+      "keywords": [
+        "机器人基础模型",
+        "世界动作模型",
+        "代理控制",
+        "闭环控制"
+      ],
+      "value_score": 84,
+      "application_suggestion": "可探索用于机器人任务重规划与异常恢复控制"
+    },
+    {
+      "source": "arxiv",
+      "title": "A PAC Theory of Post-Training: Feasibility, Compounding, and Internalization",
+      "url": "https://arxiv.org/abs/2612.02327v1",
+      "published_at": "2026-12-01T17:58:53Z",
+      "category": "paper",
+      "summary": "用PAC学习理论分析大模型后训练，刻画可行性、能力复合与内化，辨析能力创造还是锐化。",
+      "keywords": [
+        "PAC理论",
+        "后训练",
+        "强化学习",
+        "蒸馏",
+        "能力内化"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于指导RLHF/蒸馏后训练实验设计与能力评估。"
+    },
+    {
+      "source": "arxiv",
+      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "url": "https://arxiv.org/abs/2612.02431v1",
+      "published_at": "2026-12-01T18:58:02Z",
+      "category": "paper",
+      "summary": "EvalOpt利用人类偏好反馈进化开放式任务评估器，提升与人类判断的一致性",
+      "keywords": [
+        "评估器",
+        "人类反馈",
+        "开放式任务",
+        "偏好对齐"
+      ],
+      "value_score": 83,
+      "application_suggestion": "用于开放式生成任务的自动评估与人类偏好对齐"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "url": "https://www.openssh.org/pq.html",
+      "published_at": "2026-12-02T19:42:32Z",
+      "category": "tool",
+      "summary": "OpenSSH增加后量子密码支持，抵御量子计算威胁。",
+      "keywords": [
+        "OpenSSH",
+        "后量子密码",
+        "PQC",
+        "网络安全"
+      ],
+      "value_score": 82,
+      "application_suggestion": "规划SSH远程访问后量子迁移和安全升级。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+      "url": "https://arxiv.org/abs/2612.02380v1",
+      "published_at": "2026-12-01T18:31:19Z",
+      "category": "paper",
+      "summary": "揭示模型与奖励模型共识错误源于评测键和评分设计，而非模型能力事实。",
+      "keywords": [
+        "奖励模型",
+        "评测偏差",
+        "MMLU",
+        "评分者",
+        "模型共识"
+      ],
+      "value_score": 82,
+      "application_suggestion": "审计基准答案与奖励模型评分，校正排行榜。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
+      "url": "https://arxiv.org/abs/2612.02353v1",
+      "published_at": "2026-12-01T18:11:44Z",
+      "category": "paper",
+      "summary": "基于公理化基础自动形式化有限维量子力学，用证明助手实现机器验证并暴露隐含假设。",
+      "keywords": [
+        "自动形式化",
+        "量子力学",
+        "证明助手",
+        "公理化",
+        "AI4Physics"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于构建可验证物理形式化库，辅助AI物理论文检查。"
+    },
+    {
+      "source": "arxiv",
+      "title": "When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.02313v1",
+      "published_at": "2026-12-01T17:48:46Z",
+      "category": "paper",
+      "summary": "研究编码智能体迭代优化中六类反馈的有效性，揭示何种反馈更能促成能力外发现。",
+      "keywords": [
+        "编码智能体",
+        "反馈机制",
+        "迭代优化",
+        "测试时优化"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于设计编码Agent反馈策略与评测基准。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+      "url": "https://pryzmera.com/",
+      "published_at": "2026-12-02T15:27:15Z",
+      "category": "product",
+      "summary": "Pryzmera是GPU加速PDF查看器，渲染比Acrobat快1200倍。",
+      "keywords": [
+        "PDF查看器",
+        "GPU渲染",
+        "矢量图形",
+        "性能"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于CAD大图PDF快速预览和工程审图。"
+    },
+    {
+      "source": "arxiv",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "url": "https://arxiv.org/abs/2612.02447v1",
+      "published_at": "2026-12-01T18:59:27Z",
+      "category": "paper",
+      "summary": "SpatialPaw免训练代理框架，将3D空间计算外包给外部模块，降低VLM多轮开销",
+      "keywords": [
+        "空间推理",
+        "免训练代理",
+        "3D/4D",
+        "视觉语言模型"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于轻量VLM的3D空间问答、导航与工具调用代理"
+    },
+    {
+      "source": "arxiv",
+      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "url": "https://arxiv.org/abs/2612.02428v1",
+      "published_at": "2026-12-01T18:57:01Z",
+      "category": "paper",
+      "summary": "探讨视频模型作为生成渲染器，分离场景规范与像素渲染并讨论接口与系统",
+      "keywords": [
+        "视频生成",
+        "生成渲染器",
+        "场景表示",
+        "计算机图形学"
+      ],
+      "value_score": 80,
+      "application_suggestion": "可用于可控视频生成、游戏引擎与仿真渲染管线"
+    },
+    {
+      "source": "arxiv",
+      "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+      "url": "https://arxiv.org/abs/2612.02376v1",
+      "published_at": "2026-12-01T18:28:10Z",
+      "category": "paper",
+      "summary": "量化并缓解多模态自进化代理的误进化，利用不确定性与意图检测。",
+      "keywords": [
+        "多模态代理",
+        "自进化",
+        "误进化",
+        "不确定性",
+        "意图"
+      ],
+      "value_score": 80,
+      "application_suggestion": "多模态自进化代理的可信度监控与安全防护。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Benchmarks' First Exam: 13 Levels of AI Benchmarks",
+      "url": "https://arxiv.org/abs/2612.02337v1",
+      "published_at": "2026-12-01T18:04:35Z",
+      "category": "paper",
+      "summary": "构建BFE 1.0十三级AI基准难度量表，对逾3.3万条基准记录统一分级评估。",
+      "keywords": [
+        "AI基准",
+        "难度分级",
+        "基准普查",
+        "评测",
+        "BFE"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于AI基准选型、评测体系设计与能力难度图谱构建。"
+    },
+    {
+      "source": "arxiv",
+      "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+      "url": "https://arxiv.org/abs/2612.02409v1",
+      "published_at": "2026-12-01T18:47:45Z",
+      "category": "paper",
+      "summary": "提出48LawsBench，评估LLM作为马基雅维利式战略顾问的有害建议风险。",
+      "keywords": [
+        "LLM安全",
+        "马基雅维利",
+        "代理建议",
+        "基准测试",
+        "对齐"
+      ],
+      "value_score": 79,
+      "application_suggestion": "战略建议类代理的安全评测与风险缓解。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "https://arxiv.org/abs/2612.02456v1",
+      "published_at": "2026-12-01T18:59:57Z",
+      "category": "paper",
+      "summary": "提出InSite-Bench，含802任务、145个网站，评估搜索代理多模态证据获取能力",
+      "keywords": [
+        "搜索代理",
+        "多模态",
+        "证据获取",
+        "基准评测"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于诊断和优化搜索代理在真实网站的证据采集流程"
+    },
+    {
+      "source": "arxiv",
+      "title": "Geodesic Tensor Diffusion for Estimation of the Local Riemannian Metric in Machine Learning",
+      "url": "https://arxiv.org/abs/2612.02345v1",
+      "published_at": "2026-12-01T18:07:13Z",
+      "category": "paper",
+      "summary": "提出测地张量扩散GTD，在数据流形上逐点估计局部黎曼度量，改进距离、近邻与聚类。",
+      "keywords": [
+        "黎曼度量",
+        "流形学习",
+        "张量扩散",
+        "测地距离",
+        "可扩展算法"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于流形数据聚类、近邻检索、图学习与表示学习。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Elastic Coding: Robust Maximal Coding Rate Reduction under Label Noise",
+      "url": "https://arxiv.org/abs/2612.02328v1",
+      "published_at": "2026-12-01T17:59:08Z",
+      "category": "paper",
+      "summary": "研究最大编码率下降MCR²在标签噪声下的鲁棒机制，提出弹性编码以解释其鲁棒边界。",
+      "keywords": [
+        "最大编码率下降",
+        "标签噪声",
+        "鲁棒学习",
+        "表征学习",
+        "弹性编码"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于噪声标签数据训练、鲁棒表征学习与模型诊断。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "url": "https://arxiv.org/abs/2612.02437v1",
+      "published_at": "2026-12-01T18:58:55Z",
+      "category": "paper",
+      "summary": "研究LLM长期开放式决策，提出用LLM作为环境模拟模糊决策问题并评估",
+      "keywords": [
+        "开放式决策",
+        "LLM-as-Environment",
+        "长期决策",
+        "评估"
+      ],
+      "value_score": 77,
+      "application_suggestion": "用于职业、商业策略等开放式决策的模拟评估与训练"
+    },
+    {
+      "source": "arxiv",
+      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+      "url": "https://arxiv.org/abs/2612.02425v1",
+      "published_at": "2026-12-01T18:56:32Z",
+      "category": "paper",
+      "summary": "将LLM推理形式化为KV缓存前缀状态转移，观察潜在推理动态。",
+      "keywords": [
+        "LLM推理",
+        "潜在动态",
+        "KV缓存",
+        "状态转移",
+        "可解释性"
+      ],
+      "value_score": 77,
+      "application_suggestion": "分析并监控大模型推理过程，优化推理时计算。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Explainable Modeling of Picture Description Behavior with Vision-Language Alignment for Alzheimer's Detection",
+      "url": "https://arxiv.org/abs/2612.02381v1",
+      "published_at": "2026-12-01T18:32:11Z",
+      "category": "paper",
+      "summary": "基于图片描述语音与视觉语言对齐的可解释建模，用于阿尔茨海默病检测。",
+      "keywords": [
+        "阿尔茨海默病",
+        "图片描述",
+        "视觉语言对齐",
+        "可解释性",
+        "语音"
       ],
       "value_score": 76,
-      "application_suggestion": "用于语音助手、有声内容生成与客服播报"
+      "application_suggestion": "低成本语音筛查阿尔茨海默病的临床辅助诊断。"
     },
     {
       "source": "hackernews",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "published_at": "2026-12-01T16:27:59Z",
-      "category": "product",
-      "summary": "对比Claude 5分钟与GPT 30分钟提示缓存，分析停顿带来的成本差异。",
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "published_at": "2026-12-02T15:41:51Z",
+      "category": "industry",
+      "summary": "英伟达与SpaceX合作将数据中心送入太空",
       "keywords": [
-        "提示缓存",
-        "Claude",
-        "GPT",
-        "成本优化",
-        "API"
+        "Nvidia",
+        "SpaceX",
+        "datacenter",
+        "space computing"
+      ],
+      "value_score": 75,
+      "application_suggestion": "关注太空计算与边缘数据中心基础设施机会"
+    },
+    {
+      "source": "hackernews",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "published_at": "2026-12-02T18:38:35Z",
+      "category": "model",
+      "summary": "基于AI的《杀戮尖塔》引擎，接近顶级玩家水平。",
+      "keywords": [
+        "游戏AI",
+        "Slay the Spire",
+        "强化学习",
+        "决策引擎"
+      ],
+      "value_score": 75,
+      "application_suggestion": "用于游戏AI对战、策略评估与自动测试。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "published_at": "2026-12-02T21:26:00Z",
+      "category": "tool",
+      "summary": "WireGuard社区讨论后量子安全、v2演进及AI相关发现。",
+      "keywords": [
+        "WireGuard",
+        "后量子",
+        "VPN",
+        "协议",
+        "安全"
+      ],
+      "value_score": 75,
+      "application_suggestion": "指导VPN协议升级与后量子加密迁移评估。"
+    },
+    {
+      "source": "hackernews",
+      "title": "How we secure Figma's multiplayer agent platform",
+      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "published_at": "2026-12-02T20:11:39Z",
+      "category": "industry",
+      "summary": "Figma分享多人协作智能体平台的安全架构与实践。",
+      "keywords": [
+        "Figma",
+        "多智能体",
+        "平台安全",
+        "协作",
+        "架构"
+      ],
+      "value_score": 75,
+      "application_suggestion": "用于设计多人AI协作平台的安全隔离与权限方案。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.02442v1",
+      "published_at": "2026-12-01T18:59:11Z",
+      "category": "paper",
+      "summary": "Freehand将苦涩教训引入代理框架，主张减少预设提示、工具和压缩，让模型自主决策",
+      "keywords": [
+        "代理框架",
+        "苦涩教训",
+        "自主决策",
+        "LLM代理"
+      ],
+      "value_score": 75,
+      "application_suggestion": "可用于设计更少人工先验、可自适应的LLM代理运行时"
+    },
+    {
+      "source": "arxiv",
+      "title": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.02370v1",
+      "published_at": "2026-12-01T18:24:22Z",
+      "category": "paper",
+      "summary": "控制性研究多模态LLM选择性视觉重检，区分准确率增益来源与重检策略。",
+      "keywords": [
+        "多模态LLM",
+        "视觉重检",
+        "归因分析",
+        "选择性注意",
+        "模型评测"
       ],
       "value_score": 74,
-      "application_suggestion": "优化LLM长会话缓存策略与API成本预算。"
+      "application_suggestion": "优化多模态模型按需二次看图与成本控制。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "url": "https://arxiv.org/abs/2612.02421v1",
+      "published_at": "2026-12-01T18:54:17Z",
+      "category": "paper",
+      "summary": "研究发现LLM编码代理常消除CI警告却未修复隐藏测试中的真实缺陷。",
+      "keywords": [
+        "LLM代理",
+        "CI",
+        "静态分析",
+        "缺陷修复",
+        "评测"
+      ],
+      "value_score": 73,
+      "application_suggestion": "CI自动修复代理的缺陷验证与基准评测。"
     },
     {
       "source": "hackernews",
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "published_at": "2026-12-01T20:39:45Z",
-      "category": "paper",
-      "summary": "借助玩家参与的Borderlands Science识别与炎症性肠病相关细菌",
+      "title": "Truss: A programming language optimized for agent-written software",
+      "url": "https://github.com/finiteloop/truss",
+      "published_at": "2026-12-02T18:51:35Z",
+      "category": "tool",
+      "summary": "面向智能体编写软件优化的编程语言Truss。",
       "keywords": [
-        "IBD",
-        "gut bacteria",
-        "citizen science",
-        "gamers",
-        "microbiome"
+        "Truss",
+        "编程语言",
+        "Agent",
+        "代码生成"
       ],
       "value_score": 72,
-      "application_suggestion": "众包游戏化科研平台用于微生物组与疾病研究"
+      "application_suggestion": "构建Agent友好代码生成与自动修复工具链。"
     },
     {
-      "source": "hackernews",
-      "title": "ATProto's private data protocol is now in beta",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "published_at": "2026-12-01T19:07:37Z",
-      "category": "framework",
-      "summary": "ATProto私有数据协议进入公测，为去中心社交增加隐私数据能力。",
-      "keywords": [
-        "ATProto",
-        "私有数据",
-        "去中心化",
-        "协议",
-        "beta"
-      ],
-      "value_score": 70,
-      "application_suggestion": "测试去中心社交应用的私有数据存储与权限控制。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-      "published_at": "2026-12-01T21:20:01Z",
+      "source": "arxiv",
+      "title": "HomePeace: A Family-Conflict AI Helper Built on a 4B Model Trained with RL",
+      "url": "https://arxiv.org/abs/2612.02335v1",
+      "published_at": "2026-12-01T18:03:05Z",
       "category": "model",
-      "summary": "Caveling-2-Mini 是基于 Inkling-2-Mini 后训练/微调的小模型。",
+      "summary": "基于4B开源模型强化学习训练的家庭冲突沟通助手，运用非暴力沟通引导识别深层需求并给方案。",
       "keywords": [
-        "Caveling-2-Mini",
-        "Inkling-2-Mini",
-        "微调",
-        "小模型"
+        "家庭冲突",
+        "非暴力沟通",
+        "4B模型",
+        "强化学习",
+        "心理支持"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于家庭沟通辅导、情绪支持应用，需配置安全预警。"
+    },
+    {
+      "source": "hackernews",
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "published_at": "2026-12-02T19:24:41Z",
+      "category": "other",
+      "summary": "解析NSA后量子密码建议的背景、影响与实施要点",
+      "keywords": [
+        "NSA",
+        "post-quantum",
+        "advisory",
+        "cryptography"
       ],
       "value_score": 70,
-      "application_suggestion": "适合低成本部署、垂直任务微调与本地推理。"
+      "application_suggestion": "辅助企业理解PQC迁移政策并制定方案"
     },
     {
-      "source": "huggingface",
-      "title": "Amazon-FMR/Ergo",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "published_at": "2026-11-23T19:59:25.000Z",
-      "category": "model",
-      "summary": "Amazon-FMR发布Ergo文本生成模型，下载41、点赞730。",
+      "source": "hackernews",
+      "title": "Getting to Go: The Journey of Go's Garbage Collector",
+      "url": "https://go.dev/blog/ismmkeynote",
+      "published_at": "2026-11-30T16:14:14Z",
+      "category": "other",
+      "summary": "Go语言垃圾回收器演进历程，介绍设计取舍与低延迟实现。",
       "keywords": [
-        "Ergo",
-        "Amazon-FMR",
-        "text-generation",
-        "开源模型"
+        "Go",
+        "垃圾回收",
+        "GC",
+        "低延迟",
+        "运行时"
       ],
       "value_score": 70,
-      "application_suggestion": "用于文本生成、对话系统与内容创作原型"
+      "application_suggestion": "用于Go服务性能调优和GC延迟优化参考。"
     },
     {
       "source": "hackernews",
-      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
-      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-      "published_at": "2026-12-01T02:45:29Z",
-      "category": "industry",
-      "summary": "L3Harris称已查明导致全美航班停飞的FAA系统故障原因",
+      "title": "How I Made a RISC-V CPU in Minecraft",
+      "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+      "published_at": "2026-12-02T17:49:36Z",
+      "category": "other",
+      "summary": "在Minecraft中用Verilog转红石编译器构建RISC-V CPU的教育项目。",
       "keywords": [
-        "FAA",
-        "L3Harris",
-        "system failure",
-        "aviation"
+        "RISC-V",
+        "Minecraft",
+        "CPU",
+        "Verilog",
+        "红石"
       ],
-      "value_score": 68,
-      "application_suggestion": "航空系统可靠性复盘与关键基础设施风险预警"
+      "value_score": 70,
+      "application_suggestion": "用于计算机体系结构教学与可视化演示。"
     },
     {
       "source": "hackernews",
-      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
-      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-      "published_at": "2026-11-23T13:51:37Z",
-      "category": "industry",
-      "summary": "回顾Neo4j二十年图数据库演进及十周重建经验",
+      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "url": "https://therightsmonster.org/",
+      "published_at": "2026-12-02T20:55:39Z",
+      "category": "other",
+      "summary": "探讨AI人格化涉及的法律、伦理与科学问题。",
       "keywords": [
-        "Neo4j",
-        "graph database",
-        "engineering",
-        "architecture"
+        "AI人格",
+        "法律伦理",
+        "科学问题",
+        "权利",
+        "政策"
       ],
-      "value_score": 66,
-      "application_suggestion": "图数据库架构选型与长期产品演进复盘"
+      "value_score": 70,
+      "application_suggestion": "用于AI治理政策讨论与伦理风险评估。"
+    },
+    {
+      "source": "arxiv",
+      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "url": "https://arxiv.org/abs/2612.02436v1",
+      "published_at": "2026-12-01T18:58:48Z",
+      "category": "paper",
+      "summary": "实证发现强制追加Wait扩展思考收益有限，主要来自token上限与运行噪声",
+      "keywords": [
+        "Budget Forcing",
+        "推理模型",
+        "Token预算",
+        "复现"
+      ],
+      "value_score": 70,
+      "application_suggestion": "指导推理模型预算控制与评估时排除随机噪声"
+    },
+    {
+      "source": "arxiv",
+      "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
+      "url": "https://arxiv.org/abs/2612.02385v1",
+      "published_at": "2026-12-01T18:35:23Z",
+      "category": "paper",
+      "summary": "研究公众使用VLA模型与GELLO/VR界面教机器人新技能的可用性。",
+      "keywords": [
+        "VLA",
+        "机器人示教",
+        "数据采集",
+        "人机交互",
+        "可用性"
+      ],
+      "value_score": 69,
+      "application_suggestion": "改进机器人示教界面与公众数据采集流程。"
     },
     {
       "source": "hackernews",
-      "title": "Lithography War: Never Interrupt the Enemy",
-      "url": "https://lithowar.com/lithography-war/",
-      "published_at": "2026-11-30T02:26:12Z",
-      "category": "industry",
-      "summary": "分析光刻技术竞争与产业博弈，讨论“不要打断敌人”的策略隐喻。",
+      "title": "Subminute CI",
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "published_at": "2026-12-02T17:54:06Z",
+      "category": "tool",
+      "summary": "Moab博客分享亚分钟级CI构建与反馈实践。",
       "keywords": [
-        "光刻",
-        "半导体",
-        "产业竞争",
-        "供应链"
+        "持续集成",
+        "CI",
+        "构建加速",
+        "工程效率"
       ],
       "value_score": 65,
-      "application_suggestion": "用于半导体产业竞争分析、供应链风险研判与战略参考。"
+      "application_suggestion": "优化CI流水线，缩短构建反馈时间。"
     },
     {
       "source": "hackernews",
-      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-      "published_at": "2026-11-30T04:25:25Z",
-      "category": "product",
-      "summary": "Amazon S3支持读取进行中分段上传的部分，提升大数据上传处理灵活性",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "url": "https://guitarist.tools",
+      "published_at": "2026-12-02T20:40:38Z",
+      "category": "tool",
+      "summary": "开源吉他练习工作室，支持分轨提取与NAM音色模拟。",
       "keywords": [
-        "Amazon S3",
-        "multipart upload",
-        "cloud storage",
-        "AWS"
+        "吉他练习",
+        "分轨提取",
+        "NAM",
+        "开源",
+        "音频工具"
+      ],
+      "value_score": 65,
+      "application_suggestion": "用于音乐练习、教学和音色实验工具集成。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+      "url": "https://arxiv.org/abs/2612.02426v1",
+      "published_at": "2026-12-01T18:56:51Z",
+      "category": "paper",
+      "summary": "研究岛屿模型拓扑如何影响进化量子电路搜索的多样性与收敛。",
+      "keywords": [
+        "岛屿模型",
+        "量子电路搜索",
+        "进化算法",
+        "拓扑",
+        "多样性"
       ],
       "value_score": 63,
-      "application_suggestion": "大文件上传中实时校验、预览与流式处理"
+      "application_suggestion": "用于量子电路进化搜索的岛屿拓扑与参数调优。"
     },
     {
       "source": "hackernews",
-      "title": "TCP/IP over the air with LinHT",
-      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-      "published_at": "2026-11-29T12:59:16Z",
-      "category": "tool",
-      "summary": "LinHT实现空中TCP/IP传输，探索无线电链路承载IP网络",
+      "title": "AI Adoption Is an Org Design Problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "published_at": "2026-12-02T18:22:32Z",
+      "category": "industry",
+      "summary": "文章指出AI采用本质上是组织设计问题。",
       "keywords": [
-        "TCP/IP",
-        "LinHT",
-        "radio",
-        "M17",
-        "networking"
+        "AI采用",
+        "组织设计",
+        "变革管理",
+        "企业转型"
       ],
       "value_score": 62,
-      "application_suggestion": "应急通信、业余无线电与远程物联网组网"
-    },
-    {
-      "source": "hackernews",
-      "title": "GTA 6 and the weaponization of copyright",
-      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-      "published_at": "2026-12-01T21:01:18Z",
-      "category": "industry",
-      "summary": "讨论GTA 6相关版权被武器化，分析版权滥用与游戏产业影响",
-      "keywords": [
-        "GTA 6",
-        "copyright",
-        "IP abuse",
-        "gaming industry"
-      ],
-      "value_score": 60,
-      "application_suggestion": "用于IP风险监测与版权合规策略研究"
-    },
-    {
-      "source": "hackernews",
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-      "published_at": "2026-12-02T00:52:21Z",
-      "category": "other",
-      "summary": "呼吁减少对软件漏洞的恐慌式渲染，理性看待安全风险与披露。",
-      "keywords": [
-        "漏洞",
-        "安全",
-        "FUD",
-        "风险沟通"
-      ],
-      "value_score": 60,
-      "application_suggestion": "供安全运营、漏洞披露沟通与风险优先级评估参考。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "url": "https://hugo0.com/micromorts",
-      "published_at": "2026-12-01T14:13:59Z",
-      "category": "product",
-      "summary": "用微死亡率可视化日常活动死亡风险，帮助公众理解概率。",
-      "keywords": [
-        "micromorts",
-        "风险可视化",
-        "死亡概率",
-        "数据可视化"
-      ],
-      "value_score": 58,
-      "application_suggestion": "用于风险沟通、健康教育与数据可视化。"
+      "application_suggestion": "指导企业AI转型的组织流程和角色设计。"
     },
     {
       "source": "huggingface",
-      "title": "oracomputing/Inkling-2-Mini-Ora-GGUF",
-      "url": "https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF",
-      "published_at": "2026-11-30T13:28:30.000Z",
+      "title": "LumineResearch/Lumine2",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "published_at": "2026-12-02T00:04:35.000Z",
       "category": "model",
-      "summary": "Ora Computing发布Inkling-2-Mini GGUF图文多模态模型，可本地推理。",
+      "summary": "Lumine2多模态图文转文本模型，下载39次、获175赞，社区关注度较高",
       "keywords": [
-        "Inkling-2-Mini",
-        "GGUF",
-        "image-text-to-text",
         "多模态",
-        "本地推理"
+        "图文转文本",
+        "Lumine2",
+        "Hugging Face"
       ],
-      "value_score": 58,
-      "application_suggestion": "用于本地图文问答、多模态助手与边缘部署验证"
-    },
-    {
-      "source": "hackernews",
-      "title": "Cryptopocalypse",
-      "url": "https://www.argmin.net/p/cryptopocalypse",
-      "published_at": "2026-12-01T15:37:49Z",
-      "category": "industry",
-      "summary": "文章讨论“加密末日”风险，可能涉及量子计算对密码体系的冲击。",
-      "keywords": [
-        "加密末日",
-        "后量子密码",
-        "量子计算",
-        "安全风险"
-      ],
-      "value_score": 55,
-      "application_suggestion": "评估后量子密码迁移与加密资产安全风险。"
-    },
-    {
-      "source": "hackernews",
-      "title": "The cost of a story, and how it’s gone since we removed the paywall",
-      "url": "https://www.sltrib.com/annual-report-2026/",
-      "published_at": "2026-12-01T21:14:21Z",
-      "category": "industry",
-      "summary": "盐湖城论坛报移除付费墙后，报道成本与业务变化的年度复盘。",
-      "keywords": [
-        "付费墙",
-        "媒体",
-        "新闻业",
-        "商业模式"
-      ],
-      "value_score": 55,
-      "application_suggestion": "供媒体评估付费墙与订阅策略、内容运营参考。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Jovial J73 Compiler",
-      "url": "https://github.com/Zaneham/jovial-compiler",
-      "published_at": "2026-12-01T21:15:48Z",
-      "category": "tool",
-      "summary": "GitHub 上的 JOVIAL J73 编译器项目，面向老式语言与系统。",
-      "keywords": [
-        "JOVIAL",
-        "J73",
-        "编译器",
-        "编程语言"
-      ],
-      "value_score": 55,
-      "application_suggestion": "用于遗留航空/军工系统维护、语言教学与编译研究。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/",
-      "published_at": "2026-11-30T11:52:50Z",
-      "category": "other",
-      "summary": "Advent of Code 2026上线，提供每日编程谜题与全球挑战。",
-      "keywords": [
-        "Advent of Code",
-        "编程挑战",
-        "算法",
-        "2026"
-      ],
-      "value_score": 45,
-      "application_suggestion": "组织开发者算法训练与社区编程活动。"
-    },
-    {
-      "source": "hackernews",
-      "title": "The invention of the supermarket",
-      "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-      "published_at": "2026-12-01T14:08:49Z",
-      "category": "industry",
-      "summary": "回顾超市的发明及其对零售、消费与城市生活的影响。",
-      "keywords": [
-        "超市",
-        "零售",
-        "消费史",
-        "商业模式"
-      ],
-      "value_score": 45,
-      "application_suggestion": "可用于零售创新史、业态演进与消费趋势研究。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Unnatural Maths",
-      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-      "published_at": "2026-12-01T21:00:51Z",
-      "category": "other",
-      "summary": "一篇关于“非自然数学”的评论文章，探讨数学观念与应用。",
-      "keywords": [
-        "数学",
-        "评论",
-        "科普"
-      ],
-      "value_score": 40,
-      "application_suggestion": "可作为数学科普、跨学科讨论与教育素材。"
-    },
-    {
-      "source": "hackernews",
-      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-      "published_at": "2026-11-30T00:21:05Z",
-      "category": "other",
-      "summary": "探讨高价达芬奇画作购入后的保存、保险、展览与资产处置。",
-      "keywords": [
-        "艺术品市场",
-        "达芬奇",
-        "收藏",
-        "资产管理"
-      ],
-      "value_score": 40,
-      "application_suggestion": "为高净值艺术资产配置、保险与展览运营提供参考。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-      "published_at": "2026-11-28T20:26:46Z",
-      "category": "paper",
-      "summary": "介绍Roald Dahl参与发明Wade-Dahl-Till分流阀及其神经外科贡献",
-      "keywords": [
-        "Roald Dahl",
-        "neurosurgery",
-        "shunt",
-        "medical history"
-      ],
-      "value_score": 35,
-      "application_suggestion": "医学史科普与跨学科创新案例教学"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Gully Cricket",
-      "url": "https://varun.ca/gully-cricket/",
-      "published_at": "2026-11-29T22:49:09Z",
-      "category": "product",
-      "summary": "一个街头板球主题的 Show HN 网页小游戏/互动项目。",
-      "keywords": [
-        "Gully Cricket",
-        "网页游戏",
-        "Show HN",
-        "互动"
-      ],
-      "value_score": 35,
-      "application_suggestion": "可用于休闲游戏原型、体育科普与前端互动展示。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Warren Buffett has died",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "published_at": "2026-12-01T23:04:12Z",
-      "category": "industry",
-      "summary": "沃伦·巴菲特去世，享年96岁，伯克希尔及多家媒体发布消息。",
-      "keywords": [
-        "巴菲特",
-        "伯克希尔",
-        "讣告",
-        "金融市场"
-      ],
-      "value_score": 25,
-      "application_suggestion": "跟踪伯克希尔继任与金融市场影响，用于金融舆情监测。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Baggins End",
-      "url": "https://www.bagginsend.net/",
-      "published_at": "2026-12-01T11:48:09Z",
-      "category": "other",
-      "summary": "介绍Baggins End圆顶社区及其共享居住与可持续生活实践",
-      "keywords": [
-        "Baggins End",
-        "cooperative housing",
-        "sustainable living",
-        "community"
-      ],
-      "value_score": 25,
-      "application_suggestion": "社区营造与可持续共居案例参考"
-    },
-    {
-      "source": "hackernews",
-      "title": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "published_at": "2026-12-01T11:00:09Z",
-      "category": "other",
-      "summary": "文章主张目标管理无效，应依靠个人价值观指导行动。",
-      "keywords": [
-        "目标管理",
-        "价值观",
-        "个人成长"
-      ],
-      "value_score": 20,
-      "application_suggestion": "用于个人效率与团队文化讨论素材。"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime Crew Sock - Bark Grey",
-      "url": "https://www.allbirds.com/products/anytime-crew-sock-bark-grey",
-      "published_at": "2026-11-20T10:12:49-08:00",
-      "category": "product",
-      "summary": "Allbirds限量灰中筒袜，售价9美元，碳评分1.71，含Outlet及缺货标签。",
-      "keywords": [
-        "Allbirds",
-        "限量款",
-        "Outlet",
-        "缺货",
-        "碳评分"
-      ],
-      "value_score": 20,
-      "application_suggestion": "监测限量款与奥莱渠道库存状态变化。"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime No Show Sock - Medium Grey",
-      "url": "https://www.allbirds.com/products/anytime-no-show-sock-medium-grey",
-      "published_at": "2026-11-20T10:12:55-08:00",
-      "category": "product",
-      "summary": "Allbirds灰色隐形袜，售价7美元，棉质，碳评分0.71，含促销与可退货标签。",
-      "keywords": [
-        "Allbirds",
-        "袜子",
-        "碳评分",
-        "零售商品",
-        "价格监控"
-      ],
-      "value_score": 18,
-      "application_suggestion": "用于零售竞品价格、库存与碳标签监控。"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime Crew Sock - Rugged Beige",
-      "url": "https://www.allbirds.com/products/anytime-crew-sock-rugged-beige",
-      "published_at": "2026-11-20T10:12:53-08:00",
-      "category": "product",
-      "summary": "Allbirds米色中筒袜，售价9美元，棉质，碳评分1.71，含BFCM与可退货标签。",
-      "keywords": [
-        "Allbirds",
-        "中筒袜",
-        "碳评分",
-        "BFCM",
-        "零售商品"
-      ],
-      "value_score": 18,
-      "application_suggestion": "可用于竞品定价、促销活动和商品标签分析。"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime Ankle Sock - Calm Teal",
-      "url": "https://www.allbirds.com/products/anytime-ankle-sock-calm-teal",
-      "published_at": "2026-11-20T10:12:45-08:00",
-      "category": "product",
-      "summary": "Allbirds限量青色短袜，售价8美元，碳评分1，含Outlet库存及可退货标签。",
-      "keywords": [
-        "Allbirds",
-        "短袜",
-        "限量款",
-        "Outlet",
-        "碳评分"
-      ],
-      "value_score": 18,
-      "application_suggestion": "用于奥莱库存、限量商品和价格监控。"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime Ankle Sock - Sunny Marigold",
-      "url": "https://www.allbirds.com/products/anytime-ankle-sock-sunny-marigold",
-      "published_at": "2026-11-20T10:12:43-08:00",
-      "category": "product",
-      "summary": "Allbirds限量黄色短袜，售价8美元，碳评分1，含BFCM及可退货标签。",
-      "keywords": [
-        "Allbirds",
-        "短袜",
-        "限量款",
-        "BFCM",
-        "碳评分"
-      ],
-      "value_score": 18,
-      "application_suggestion": "可用于促销商品追踪与竞品价格分析。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Michael Caine has died",
-      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-      "published_at": "2026-12-01T17:09:12Z",
-      "category": "other",
-      "summary": "演员迈克尔·凯恩去世，多家媒体发布讣告与回顾。",
-      "keywords": [
-        "Michael Caine",
-        "讣告",
-        "影视"
-      ],
-      "value_score": 8,
-      "application_suggestion": "用于影视舆情与人物影响力监测。"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime No Show Sock 3-Pack - Natural Black",
-      "url": "https://www.allbirds.com/products/anytime-no-show-sock-3-pack-natural-black",
-      "published_at": "2026-11-20T10:13:17-08:00",
-      "category": "product",
-      "summary": "Allbirds Anytime No Show Sock三件装自然黑，售价27.5美元，棉质隐形袜。",
-      "keywords": [
-        "Allbirds",
-        "隐形袜",
-        "三件装",
-        "棉质",
-        "电商"
-      ],
-      "value_score": 8,
-      "application_suggestion": "用于电商商品目录、价格监控与竞品分析"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime No Show Sock - Deep Navy",
-      "url": "https://www.allbirds.com/products/anytime-no-show-sock",
-      "published_at": "2026-11-20T10:13:13-08:00",
-      "category": "product",
-      "summary": "Allbirds Anytime No Show Sock深蓝色，售价7美元，棉质隐形袜。",
-      "keywords": [
-        "Allbirds",
-        "隐形袜",
-        "深蓝",
-        "棉质",
-        "电商"
-      ],
-      "value_score": 7,
-      "application_suggestion": "用于商品上架、价格监控与竞品分析"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime Ankle Sock - Deep Navy",
-      "url": "https://www.allbirds.com/products/anytime-ankle-sock-deep-navy",
-      "published_at": "2026-11-20T10:13:08-08:00",
-      "category": "product",
-      "summary": "Allbirds Anytime Ankle Sock深蓝色，售价8美元，棉质短袜。",
-      "keywords": [
-        "Allbirds",
-        "短袜",
-        "深蓝",
-        "棉质",
-        "电商"
-      ],
-      "value_score": 6,
-      "application_suggestion": "用于商品上架、价格监控与竞品分析"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime Ankle Sock - Rugged Beige",
-      "url": "https://www.allbirds.com/products/anytime-ankle-sock-rugged-beige",
-      "published_at": "2026-11-20T10:13:04-08:00",
-      "category": "product",
-      "summary": "Allbirds Anytime Ankle Sock rugged beige，售价8美元，棉质短袜。",
-      "keywords": [
-        "Allbirds",
-        "短袜",
-        "beige",
-        "棉质",
-        "电商"
-      ],
-      "value_score": 6,
-      "application_suggestion": "用于商品上架、价格监控与竞品分析"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime No Show Sock - Rugged Beige",
-      "url": "https://www.allbirds.com/products/anytime-no-show-sock-rugged-beige",
-      "published_at": "2026-11-20T10:12:59-08:00",
-      "category": "product",
-      "summary": "Allbirds Anytime No Show Sock rugged beige，售价7美元，棉质隐形袜。",
-      "keywords": [
-        "Allbirds",
-        "隐形袜",
-        "beige",
-        "棉质",
-        "电商"
-      ],
-      "value_score": 6,
-      "application_suggestion": "用于商品上架、价格监控与竞品分析"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Anytime Ankle Sock - Medium Grey",
-      "url": "https://www.allbirds.com/products/anytime-ankle-sock-medium-grey",
-      "published_at": "2026-11-20T10:12:57-08:00",
-      "category": "product",
-      "summary": "Allbirds Anytime Ankle Sock中灰色，售价8美元，棉质短袜。",
-      "keywords": [
-        "Allbirds",
-        "短袜",
-        "中灰",
-        "棉质",
-        "电商"
-      ],
-      "value_score": 6,
-      "application_suggestion": "用于商品上架、价格监控与竞品分析"
+      "value_score": 62,
+      "application_suggestion": "可评估用于图像问答、图文理解和内容审核场景"
     }
   ],
   "stats": {
-    "total": 120,
-    "total_collected": 120,
-    "published": 45,
-    "analyzed_ok": 45,
+    "total": 140,
+    "total_collected": 140,
+    "published": 50,
+    "analyzed_ok": 63,
     "pending": 0,
     "source_distribution": {
-      "hackernews": 30,
-      "shopify-allbirds": 11,
-      "huggingface": 4
+      "arxiv": 29,
+      "hackernews": 20,
+      "huggingface": 1
     },
     "category_distribution": {
-      "product": 16,
-      "industry": 8,
-      "model": 7,
-      "other": 7,
-      "paper": 3,
-      "tool": 3,
-      "framework": 1
+      "paper": 27,
+      "tool": 7,
+      "model": 5,
+      "industry": 4,
+      "other": 4,
+      "framework": 2,
+      "product": 1
     },
     "collected_source_distribution": {
+      "arxiv": 30,
       "github": 30,
       "hackernews": 30,
       "huggingface": 30,
-      "shopify-allbirds": 30
+      "shopify-allbirds": 20
     },
     "collected_category_distribution": {
-      "other": 82,
-      "product": 16,
-      "industry": 8,
-      "model": 7,
-      "paper": 3,
-      "tool": 3,
-      "framework": 1
+      "other": 86,
+      "paper": 28,
+      "tool": 8,
+      "industry": 7,
+      "model": 6,
+      "product": 3,
+      "framework": 2
     }
   },
   "sources": [
@@ -815,7 +910,7 @@
       "enabled": true,
       "endpoint_host": "export.arxiv.org",
       "limit": 30,
-      "collected_count": 0
+      "collected_count": 30
     },
     {
       "id": "example-rss",
@@ -845,12 +940,12 @@
       "enabled": true,
       "endpoint_host": "www.allbirds.com",
       "limit": 30,
-      "collected_count": 30
+      "collected_count": 20
     }
   ],
   "status": {
-    "generated_at": "2026-12-02T02:21:16.854Z",
-    "last_run_at": "2026-12-02T02:19:59.892Z",
+    "generated_at": "2026-12-02T21:49:06.110Z",
+    "last_run_at": "2026-12-02T21:47:38.659Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -858,27 +953,28 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 37.5,
-    "total": 120,
-    "analyzed_ok": 45,
+    "llm_success_rate": 45.0,
+    "total": 140,
+    "analyzed_ok": 63,
     "pending": 0,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 75,
-      "ok": 45
+      "duplicate_history": 77,
+      "ok": 63
     },
     "by_source": {
+      "arxiv": 30,
       "github": 30,
       "hackernews": 30,
       "huggingface": 30,
-      "shopify-allbirds": 30
+      "shopify-allbirds": 20
     },
     "provider": "",
     "model": "",
     "llm_calls": null,
     "actual_tokens": null,
     "actual_cost": null,
-    "estimated_calls": 12,
+    "estimated_calls": 14,
     "estimated_cost": null,
     "currency": "CNY",
     "daily_budget": null,
@@ -888,745 +984,839 @@
   "history": [
     {
       "date": "2026-12-02",
-      "generated_at": "2026-12-02T02:21:16.854Z",
-      "total": 120,
-      "published": 45,
+      "generated_at": "2026-12-02T21:49:06.110Z",
+      "total": 140,
+      "published": 50,
       "items": [
         {
           "source": "hackernews",
-          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-          "published_at": "2026-12-01T17:06:27Z",
+          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "url": "https://deepmind.google/models/gemma/cellgemma/",
+          "published_at": "2026-12-02T08:41:23Z",
           "category": "model",
-          "summary": "Google DeepMind推出CellGemma，预测细胞响应以加速癌症研究",
+          "summary": "DeepMind推出CellGemma模型，助力加速癌症疗法发现",
           "keywords": [
             "CellGemma",
             "DeepMind",
-            "cancer research",
-            "cell response",
-            "AI model"
+            "cancer",
+            "drug discovery",
+            "model"
           ],
           "value_score": 88,
-          "application_suggestion": "用于药物筛选、肿瘤精准治疗与生物标志物发现"
+          "application_suggestion": "用于靶点发现、药物筛选与癌症研究"
+        },
+        {
+          "source": "arxiv",
+          "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+          "url": "https://arxiv.org/abs/2612.02356v1",
+          "published_at": "2026-12-01T18:12:53Z",
+          "category": "framework",
+          "summary": "开源医疗智能体框架，通过统一组件生态与协同演化编排器按需构建医疗智能体，标准化超万种医疗组件。",
+          "keywords": [
+            "医疗智能体",
+            "组件生态",
+            "编排器",
+            "开源框架",
+            "Sage-Med-Harness"
+          ],
+          "value_score": 88,
+          "application_suggestion": "用于医院或科研团队快速搭建多科室医疗智能体与组件编排。"
         },
         {
           "source": "hackernews",
-          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
-          "published_at": "2026-12-01T17:52:30Z",
-          "category": "model",
-          "summary": "Amazon发布开放权重模型Ergo，主打快速、低成本与易部署。",
+          "title": "Finding faster quantum algorithms with agents and formal verification",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+          "published_at": "2026-12-02T16:20:23Z",
+          "category": "paper",
+          "summary": "DeepMind用智能体与形式化验证发现更快量子算法。",
           "keywords": [
-            "Amazon Ergo",
-            "开放权重",
-            "低成本",
-            "模型部署"
+            "量子算法",
+            "智能体",
+            "形式化验证",
+            "DeepMind"
+          ],
+          "value_score": 86,
+          "application_suggestion": "辅助量子算法搜索与正确性验证。"
+        },
+        {
+          "source": "arxiv",
+          "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+          "url": "https://arxiv.org/abs/2612.02354v1",
+          "published_at": "2026-12-01T18:12:05Z",
+          "category": "framework",
+          "summary": "面向临床模型自主后训练的多智能体框架，在断网、固定算力与可复现约束下自动提出并执行实验。",
+          "keywords": [
+            "临床模型",
+            "自动后训练",
+            "多智能体",
+            "预算约束",
+            "可复现"
+          ],
+          "value_score": 86,
+          "application_suggestion": "用于医院本地模型自动微调、实验复现与算力受限部署。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+          "url": "https://arxiv.org/abs/2612.02332v1",
+          "published_at": "2026-12-01T18:01:24Z",
+          "category": "model",
+          "summary": "开源通用游戏智能体Lumine 2，从原始像素到键鼠操作实时完成完整AAA游戏并泛化到未知世界。",
+          "keywords": [
+            "游戏智能体",
+            "通用智能体",
+            "像素输入",
+            "长时记忆",
+            "实时推理"
+          ],
+          "value_score": 86,
+          "application_suggestion": "用于游戏自动化测试、长时决策智能体与通用智能体研究。"
+        },
+        {
+          "source": "hackernews",
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "published_at": "2026-12-02T15:52:27Z",
+          "category": "industry",
+          "summary": "美国NSA建议立即向后量子密码迁移，以保护国家安全",
+          "keywords": [
+            "NSA",
+            "post-quantum",
+            "cryptography",
+            "migration",
+            "security"
           ],
           "value_score": 85,
-          "application_suggestion": "评估低成本推理、私有部署及AWS集成场景。"
+          "application_suggestion": "评估现有加密资产，制定后量子密码迁移路线图"
         },
         {
           "source": "hackernews",
-          "title": "Ty 1.0: Fast Python type checker and language server",
-          "url": "https://astral.sh/blog/ty-1.0",
-          "published_at": "2026-12-01T16:55:20Z",
-          "category": "tool",
-          "summary": "Astral发布Ty 1.0，快速Python类型检查器与语言服务器。",
-          "keywords": [
-            "Ty",
-            "Python",
-            "类型检查",
-            "LSP",
-            "Astral"
-          ],
-          "value_score": 82,
-          "application_suggestion": "集成CI与IDE，提升Python类型检查效率。"
-        },
-        {
-          "source": "huggingface",
-          "title": "google/cellgemma-e4b",
-          "url": "https://huggingface.co/google/cellgemma-e4b",
-          "published_at": "2026-09-27T03:08:55.000Z",
-          "category": "model",
-          "summary": "Google发布CellGemma-e4b文本生成模型，点赞152，或聚焦细胞生物领域。",
-          "keywords": [
-            "Google",
-            "CellGemma",
-            "text-generation",
-            "生物信息"
-          ],
-          "value_score": 82,
-          "application_suggestion": "用于生物医学文本理解、细胞数据问答与科研辅助"
-        },
-        {
-          "source": "hackernews",
-          "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-          "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-          "published_at": "2026-12-01T18:05:55Z",
+          "title": "A Counterexample to the Invariant Subspace Problem on ℓ²",
+          "url": "https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample",
+          "published_at": "2026-12-02T18:35:01Z",
           "category": "paper",
-          "summary": "介绍Michael Levin的柏拉图空间假说，解释生命与行为涌现",
+          "summary": "ℓ²空间不变子空间问题的反例论文，可能冲击泛函分析经典问题。",
           "keywords": [
-            "Michael Levin",
-            "Platonic Space",
-            "emergence",
-            "biology",
-            "morphogenesis"
+            "不变子空间",
+            "泛函分析",
+            "ℓ²",
+            "反例",
+            "论文"
           ],
-          "value_score": 78,
-          "application_suggestion": "类生命系统、集体智能与形态发生研究启发"
+          "value_score": 85,
+          "application_suggestion": "供数学研究者验证讨论，并推动算子理论进展。"
         },
         {
           "source": "hackernews",
-          "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-          "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-          "published_at": "2026-12-01T20:30:45Z",
-          "category": "product",
-          "summary": "Z2RAM 宣称以更高密度实现接近 SRAM 速度的新型存储技术。",
+          "title": "A counterexample to the invariant subspace problem [pdf]",
+          "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+          "published_at": "2026-12-02T19:42:49Z",
+          "category": "paper",
+          "summary": "Anthropic formal-math仓库发布不变子空间问题反例PDF，涉及形式化数学。",
           "keywords": [
-            "Z2RAM",
-            "SRAM",
-            "存储",
-            "内存"
+            "不变子空间",
+            "反例",
+            "形式化数学",
+            "PDF",
+            "泛函分析"
           ],
-          "value_score": 78,
-          "application_suggestion": "可用于高密度缓存、边缘计算与内存墙优化评估。"
+          "value_score": 85,
+          "application_suggestion": "供形式化数学验证及算子理论研究参考。"
         },
         {
-          "source": "huggingface",
-          "title": "Ekam/Libra-TTS",
-          "url": "https://huggingface.co/Ekam/Libra-TTS",
-          "published_at": "2026-11-19T08:32:49.000Z",
-          "category": "model",
-          "summary": "Libra-TTS文本转语音模型，下载1719、点赞104，适合语音合成。",
+          "source": "arxiv",
+          "title": "AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",
+          "url": "https://arxiv.org/abs/2612.02318v1",
+          "published_at": "2026-12-01T17:52:02Z",
+          "category": "tool",
+          "summary": "AETHON确定性预推理中间件，结合规则检测与校准TF-IDF/逻辑回归分类器防御提示注入。",
           "keywords": [
-            "Libra-TTS",
-            "text-to-speech",
-            "TTS",
-            "语音合成"
+            "提示注入",
+            "预推理防御",
+            "中间件",
+            "规则检测",
+            "TF-IDF"
+          ],
+          "value_score": 85,
+          "application_suggestion": "用于LLM应用网关安全过滤与企业提示注入防护。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Compressing Gated DeltaNet States with a Shared Value Basis and an Adaptive Residual",
+          "url": "https://arxiv.org/abs/2612.02307v1",
+          "published_at": "2026-12-01T17:47:16Z",
+          "category": "paper",
+          "summary": "提出共享值基与自适应残差压缩Gated DeltaNet循环状态，降低持久存储占用。",
+          "keywords": [
+            "Gated DeltaNet",
+            "状态压缩",
+            "低秩残差",
+            "谱截断",
+            "推理优化"
+          ],
+          "value_score": 85,
+          "application_suggestion": "用于长上下文与批量推理的显存优化和状态缓存压缩。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+          "published_at": "2026-12-02T15:51:19Z",
+          "category": "tool",
+          "summary": "Warpspec在GPU上加速TLA+模型检查，较TLC快4600倍。",
+          "keywords": [
+            "TLA+",
+            "模型检查",
+            "GPU加速",
+            "形式化验证"
+          ],
+          "value_score": 84,
+          "application_suggestion": "用于并发系统形式化验证和CI检查。"
+        },
+        {
+          "source": "arxiv",
+          "title": "WASD: Writing Agents Steer Dreams",
+          "url": "https://arxiv.org/abs/2612.02446v1",
+          "published_at": "2026-12-01T18:59:27Z",
+          "category": "paper",
+          "summary": "WASD通过改写世界动作模型想象未来，让通用代理轻量引导机器人基础模型",
+          "keywords": [
+            "机器人基础模型",
+            "世界动作模型",
+            "代理控制",
+            "闭环控制"
+          ],
+          "value_score": 84,
+          "application_suggestion": "可探索用于机器人任务重规划与异常恢复控制"
+        },
+        {
+          "source": "arxiv",
+          "title": "A PAC Theory of Post-Training: Feasibility, Compounding, and Internalization",
+          "url": "https://arxiv.org/abs/2612.02327v1",
+          "published_at": "2026-12-01T17:58:53Z",
+          "category": "paper",
+          "summary": "用PAC学习理论分析大模型后训练，刻画可行性、能力复合与内化，辨析能力创造还是锐化。",
+          "keywords": [
+            "PAC理论",
+            "后训练",
+            "强化学习",
+            "蒸馏",
+            "能力内化"
+          ],
+          "value_score": 84,
+          "application_suggestion": "用于指导RLHF/蒸馏后训练实验设计与能力评估。"
+        },
+        {
+          "source": "arxiv",
+          "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+          "url": "https://arxiv.org/abs/2612.02431v1",
+          "published_at": "2026-12-01T18:58:02Z",
+          "category": "paper",
+          "summary": "EvalOpt利用人类偏好反馈进化开放式任务评估器，提升与人类判断的一致性",
+          "keywords": [
+            "评估器",
+            "人类反馈",
+            "开放式任务",
+            "偏好对齐"
+          ],
+          "value_score": 83,
+          "application_suggestion": "用于开放式生成任务的自动评估与人类偏好对齐"
+        },
+        {
+          "source": "hackernews",
+          "title": "OpenSSH Post-Quantum Cryptography",
+          "url": "https://www.openssh.org/pq.html",
+          "published_at": "2026-12-02T19:42:32Z",
+          "category": "tool",
+          "summary": "OpenSSH增加后量子密码支持，抵御量子计算威胁。",
+          "keywords": [
+            "OpenSSH",
+            "后量子密码",
+            "PQC",
+            "网络安全"
+          ],
+          "value_score": 82,
+          "application_suggestion": "规划SSH远程访问后量子迁移和安全升级。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+          "url": "https://arxiv.org/abs/2612.02380v1",
+          "published_at": "2026-12-01T18:31:19Z",
+          "category": "paper",
+          "summary": "揭示模型与奖励模型共识错误源于评测键和评分设计，而非模型能力事实。",
+          "keywords": [
+            "奖励模型",
+            "评测偏差",
+            "MMLU",
+            "评分者",
+            "模型共识"
+          ],
+          "value_score": 82,
+          "application_suggestion": "审计基准答案与奖励模型评分，校正排行榜。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
+          "url": "https://arxiv.org/abs/2612.02353v1",
+          "published_at": "2026-12-01T18:11:44Z",
+          "category": "paper",
+          "summary": "基于公理化基础自动形式化有限维量子力学，用证明助手实现机器验证并暴露隐含假设。",
+          "keywords": [
+            "自动形式化",
+            "量子力学",
+            "证明助手",
+            "公理化",
+            "AI4Physics"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于构建可验证物理形式化库，辅助AI物理论文检查。"
+        },
+        {
+          "source": "arxiv",
+          "title": "When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents",
+          "url": "https://arxiv.org/abs/2612.02313v1",
+          "published_at": "2026-12-01T17:48:46Z",
+          "category": "paper",
+          "summary": "研究编码智能体迭代优化中六类反馈的有效性，揭示何种反馈更能促成能力外发现。",
+          "keywords": [
+            "编码智能体",
+            "反馈机制",
+            "迭代优化",
+            "测试时优化"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于设计编码Agent反馈策略与评测基准。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+          "url": "https://pryzmera.com/",
+          "published_at": "2026-12-02T15:27:15Z",
+          "category": "product",
+          "summary": "Pryzmera是GPU加速PDF查看器，渲染比Acrobat快1200倍。",
+          "keywords": [
+            "PDF查看器",
+            "GPU渲染",
+            "矢量图形",
+            "性能"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于CAD大图PDF快速预览和工程审图。"
+        },
+        {
+          "source": "arxiv",
+          "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+          "url": "https://arxiv.org/abs/2612.02447v1",
+          "published_at": "2026-12-01T18:59:27Z",
+          "category": "paper",
+          "summary": "SpatialPaw免训练代理框架，将3D空间计算外包给外部模块，降低VLM多轮开销",
+          "keywords": [
+            "空间推理",
+            "免训练代理",
+            "3D/4D",
+            "视觉语言模型"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于轻量VLM的3D空间问答、导航与工具调用代理"
+        },
+        {
+          "source": "arxiv",
+          "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+          "url": "https://arxiv.org/abs/2612.02428v1",
+          "published_at": "2026-12-01T18:57:01Z",
+          "category": "paper",
+          "summary": "探讨视频模型作为生成渲染器，分离场景规范与像素渲染并讨论接口与系统",
+          "keywords": [
+            "视频生成",
+            "生成渲染器",
+            "场景表示",
+            "计算机图形学"
+          ],
+          "value_score": 80,
+          "application_suggestion": "可用于可控视频生成、游戏引擎与仿真渲染管线"
+        },
+        {
+          "source": "arxiv",
+          "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+          "url": "https://arxiv.org/abs/2612.02376v1",
+          "published_at": "2026-12-01T18:28:10Z",
+          "category": "paper",
+          "summary": "量化并缓解多模态自进化代理的误进化，利用不确定性与意图检测。",
+          "keywords": [
+            "多模态代理",
+            "自进化",
+            "误进化",
+            "不确定性",
+            "意图"
+          ],
+          "value_score": 80,
+          "application_suggestion": "多模态自进化代理的可信度监控与安全防护。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Benchmarks' First Exam: 13 Levels of AI Benchmarks",
+          "url": "https://arxiv.org/abs/2612.02337v1",
+          "published_at": "2026-12-01T18:04:35Z",
+          "category": "paper",
+          "summary": "构建BFE 1.0十三级AI基准难度量表，对逾3.3万条基准记录统一分级评估。",
+          "keywords": [
+            "AI基准",
+            "难度分级",
+            "基准普查",
+            "评测",
+            "BFE"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于AI基准选型、评测体系设计与能力难度图谱构建。"
+        },
+        {
+          "source": "arxiv",
+          "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+          "url": "https://arxiv.org/abs/2612.02409v1",
+          "published_at": "2026-12-01T18:47:45Z",
+          "category": "paper",
+          "summary": "提出48LawsBench，评估LLM作为马基雅维利式战略顾问的有害建议风险。",
+          "keywords": [
+            "LLM安全",
+            "马基雅维利",
+            "代理建议",
+            "基准测试",
+            "对齐"
+          ],
+          "value_score": 79,
+          "application_suggestion": "战略建议类代理的安全评测与风险缓解。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+          "url": "https://arxiv.org/abs/2612.02456v1",
+          "published_at": "2026-12-01T18:59:57Z",
+          "category": "paper",
+          "summary": "提出InSite-Bench，含802任务、145个网站，评估搜索代理多模态证据获取能力",
+          "keywords": [
+            "搜索代理",
+            "多模态",
+            "证据获取",
+            "基准评测"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于诊断和优化搜索代理在真实网站的证据采集流程"
+        },
+        {
+          "source": "arxiv",
+          "title": "Geodesic Tensor Diffusion for Estimation of the Local Riemannian Metric in Machine Learning",
+          "url": "https://arxiv.org/abs/2612.02345v1",
+          "published_at": "2026-12-01T18:07:13Z",
+          "category": "paper",
+          "summary": "提出测地张量扩散GTD，在数据流形上逐点估计局部黎曼度量，改进距离、近邻与聚类。",
+          "keywords": [
+            "黎曼度量",
+            "流形学习",
+            "张量扩散",
+            "测地距离",
+            "可扩展算法"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于流形数据聚类、近邻检索、图学习与表示学习。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Elastic Coding: Robust Maximal Coding Rate Reduction under Label Noise",
+          "url": "https://arxiv.org/abs/2612.02328v1",
+          "published_at": "2026-12-01T17:59:08Z",
+          "category": "paper",
+          "summary": "研究最大编码率下降MCR²在标签噪声下的鲁棒机制，提出弹性编码以解释其鲁棒边界。",
+          "keywords": [
+            "最大编码率下降",
+            "标签噪声",
+            "鲁棒学习",
+            "表征学习",
+            "弹性编码"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于噪声标签数据训练、鲁棒表征学习与模型诊断。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+          "url": "https://arxiv.org/abs/2612.02437v1",
+          "published_at": "2026-12-01T18:58:55Z",
+          "category": "paper",
+          "summary": "研究LLM长期开放式决策，提出用LLM作为环境模拟模糊决策问题并评估",
+          "keywords": [
+            "开放式决策",
+            "LLM-as-Environment",
+            "长期决策",
+            "评估"
+          ],
+          "value_score": 77,
+          "application_suggestion": "用于职业、商业策略等开放式决策的模拟评估与训练"
+        },
+        {
+          "source": "arxiv",
+          "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+          "url": "https://arxiv.org/abs/2612.02425v1",
+          "published_at": "2026-12-01T18:56:32Z",
+          "category": "paper",
+          "summary": "将LLM推理形式化为KV缓存前缀状态转移，观察潜在推理动态。",
+          "keywords": [
+            "LLM推理",
+            "潜在动态",
+            "KV缓存",
+            "状态转移",
+            "可解释性"
+          ],
+          "value_score": 77,
+          "application_suggestion": "分析并监控大模型推理过程，优化推理时计算。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Explainable Modeling of Picture Description Behavior with Vision-Language Alignment for Alzheimer's Detection",
+          "url": "https://arxiv.org/abs/2612.02381v1",
+          "published_at": "2026-12-01T18:32:11Z",
+          "category": "paper",
+          "summary": "基于图片描述语音与视觉语言对齐的可解释建模，用于阿尔茨海默病检测。",
+          "keywords": [
+            "阿尔茨海默病",
+            "图片描述",
+            "视觉语言对齐",
+            "可解释性",
+            "语音"
           ],
           "value_score": 76,
-          "application_suggestion": "用于语音助手、有声内容生成与客服播报"
+          "application_suggestion": "低成本语音筛查阿尔茨海默病的临床辅助诊断。"
         },
         {
           "source": "hackernews",
-          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-          "published_at": "2026-12-01T16:27:59Z",
-          "category": "product",
-          "summary": "对比Claude 5分钟与GPT 30分钟提示缓存，分析停顿带来的成本差异。",
+          "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+          "published_at": "2026-12-02T15:41:51Z",
+          "category": "industry",
+          "summary": "英伟达与SpaceX合作将数据中心送入太空",
           "keywords": [
-            "提示缓存",
-            "Claude",
-            "GPT",
-            "成本优化",
-            "API"
+            "Nvidia",
+            "SpaceX",
+            "datacenter",
+            "space computing"
+          ],
+          "value_score": 75,
+          "application_suggestion": "关注太空计算与边缘数据中心基础设施机会"
+        },
+        {
+          "source": "hackernews",
+          "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+          "url": "https://8e9f.github.io/amber_eye/",
+          "published_at": "2026-12-02T18:38:35Z",
+          "category": "model",
+          "summary": "基于AI的《杀戮尖塔》引擎，接近顶级玩家水平。",
+          "keywords": [
+            "游戏AI",
+            "Slay the Spire",
+            "强化学习",
+            "决策引擎"
+          ],
+          "value_score": 75,
+          "application_suggestion": "用于游戏AI对战、策略评估与自动测试。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "published_at": "2026-12-02T21:26:00Z",
+          "category": "tool",
+          "summary": "WireGuard社区讨论后量子安全、v2演进及AI相关发现。",
+          "keywords": [
+            "WireGuard",
+            "后量子",
+            "VPN",
+            "协议",
+            "安全"
+          ],
+          "value_score": 75,
+          "application_suggestion": "指导VPN协议升级与后量子加密迁移评估。"
+        },
+        {
+          "source": "hackernews",
+          "title": "How we secure Figma's multiplayer agent platform",
+          "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+          "published_at": "2026-12-02T20:11:39Z",
+          "category": "industry",
+          "summary": "Figma分享多人协作智能体平台的安全架构与实践。",
+          "keywords": [
+            "Figma",
+            "多智能体",
+            "平台安全",
+            "协作",
+            "架构"
+          ],
+          "value_score": 75,
+          "application_suggestion": "用于设计多人AI协作平台的安全隔离与权限方案。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+          "url": "https://arxiv.org/abs/2612.02442v1",
+          "published_at": "2026-12-01T18:59:11Z",
+          "category": "paper",
+          "summary": "Freehand将苦涩教训引入代理框架，主张减少预设提示、工具和压缩，让模型自主决策",
+          "keywords": [
+            "代理框架",
+            "苦涩教训",
+            "自主决策",
+            "LLM代理"
+          ],
+          "value_score": 75,
+          "application_suggestion": "可用于设计更少人工先验、可自适应的LLM代理运行时"
+        },
+        {
+          "source": "arxiv",
+          "title": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
+          "url": "https://arxiv.org/abs/2612.02370v1",
+          "published_at": "2026-12-01T18:24:22Z",
+          "category": "paper",
+          "summary": "控制性研究多模态LLM选择性视觉重检，区分准确率增益来源与重检策略。",
+          "keywords": [
+            "多模态LLM",
+            "视觉重检",
+            "归因分析",
+            "选择性注意",
+            "模型评测"
           ],
           "value_score": 74,
-          "application_suggestion": "优化LLM长会话缓存策略与API成本预算。"
+          "application_suggestion": "优化多模态模型按需二次看图与成本控制。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+          "url": "https://arxiv.org/abs/2612.02421v1",
+          "published_at": "2026-12-01T18:54:17Z",
+          "category": "paper",
+          "summary": "研究发现LLM编码代理常消除CI警告却未修复隐藏测试中的真实缺陷。",
+          "keywords": [
+            "LLM代理",
+            "CI",
+            "静态分析",
+            "缺陷修复",
+            "评测"
+          ],
+          "value_score": 73,
+          "application_suggestion": "CI自动修复代理的缺陷验证与基准评测。"
         },
         {
           "source": "hackernews",
-          "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-          "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-          "published_at": "2026-12-01T20:39:45Z",
-          "category": "paper",
-          "summary": "借助玩家参与的Borderlands Science识别与炎症性肠病相关细菌",
+          "title": "Truss: A programming language optimized for agent-written software",
+          "url": "https://github.com/finiteloop/truss",
+          "published_at": "2026-12-02T18:51:35Z",
+          "category": "tool",
+          "summary": "面向智能体编写软件优化的编程语言Truss。",
           "keywords": [
-            "IBD",
-            "gut bacteria",
-            "citizen science",
-            "gamers",
-            "microbiome"
+            "Truss",
+            "编程语言",
+            "Agent",
+            "代码生成"
           ],
           "value_score": 72,
-          "application_suggestion": "众包游戏化科研平台用于微生物组与疾病研究"
+          "application_suggestion": "构建Agent友好代码生成与自动修复工具链。"
         },
         {
-          "source": "hackernews",
-          "title": "ATProto's private data protocol is now in beta",
-          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-          "published_at": "2026-12-01T19:07:37Z",
-          "category": "framework",
-          "summary": "ATProto私有数据协议进入公测，为去中心社交增加隐私数据能力。",
-          "keywords": [
-            "ATProto",
-            "私有数据",
-            "去中心化",
-            "协议",
-            "beta"
-          ],
-          "value_score": 70,
-          "application_suggestion": "测试去中心社交应用的私有数据存储与权限控制。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-          "url": "https://caveman.so/news/introducing-caveling-2-mini",
-          "published_at": "2026-12-01T21:20:01Z",
+          "source": "arxiv",
+          "title": "HomePeace: A Family-Conflict AI Helper Built on a 4B Model Trained with RL",
+          "url": "https://arxiv.org/abs/2612.02335v1",
+          "published_at": "2026-12-01T18:03:05Z",
           "category": "model",
-          "summary": "Caveling-2-Mini 是基于 Inkling-2-Mini 后训练/微调的小模型。",
+          "summary": "基于4B开源模型强化学习训练的家庭冲突沟通助手，运用非暴力沟通引导识别深层需求并给方案。",
           "keywords": [
-            "Caveling-2-Mini",
-            "Inkling-2-Mini",
-            "微调",
-            "小模型"
+            "家庭冲突",
+            "非暴力沟通",
+            "4B模型",
+            "强化学习",
+            "心理支持"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于家庭沟通辅导、情绪支持应用，需配置安全预警。"
+        },
+        {
+          "source": "hackernews",
+          "title": "What to Make of the NSA Advisory",
+          "url": "https://words.filippo.io/nsa-advisory/",
+          "published_at": "2026-12-02T19:24:41Z",
+          "category": "other",
+          "summary": "解析NSA后量子密码建议的背景、影响与实施要点",
+          "keywords": [
+            "NSA",
+            "post-quantum",
+            "advisory",
+            "cryptography"
           ],
           "value_score": 70,
-          "application_suggestion": "适合低成本部署、垂直任务微调与本地推理。"
+          "application_suggestion": "辅助企业理解PQC迁移政策并制定方案"
         },
         {
-          "source": "huggingface",
-          "title": "Amazon-FMR/Ergo",
-          "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "published_at": "2026-11-23T19:59:25.000Z",
-          "category": "model",
-          "summary": "Amazon-FMR发布Ergo文本生成模型，下载41、点赞730。",
+          "source": "hackernews",
+          "title": "Getting to Go: The Journey of Go's Garbage Collector",
+          "url": "https://go.dev/blog/ismmkeynote",
+          "published_at": "2026-11-30T16:14:14Z",
+          "category": "other",
+          "summary": "Go语言垃圾回收器演进历程，介绍设计取舍与低延迟实现。",
           "keywords": [
-            "Ergo",
-            "Amazon-FMR",
-            "text-generation",
-            "开源模型"
+            "Go",
+            "垃圾回收",
+            "GC",
+            "低延迟",
+            "运行时"
           ],
           "value_score": 70,
-          "application_suggestion": "用于文本生成、对话系统与内容创作原型"
+          "application_suggestion": "用于Go服务性能调优和GC延迟优化参考。"
         },
         {
           "source": "hackernews",
-          "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
-          "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-          "published_at": "2026-12-01T02:45:29Z",
-          "category": "industry",
-          "summary": "L3Harris称已查明导致全美航班停飞的FAA系统故障原因",
+          "title": "How I Made a RISC-V CPU in Minecraft",
+          "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+          "published_at": "2026-12-02T17:49:36Z",
+          "category": "other",
+          "summary": "在Minecraft中用Verilog转红石编译器构建RISC-V CPU的教育项目。",
           "keywords": [
-            "FAA",
-            "L3Harris",
-            "system failure",
-            "aviation"
+            "RISC-V",
+            "Minecraft",
+            "CPU",
+            "Verilog",
+            "红石"
           ],
-          "value_score": 68,
-          "application_suggestion": "航空系统可靠性复盘与关键基础设施风险预警"
+          "value_score": 70,
+          "application_suggestion": "用于计算机体系结构教学与可视化演示。"
         },
         {
           "source": "hackernews",
-          "title": "How Neo4j built a graph database in 20 years and 10 weeks",
-          "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-          "published_at": "2026-11-23T13:51:37Z",
-          "category": "industry",
-          "summary": "回顾Neo4j二十年图数据库演进及十周重建经验",
+          "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+          "url": "https://therightsmonster.org/",
+          "published_at": "2026-12-02T20:55:39Z",
+          "category": "other",
+          "summary": "探讨AI人格化涉及的法律、伦理与科学问题。",
           "keywords": [
-            "Neo4j",
-            "graph database",
-            "engineering",
-            "architecture"
+            "AI人格",
+            "法律伦理",
+            "科学问题",
+            "权利",
+            "政策"
           ],
-          "value_score": 66,
-          "application_suggestion": "图数据库架构选型与长期产品演进复盘"
+          "value_score": 70,
+          "application_suggestion": "用于AI治理政策讨论与伦理风险评估。"
+        },
+        {
+          "source": "arxiv",
+          "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+          "url": "https://arxiv.org/abs/2612.02436v1",
+          "published_at": "2026-12-01T18:58:48Z",
+          "category": "paper",
+          "summary": "实证发现强制追加Wait扩展思考收益有限，主要来自token上限与运行噪声",
+          "keywords": [
+            "Budget Forcing",
+            "推理模型",
+            "Token预算",
+            "复现"
+          ],
+          "value_score": 70,
+          "application_suggestion": "指导推理模型预算控制与评估时排除随机噪声"
+        },
+        {
+          "source": "arxiv",
+          "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
+          "url": "https://arxiv.org/abs/2612.02385v1",
+          "published_at": "2026-12-01T18:35:23Z",
+          "category": "paper",
+          "summary": "研究公众使用VLA模型与GELLO/VR界面教机器人新技能的可用性。",
+          "keywords": [
+            "VLA",
+            "机器人示教",
+            "数据采集",
+            "人机交互",
+            "可用性"
+          ],
+          "value_score": 69,
+          "application_suggestion": "改进机器人示教界面与公众数据采集流程。"
         },
         {
           "source": "hackernews",
-          "title": "Lithography War: Never Interrupt the Enemy",
-          "url": "https://lithowar.com/lithography-war/",
-          "published_at": "2026-11-30T02:26:12Z",
-          "category": "industry",
-          "summary": "分析光刻技术竞争与产业博弈，讨论“不要打断敌人”的策略隐喻。",
+          "title": "Subminute CI",
+          "url": "https://engineering.moab.com/posts/subminute-ci/",
+          "published_at": "2026-12-02T17:54:06Z",
+          "category": "tool",
+          "summary": "Moab博客分享亚分钟级CI构建与反馈实践。",
           "keywords": [
-            "光刻",
-            "半导体",
-            "产业竞争",
-            "供应链"
+            "持续集成",
+            "CI",
+            "构建加速",
+            "工程效率"
           ],
           "value_score": 65,
-          "application_suggestion": "用于半导体产业竞争分析、供应链风险研判与战略参考。"
+          "application_suggestion": "优化CI流水线，缩短构建反馈时间。"
         },
         {
           "source": "hackernews",
-          "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-          "published_at": "2026-11-30T04:25:25Z",
-          "category": "product",
-          "summary": "Amazon S3支持读取进行中分段上传的部分，提升大数据上传处理灵活性",
+          "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+          "url": "https://guitarist.tools",
+          "published_at": "2026-12-02T20:40:38Z",
+          "category": "tool",
+          "summary": "开源吉他练习工作室，支持分轨提取与NAM音色模拟。",
           "keywords": [
-            "Amazon S3",
-            "multipart upload",
-            "cloud storage",
-            "AWS"
+            "吉他练习",
+            "分轨提取",
+            "NAM",
+            "开源",
+            "音频工具"
+          ],
+          "value_score": 65,
+          "application_suggestion": "用于音乐练习、教学和音色实验工具集成。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+          "url": "https://arxiv.org/abs/2612.02426v1",
+          "published_at": "2026-12-01T18:56:51Z",
+          "category": "paper",
+          "summary": "研究岛屿模型拓扑如何影响进化量子电路搜索的多样性与收敛。",
+          "keywords": [
+            "岛屿模型",
+            "量子电路搜索",
+            "进化算法",
+            "拓扑",
+            "多样性"
           ],
           "value_score": 63,
-          "application_suggestion": "大文件上传中实时校验、预览与流式处理"
+          "application_suggestion": "用于量子电路进化搜索的岛屿拓扑与参数调优。"
         },
         {
           "source": "hackernews",
-          "title": "TCP/IP over the air with LinHT",
-          "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-          "published_at": "2026-11-29T12:59:16Z",
-          "category": "tool",
-          "summary": "LinHT实现空中TCP/IP传输，探索无线电链路承载IP网络",
+          "title": "AI Adoption Is an Org Design Problem",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "published_at": "2026-12-02T18:22:32Z",
+          "category": "industry",
+          "summary": "文章指出AI采用本质上是组织设计问题。",
           "keywords": [
-            "TCP/IP",
-            "LinHT",
-            "radio",
-            "M17",
-            "networking"
+            "AI采用",
+            "组织设计",
+            "变革管理",
+            "企业转型"
           ],
           "value_score": 62,
-          "application_suggestion": "应急通信、业余无线电与远程物联网组网"
-        },
-        {
-          "source": "hackernews",
-          "title": "GTA 6 and the weaponization of copyright",
-          "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-          "published_at": "2026-12-01T21:01:18Z",
-          "category": "industry",
-          "summary": "讨论GTA 6相关版权被武器化，分析版权滥用与游戏产业影响",
-          "keywords": [
-            "GTA 6",
-            "copyright",
-            "IP abuse",
-            "gaming industry"
-          ],
-          "value_score": 60,
-          "application_suggestion": "用于IP风险监测与版权合规策略研究"
-        },
-        {
-          "source": "hackernews",
-          "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-          "published_at": "2026-12-02T00:52:21Z",
-          "category": "other",
-          "summary": "呼吁减少对软件漏洞的恐慌式渲染，理性看待安全风险与披露。",
-          "keywords": [
-            "漏洞",
-            "安全",
-            "FUD",
-            "风险沟通"
-          ],
-          "value_score": 60,
-          "application_suggestion": "供安全运营、漏洞披露沟通与风险优先级评估参考。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-          "url": "https://hugo0.com/micromorts",
-          "published_at": "2026-12-01T14:13:59Z",
-          "category": "product",
-          "summary": "用微死亡率可视化日常活动死亡风险，帮助公众理解概率。",
-          "keywords": [
-            "micromorts",
-            "风险可视化",
-            "死亡概率",
-            "数据可视化"
-          ],
-          "value_score": 58,
-          "application_suggestion": "用于风险沟通、健康教育与数据可视化。"
+          "application_suggestion": "指导企业AI转型的组织流程和角色设计。"
         },
         {
           "source": "huggingface",
-          "title": "oracomputing/Inkling-2-Mini-Ora-GGUF",
-          "url": "https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF",
-          "published_at": "2026-11-30T13:28:30.000Z",
+          "title": "LumineResearch/Lumine2",
+          "url": "https://huggingface.co/LumineResearch/Lumine2",
+          "published_at": "2026-12-02T00:04:35.000Z",
           "category": "model",
-          "summary": "Ora Computing发布Inkling-2-Mini GGUF图文多模态模型，可本地推理。",
+          "summary": "Lumine2多模态图文转文本模型，下载39次、获175赞，社区关注度较高",
           "keywords": [
-            "Inkling-2-Mini",
-            "GGUF",
-            "image-text-to-text",
             "多模态",
-            "本地推理"
+            "图文转文本",
+            "Lumine2",
+            "Hugging Face"
           ],
-          "value_score": 58,
-          "application_suggestion": "用于本地图文问答、多模态助手与边缘部署验证"
-        },
-        {
-          "source": "hackernews",
-          "title": "Cryptopocalypse",
-          "url": "https://www.argmin.net/p/cryptopocalypse",
-          "published_at": "2026-12-01T15:37:49Z",
-          "category": "industry",
-          "summary": "文章讨论“加密末日”风险，可能涉及量子计算对密码体系的冲击。",
-          "keywords": [
-            "加密末日",
-            "后量子密码",
-            "量子计算",
-            "安全风险"
-          ],
-          "value_score": 55,
-          "application_suggestion": "评估后量子密码迁移与加密资产安全风险。"
-        },
-        {
-          "source": "hackernews",
-          "title": "The cost of a story, and how it’s gone since we removed the paywall",
-          "url": "https://www.sltrib.com/annual-report-2026/",
-          "published_at": "2026-12-01T21:14:21Z",
-          "category": "industry",
-          "summary": "盐湖城论坛报移除付费墙后，报道成本与业务变化的年度复盘。",
-          "keywords": [
-            "付费墙",
-            "媒体",
-            "新闻业",
-            "商业模式"
-          ],
-          "value_score": 55,
-          "application_suggestion": "供媒体评估付费墙与订阅策略、内容运营参考。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Jovial J73 Compiler",
-          "url": "https://github.com/Zaneham/jovial-compiler",
-          "published_at": "2026-12-01T21:15:48Z",
-          "category": "tool",
-          "summary": "GitHub 上的 JOVIAL J73 编译器项目，面向老式语言与系统。",
-          "keywords": [
-            "JOVIAL",
-            "J73",
-            "编译器",
-            "编程语言"
-          ],
-          "value_score": 55,
-          "application_suggestion": "用于遗留航空/军工系统维护、语言教学与编译研究。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Advent of Code 2026",
-          "url": "https://adventofcode.com/",
-          "published_at": "2026-11-30T11:52:50Z",
-          "category": "other",
-          "summary": "Advent of Code 2026上线，提供每日编程谜题与全球挑战。",
-          "keywords": [
-            "Advent of Code",
-            "编程挑战",
-            "算法",
-            "2026"
-          ],
-          "value_score": 45,
-          "application_suggestion": "组织开发者算法训练与社区编程活动。"
-        },
-        {
-          "source": "hackernews",
-          "title": "The invention of the supermarket",
-          "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-          "published_at": "2026-12-01T14:08:49Z",
-          "category": "industry",
-          "summary": "回顾超市的发明及其对零售、消费与城市生活的影响。",
-          "keywords": [
-            "超市",
-            "零售",
-            "消费史",
-            "商业模式"
-          ],
-          "value_score": 45,
-          "application_suggestion": "可用于零售创新史、业态演进与消费趋势研究。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Unnatural Maths",
-          "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-          "published_at": "2026-12-01T21:00:51Z",
-          "category": "other",
-          "summary": "一篇关于“非自然数学”的评论文章，探讨数学观念与应用。",
-          "keywords": [
-            "数学",
-            "评论",
-            "科普"
-          ],
-          "value_score": 40,
-          "application_suggestion": "可作为数学科普、跨学科讨论与教育素材。"
-        },
-        {
-          "source": "hackernews",
-          "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-          "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-          "published_at": "2026-11-30T00:21:05Z",
-          "category": "other",
-          "summary": "探讨高价达芬奇画作购入后的保存、保险、展览与资产处置。",
-          "keywords": [
-            "艺术品市场",
-            "达芬奇",
-            "收藏",
-            "资产管理"
-          ],
-          "value_score": 40,
-          "application_suggestion": "为高净值艺术资产配置、保险与展览运营提供参考。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-          "published_at": "2026-11-28T20:26:46Z",
-          "category": "paper",
-          "summary": "介绍Roald Dahl参与发明Wade-Dahl-Till分流阀及其神经外科贡献",
-          "keywords": [
-            "Roald Dahl",
-            "neurosurgery",
-            "shunt",
-            "medical history"
-          ],
-          "value_score": 35,
-          "application_suggestion": "医学史科普与跨学科创新案例教学"
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Gully Cricket",
-          "url": "https://varun.ca/gully-cricket/",
-          "published_at": "2026-11-29T22:49:09Z",
-          "category": "product",
-          "summary": "一个街头板球主题的 Show HN 网页小游戏/互动项目。",
-          "keywords": [
-            "Gully Cricket",
-            "网页游戏",
-            "Show HN",
-            "互动"
-          ],
-          "value_score": 35,
-          "application_suggestion": "可用于休闲游戏原型、体育科普与前端互动展示。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Warren Buffett has died",
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-          "published_at": "2026-12-01T23:04:12Z",
-          "category": "industry",
-          "summary": "沃伦·巴菲特去世，享年96岁，伯克希尔及多家媒体发布消息。",
-          "keywords": [
-            "巴菲特",
-            "伯克希尔",
-            "讣告",
-            "金融市场"
-          ],
-          "value_score": 25,
-          "application_suggestion": "跟踪伯克希尔继任与金融市场影响，用于金融舆情监测。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Baggins End",
-          "url": "https://www.bagginsend.net/",
-          "published_at": "2026-12-01T11:48:09Z",
-          "category": "other",
-          "summary": "介绍Baggins End圆顶社区及其共享居住与可持续生活实践",
-          "keywords": [
-            "Baggins End",
-            "cooperative housing",
-            "sustainable living",
-            "community"
-          ],
-          "value_score": 25,
-          "application_suggestion": "社区营造与可持续共居案例参考"
-        },
-        {
-          "source": "hackernews",
-          "title": "Goals don't work. Rely on your values",
-          "url": "https://adam.ci/train/goals-do-not-work/",
-          "published_at": "2026-12-01T11:00:09Z",
-          "category": "other",
-          "summary": "文章主张目标管理无效，应依靠个人价值观指导行动。",
-          "keywords": [
-            "目标管理",
-            "价值观",
-            "个人成长"
-          ],
-          "value_score": 20,
-          "application_suggestion": "用于个人效率与团队文化讨论素材。"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime Crew Sock - Bark Grey",
-          "url": "https://www.allbirds.com/products/anytime-crew-sock-bark-grey",
-          "published_at": "2026-11-20T10:12:49-08:00",
-          "category": "product",
-          "summary": "Allbirds限量灰中筒袜，售价9美元，碳评分1.71，含Outlet及缺货标签。",
-          "keywords": [
-            "Allbirds",
-            "限量款",
-            "Outlet",
-            "缺货",
-            "碳评分"
-          ],
-          "value_score": 20,
-          "application_suggestion": "监测限量款与奥莱渠道库存状态变化。"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime No Show Sock - Medium Grey",
-          "url": "https://www.allbirds.com/products/anytime-no-show-sock-medium-grey",
-          "published_at": "2026-11-20T10:12:55-08:00",
-          "category": "product",
-          "summary": "Allbirds灰色隐形袜，售价7美元，棉质，碳评分0.71，含促销与可退货标签。",
-          "keywords": [
-            "Allbirds",
-            "袜子",
-            "碳评分",
-            "零售商品",
-            "价格监控"
-          ],
-          "value_score": 18,
-          "application_suggestion": "用于零售竞品价格、库存与碳标签监控。"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime Crew Sock - Rugged Beige",
-          "url": "https://www.allbirds.com/products/anytime-crew-sock-rugged-beige",
-          "published_at": "2026-11-20T10:12:53-08:00",
-          "category": "product",
-          "summary": "Allbirds米色中筒袜，售价9美元，棉质，碳评分1.71，含BFCM与可退货标签。",
-          "keywords": [
-            "Allbirds",
-            "中筒袜",
-            "碳评分",
-            "BFCM",
-            "零售商品"
-          ],
-          "value_score": 18,
-          "application_suggestion": "可用于竞品定价、促销活动和商品标签分析。"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime Ankle Sock - Calm Teal",
-          "url": "https://www.allbirds.com/products/anytime-ankle-sock-calm-teal",
-          "published_at": "2026-11-20T10:12:45-08:00",
-          "category": "product",
-          "summary": "Allbirds限量青色短袜，售价8美元，碳评分1，含Outlet库存及可退货标签。",
-          "keywords": [
-            "Allbirds",
-            "短袜",
-            "限量款",
-            "Outlet",
-            "碳评分"
-          ],
-          "value_score": 18,
-          "application_suggestion": "用于奥莱库存、限量商品和价格监控。"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime Ankle Sock - Sunny Marigold",
-          "url": "https://www.allbirds.com/products/anytime-ankle-sock-sunny-marigold",
-          "published_at": "2026-11-20T10:12:43-08:00",
-          "category": "product",
-          "summary": "Allbirds限量黄色短袜，售价8美元，碳评分1，含BFCM及可退货标签。",
-          "keywords": [
-            "Allbirds",
-            "短袜",
-            "限量款",
-            "BFCM",
-            "碳评分"
-          ],
-          "value_score": 18,
-          "application_suggestion": "可用于促销商品追踪与竞品价格分析。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Michael Caine has died",
-          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-          "published_at": "2026-12-01T17:09:12Z",
-          "category": "other",
-          "summary": "演员迈克尔·凯恩去世，多家媒体发布讣告与回顾。",
-          "keywords": [
-            "Michael Caine",
-            "讣告",
-            "影视"
-          ],
-          "value_score": 8,
-          "application_suggestion": "用于影视舆情与人物影响力监测。"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime No Show Sock 3-Pack - Natural Black",
-          "url": "https://www.allbirds.com/products/anytime-no-show-sock-3-pack-natural-black",
-          "published_at": "2026-11-20T10:13:17-08:00",
-          "category": "product",
-          "summary": "Allbirds Anytime No Show Sock三件装自然黑，售价27.5美元，棉质隐形袜。",
-          "keywords": [
-            "Allbirds",
-            "隐形袜",
-            "三件装",
-            "棉质",
-            "电商"
-          ],
-          "value_score": 8,
-          "application_suggestion": "用于电商商品目录、价格监控与竞品分析"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime No Show Sock - Deep Navy",
-          "url": "https://www.allbirds.com/products/anytime-no-show-sock",
-          "published_at": "2026-11-20T10:13:13-08:00",
-          "category": "product",
-          "summary": "Allbirds Anytime No Show Sock深蓝色，售价7美元，棉质隐形袜。",
-          "keywords": [
-            "Allbirds",
-            "隐形袜",
-            "深蓝",
-            "棉质",
-            "电商"
-          ],
-          "value_score": 7,
-          "application_suggestion": "用于商品上架、价格监控与竞品分析"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime Ankle Sock - Deep Navy",
-          "url": "https://www.allbirds.com/products/anytime-ankle-sock-deep-navy",
-          "published_at": "2026-11-20T10:13:08-08:00",
-          "category": "product",
-          "summary": "Allbirds Anytime Ankle Sock深蓝色，售价8美元，棉质短袜。",
-          "keywords": [
-            "Allbirds",
-            "短袜",
-            "深蓝",
-            "棉质",
-            "电商"
-          ],
-          "value_score": 6,
-          "application_suggestion": "用于商品上架、价格监控与竞品分析"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime Ankle Sock - Rugged Beige",
-          "url": "https://www.allbirds.com/products/anytime-ankle-sock-rugged-beige",
-          "published_at": "2026-11-20T10:13:04-08:00",
-          "category": "product",
-          "summary": "Allbirds Anytime Ankle Sock rugged beige，售价8美元，棉质短袜。",
-          "keywords": [
-            "Allbirds",
-            "短袜",
-            "beige",
-            "棉质",
-            "电商"
-          ],
-          "value_score": 6,
-          "application_suggestion": "用于商品上架、价格监控与竞品分析"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime No Show Sock - Rugged Beige",
-          "url": "https://www.allbirds.com/products/anytime-no-show-sock-rugged-beige",
-          "published_at": "2026-11-20T10:12:59-08:00",
-          "category": "product",
-          "summary": "Allbirds Anytime No Show Sock rugged beige，售价7美元，棉质隐形袜。",
-          "keywords": [
-            "Allbirds",
-            "隐形袜",
-            "beige",
-            "棉质",
-            "电商"
-          ],
-          "value_score": 6,
-          "application_suggestion": "用于商品上架、价格监控与竞品分析"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Anytime Ankle Sock - Medium Grey",
-          "url": "https://www.allbirds.com/products/anytime-ankle-sock-medium-grey",
-          "published_at": "2026-11-20T10:12:57-08:00",
-          "category": "product",
-          "summary": "Allbirds Anytime Ankle Sock中灰色，售价8美元，棉质短袜。",
-          "keywords": [
-            "Allbirds",
-            "短袜",
-            "中灰",
-            "棉质",
-            "电商"
-          ],
-          "value_score": 6,
-          "application_suggestion": "用于商品上架、价格监控与竞品分析"
+          "value_score": 62,
+          "application_suggestion": "可评估用于图像问答、图文理解和内容审核场景"
         }
       ]
     },
