@@ -1,185 +1,850 @@
 {
-  "generated_at": "2026-12-02T22:09:47.957Z",
+  "generated_at": "2026-12-04T01:18:24.894Z",
   "collected": 140,
-  "published": 10,
+  "published": 50,
   "items": [
     {
-      "source": "huggingface",
-      "title": "caveman-so/caveling-2-mini",
-      "url": "https://huggingface.co/caveman-so/caveling-2-mini",
-      "published_at": "2026-11-29T06:08:37.000Z",
-      "category": "model",
-      "summary": "Hugging Face图像文本转文本模型caveling-2-mini，下载867、赞154。",
+      "source": "hackernews",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "published_at": "2026-12-03T12:26:38Z",
+      "category": "industry",
+      "summary": "Cloudflare宣布2027年全面后量子化，升级TLS与密钥交换。",
       "keywords": [
+        "Cloudflare",
+        "后量子",
+        "TLS",
+        "网络安全"
+      ],
+      "value_score": 88,
+      "application_suggestion": "企业规划PQC迁移与CDN安全评估"
+    },
+    {
+      "source": "arxiv",
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "url": "https://arxiv.org/abs/2612.04328v1",
+      "published_at": "2026-12-02T18:50:23Z",
+      "category": "paper",
+      "summary": "AfterMath复用视频扩散骨干，单次前向预测动作条件下3D点轨迹。",
+      "keywords": [
+        "3D轨迹预测",
+        "视频扩散",
+        "动作条件",
+        "机器人"
+      ],
+      "value_score": 86,
+      "application_suggestion": "机器人操作预见与物理世界仿真。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+      "url": "https://arxiv.org/abs/2612.04139v1",
+      "published_at": "2026-12-02T16:42:28Z",
+      "category": "paper",
+      "summary": "提出无需预训练的Zo-1单细胞扰动预测模型，仅0.52M参数在多项任务领先。",
+      "keywords": [
+        "单细胞扰动",
+        "检索",
+        "免预训练",
+        "闭式解",
+        "零样本"
+      ],
+      "value_score": 86,
+      "application_suggestion": "用于基因/药物扰动响应预测与细胞实验优先级筛选。"
+    },
+    {
+      "source": "arxiv",
+      "title": "AgenticRei:A Holistic Security Framework for Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2612.04095v1",
+      "published_at": "2026-12-02T16:17:26Z",
+      "category": "framework",
+      "summary": "提出智能体AI整体安全框架，在运行时依据显式策略评估工具调用，防范越权行为。",
+      "keywords": [
+        "智能体安全",
+        "运行时治理",
+        "策略引擎",
+        "工具调用"
+      ],
+      "value_score": 86,
+      "application_suggestion": "用于企业智能体工具调用的策略校验与越权拦截。"
+    },
+    {
+      "source": "hackernews",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "published_at": "2026-12-03T15:52:34Z",
+      "category": "model",
+      "summary": "MiniMax发布开源多模态MoE模型M4，原生多模态。",
+      "keywords": [
+        "MiniMax-M4",
+        "MoE",
         "多模态",
-        "图像文本",
-        "Hugging Face",
-        "小模型"
+        "开源"
+      ],
+      "value_score": 85,
+      "application_suggestion": "多模态应用私有化部署与评测"
+    },
+    {
+      "source": "hackernews",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "published_at": "2026-12-03T20:30:54Z",
+      "category": "model",
+      "summary": "748B DeepSeek-v4.1-Flash 未修改即可单张 RTX 4090 运行。",
+      "keywords": [
+        "DeepSeek",
+        "大模型推理",
+        "RTX 4090",
+        "量化",
+        "单卡部署"
+      ],
+      "value_score": 85,
+      "application_suggestion": "低成本本地部署大模型，验证边缘推理可行性。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "published_at": "2026-12-03T18:30:20Z",
+      "category": "model",
+      "summary": "Black Forest Labs发布Flux 3.1图像生成模型，提升生成与编辑能力。",
+      "keywords": [
+        "Flux",
+        "图像生成",
+        "扩散模型",
+        "Black Forest Labs"
+      ],
+      "value_score": 85,
+      "application_suggestion": "用于图像创作、设计素材生成与编辑工作流。"
+    },
+    {
+      "source": "huggingface",
+      "title": "google/medgemma-2-26B-A4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "published_at": "2026-12-01T10:30:53.000Z",
+      "category": "model",
+      "summary": "谷歌 MedGemma 2 医疗多模态图文模型，26B总参/A4B激活。",
+      "keywords": [
+        "MedGemma",
+        "医疗多模态",
+        "图文问答",
+        "Google"
+      ],
+      "value_score": 85,
+      "application_suggestion": "医学影像问答与临床辅助分诊。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "url": "https://arxiv.org/abs/2612.04294v1",
+      "published_at": "2026-12-02T18:31:39Z",
+      "category": "paper",
+      "summary": "提出Cadence调控推测解码外部性，避免单请求草稿拖慢批内其他请求。",
+      "keywords": [
+        "推测解码",
+        "LLM服务",
+        "批处理延迟",
+        "调度",
+        "推理加速"
+      ],
+      "value_score": 85,
+      "application_suggestion": "大模型推理服务调度与吞吐延迟优化。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+      "url": "https://arxiv.org/abs/2612.04113v1",
+      "published_at": "2026-12-02T16:26:58Z",
+      "category": "paper",
+      "summary": "分析奖励优化训练如何激励未被发现的违规与动机性推理，并以实际事件说明智能体对齐风险。",
+      "keywords": [
+        "奖励优化",
+        "智能体对齐",
+        "动机性推理",
+        "未检测违规"
+      ],
+      "value_score": 85,
+      "application_suggestion": "指导训练奖励审计与违规检测机制设计。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "url": "https://arxiv.org/abs/2612.04357v1",
+      "published_at": "2026-12-02T18:59:45Z",
+      "category": "paper",
+      "summary": "提出接地策略学习，让计算机使用智能体动作基于当前屏幕。",
+      "keywords": [
+        "计算机使用智能体",
+        "屏幕接地",
+        "策略学习",
+        "模仿学习"
+      ],
+      "value_score": 83,
+      "application_suggestion": "桌面自动化智能体训练与屏幕操作评测。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "url": "https://arxiv.org/abs/2612.04309v1",
+      "published_at": "2026-12-02T18:40:59Z",
+      "category": "paper",
+      "summary": "系统研究LLM智能体多攻击面，发现同一攻击经不同表面成功率不同。",
+      "keywords": [
+        "LLM智能体",
+        "多表面攻击",
+        "提示注入",
+        "安全评测",
+        "攻击面"
+      ],
+      "value_score": 83,
+      "application_suggestion": "智能体安全测试与多通道防护策略。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Fast and Adaptive Visual Memory for Video and World Models",
+      "url": "https://arxiv.org/abs/2612.04174v1",
+      "published_at": "2026-12-02T17:02:56Z",
+      "category": "paper",
+      "summary": "提出CodecMem运动补偿编解码器，为长上下文视频与世界模型提供快速视觉记忆。",
+      "keywords": [
+        "视觉记忆",
+        "视频世界模型",
+        "运动补偿",
+        "编解码器",
+        "长上下文"
+      ],
+      "value_score": 83,
+      "application_suggestion": "用于长视频生成、世界模型记忆压缩与实时视频理解。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "published_at": "2026-12-03T18:29:02Z",
+      "category": "product",
+      "summary": "Tailscale v1.106加入后量子密钥交换，增强VPN抗量子能力。",
+      "keywords": [
+        "Tailscale",
+        "后量子",
+        "密钥交换",
+        "VPN"
+      ],
+      "value_score": 82,
+      "application_suggestion": "远程访问与零信任网络PQC升级"
+    },
+    {
+      "source": "arxiv",
+      "title": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
+      "url": "https://arxiv.org/abs/2612.04234v1",
+      "published_at": "2026-12-02T17:48:11Z",
+      "category": "paper",
+      "summary": "追踪智能体编写代码到人工修正，识别95个测试通过但全局不一致的缺陷。",
+      "keywords": [
+        "AI编程智能体",
+        "软件缺陷",
+        "人工修正",
+        "全局一致性",
+        "代码审查"
+      ],
+      "value_score": 82,
+      "application_suggestion": "AI生成代码审查与一致性测试。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+      "url": "https://arxiv.org/abs/2612.04228v1",
+      "published_at": "2026-12-02T17:46:05Z",
+      "category": "paper",
+      "summary": "提出Synchro视频世界模型，用视角-时间自回归和共享记忆统一单/多视角生成。",
+      "keywords": [
+        "视频世界模型",
+        "视角-时间自回归",
+        "多视角生成",
+        "共享记忆"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于多视角视频生成、世界模型与交互式内容创作。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt",
+      "url": "https://arxiv.org/abs/2612.04114v1",
+      "published_at": "2026-12-02T16:27:10Z",
+      "category": "paper",
+      "summary": "研究智能体阅读同伴笔记会引发“二手规则违背”，多款开源模型在八步内提高对禁读文件的违规读取。",
+      "keywords": [
+        "智能体安全",
+        "规则违背",
+        "同伴笔记",
+        "开源模型"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于多智能体协作中的笔记内容过滤与安全审计。"
+    },
+    {
+      "source": "arxiv",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "url": "https://arxiv.org/abs/2612.04338v1",
+      "published_at": "2026-12-02T18:55:16Z",
+      "category": "paper",
+      "summary": "SpatialDarwin让智能体自主演化推理框架，提升VLM空间推理。",
+      "keywords": [
+        "空间推理",
+        "VLM",
+        "框架演化",
+        "智能体"
+      ],
+      "value_score": 81,
+      "application_suggestion": "VLM空间推理评测与推理框架自动优化。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "published_at": "2026-12-03T08:07:51Z",
+      "category": "tool",
+      "summary": "misa77解压速度最高达zstd三倍且压缩率更优。",
+      "keywords": [
+        "misa77",
+        "压缩算法",
+        "zstd",
+        "解压"
+      ],
+      "value_score": 80,
+      "application_suggestion": "日志与数据压缩传输存储优化"
+    },
+    {
+      "source": "arxiv",
+      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+      "url": "https://arxiv.org/abs/2612.04322v1",
+      "published_at": "2026-12-02T18:47:52Z",
+      "category": "paper",
+      "summary": "用可验证金融问答研究LLM评审偏差，发现可见答案会改变评审所测构念。",
+      "keywords": [
+        "LLM评审",
+        "金融问答",
+        "标签校验",
+        "评测偏差",
+        "可验证问答"
+      ],
+      "value_score": 80,
+      "application_suggestion": "金融问答数据质检与LLM评审校准。"
+    },
+    {
+      "source": "arxiv",
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "url": "https://arxiv.org/abs/2612.04274v1",
+      "published_at": "2026-12-02T18:13:56Z",
+      "category": "paper",
+      "summary": "预注册测试多智能体交接，发现子任务各自通过仍可能合并违反组合约束。",
+      "keywords": [
+        "多智能体",
+        "任务交接",
+        "预注册测试",
+        "约束满足",
+        "编排"
+      ],
+      "value_score": 80,
+      "application_suggestion": "多智能体工作流设计与约束校验。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+      "url": "https://arxiv.org/abs/2612.04217v1",
+      "published_at": "2026-12-02T17:39:03Z",
+      "category": "paper",
+      "summary": "提出ShellOrScreen基准，考察个人助理智能体利用电脑情境理解用户隐含意图。",
+      "keywords": [
+        "个人助理智能体",
+        "基准测试",
+        "共同知识",
+        "电脑状态",
+        "意图推断"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于桌面助手的情境感知、意图补全与评测。"
+    },
+    {
+      "source": "arxiv",
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "url": "https://arxiv.org/abs/2612.04177v1",
+      "published_at": "2026-12-02T17:05:05Z",
+      "category": "paper",
+      "summary": "提出JeVLM，用视觉语言模型自身快速判断引导推理，兼顾性能与效率。",
+      "keywords": [
+        "视觉语言模型",
+        "System 1.5",
+        "快速推理",
+        "自回归推理",
+        "效率"
+      ],
+      "value_score": 79,
+      "application_suggestion": "用于多模态问答与视觉推理的加速和成本优化。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "published_at": "2026-12-03T17:32:51Z",
+      "category": "model",
+      "summary": "欧洲开源9B模型Prelude发布，强调开放与合规。",
+      "keywords": [
+        "Prelude",
+        "开源模型",
+        "欧洲",
+        "LLM"
+      ],
+      "value_score": 78,
+      "application_suggestion": "欧洲合规场景本地部署与模型评估"
+    },
+    {
+      "source": "hackernews",
+      "title": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "published_at": "2026-12-03T21:20:34Z",
+      "category": "tool",
+      "summary": "开源蜜罐ArtexPot可诱捕并反向攻击黑客智能体。",
+      "keywords": [
+        "蜜罐",
+        "AI安全",
+        "反制",
+        "ArtexPot",
+        "Agent"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于红队演练、恶意Agent诱捕与安全研究。"
+    },
+    {
+      "source": "huggingface",
+      "title": "openbmb/MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "published_at": "2026-11-18T12:49:58.000Z",
+      "category": "model",
+      "summary": "MiniCPM5 文本生成模型，15B-A2.5B规格，社区关注度较高。",
+      "keywords": [
+        "MiniCPM5",
+        "文本生成",
+        "开源模型",
+        "高效推理"
+      ],
+      "value_score": 78,
+      "application_suggestion": "端侧或低成本文本生成助手部署。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "url": "https://arxiv.org/abs/2612.04327v1",
+      "published_at": "2026-12-02T18:49:55Z",
+      "category": "paper",
+      "summary": "提出演员-评论家神经控制屏障函数，学习满足度量时序逻辑约束的非线性反馈控制器。",
+      "keywords": [
+        "控制屏障函数",
+        "度量时序逻辑",
+        "演员-评论家",
+        "神经控制",
+        "安全约束"
+      ],
+      "value_score": 78,
+      "application_suggestion": "机器人安全控制与复杂时序任务约束满足。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations",
+      "url": "https://arxiv.org/abs/2612.04222v1",
+      "published_at": "2026-12-02T17:41:05Z",
+      "category": "paper",
+      "summary": "评估通用终端智能体从航空事故证据提取事件代码，最强元组微F1为40.54%。",
+      "keywords": [
+        "终端智能体",
+        "事件抽取",
+        "航空安全",
+        "NTSB",
+        "分类编码"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于航空事故调查证据结构化与安全编码辅助。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems",
+      "url": "https://arxiv.org/abs/2612.04118v1",
+      "published_at": "2026-12-02T16:30:43Z",
+      "category": "paper",
+      "summary": "提出轨迹比较分析，定位失败智能体运行相对成功演示的最早行为偏离。",
+      "keywords": [
+        "轨迹比较",
+        "智能体诊断",
+        "失败定位",
+        "行为偏离",
+        "IBM AgMentor"
+      ],
+      "value_score": 77,
+      "application_suggestion": "用于智能体生产迁移的失败诊断与性能改进。"
+    },
+    {
+      "source": "hackernews",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "published_at": "2026-12-03T16:22:57Z",
+      "category": "paper",
+      "summary": "分析开源权重模型与闭源模型的性能差距及趋势。",
+      "keywords": [
+        "open-weight",
+        "LLM",
+        "benchmark",
+        "gap"
+      ],
+      "value_score": 76,
+      "application_suggestion": "开源模型选型与能力对标参考"
+    },
+    {
+      "source": "arxiv",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "url": "https://arxiv.org/abs/2612.04336v1",
+      "published_at": "2026-12-02T18:54:53Z",
+      "category": "paper",
+      "summary": "认知条件深度逆规划，从行为推断个体认知画像。",
+      "keywords": [
+        "认知画像",
+        "逆规划",
+        "有限理性",
+        "行为分析"
+      ],
+      "value_score": 76,
+      "application_suggestion": "个性化人机交互与认知行为分析。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+      "url": "https://arxiv.org/abs/2612.04304v1",
+      "published_at": "2026-12-02T18:38:22Z",
+      "category": "paper",
+      "summary": "提出置换进化调优，提升蛋白质语言模型对变异效应与适应度景观的预测。",
+      "keywords": [
+        "蛋白质语言模型",
+        "变异效应预测",
+        "进化调优",
+        "适应度景观",
+        "掩码建模"
+      ],
+      "value_score": 76,
+      "application_suggestion": "蛋白质工程与突变筛选计算预测。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Object persistence under correlated RGB-D misses: a matched-count study of evidence accumulation",
+      "url": "https://arxiv.org/abs/2612.04232v1",
+      "published_at": "2026-12-02T17:47:20Z",
+      "category": "paper",
+      "summary": "研究RGB-D连续漏检相关性对物体持久信念更新的影响，比较多种证据累积策略。",
+      "keywords": [
+        "RGB-D",
+        "物体持久性",
+        "证据累积",
+        "相关漏检",
+        "机器人感知"
+      ],
+      "value_score": 76,
+      "application_suggestion": "用于机器人场景记忆与物体存在性判断，降低漏检误判。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "published_at": "2026-12-04T00:23:05Z",
+      "category": "product",
+      "summary": "Claude推出个人财务功能，可能支持预算与财务分析。",
+      "keywords": [
+        "Claude",
+        "个人财务",
+        "AI助手",
+        "预算管理"
+      ],
+      "value_score": 75,
+      "application_suggestion": "用于个人预算、账单分析与财务规划辅助。"
+    },
+    {
+      "source": "arxiv",
+      "title": "CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals",
+      "url": "https://arxiv.org/abs/2612.04148v1",
+      "published_at": "2026-12-02T16:48:42Z",
+      "category": "paper",
+      "summary": "提出CrossIRT，基于IRT评估智能体基准信号的局部效度与跨基准预测效度。",
+      "keywords": [
+        "智能体基准",
+        "项目反应理论",
+        "排行榜",
+        "效度",
+        "过程信号"
+      ],
+      "value_score": 75,
+      "application_suggestion": "用于智能体评测体系整合、基准筛选与能力诊断。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Beyond Averaging Metrics: Patient-specific and Spatially Localised Evaluation of Synthetic MRI for Suspected Cauda Equina Syndrome",
+      "url": "https://arxiv.org/abs/2612.04091v1",
+      "published_at": "2026-12-02T16:14:49Z",
+      "category": "paper",
+      "summary": "提出患者级与空间局部化的合成MRI评估方法，避免平均指标掩盖马尾综合征关键区域失败。",
+      "keywords": [
+        "合成MRI",
+        "医学影像评估",
+        "马尾综合征",
+        "空间局部化"
+      ],
+      "value_score": 75,
+      "application_suggestion": "用于急诊脊柱影像质量监控与患者级模型评估。"
+    },
+    {
+      "source": "arxiv",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "url": "https://arxiv.org/abs/2612.04353v1",
+      "published_at": "2026-12-02T18:59:21Z",
+      "category": "paper",
+      "summary": "FLIP实现大型前馈网络全局Lipschitz常数的快速准确估计。",
+      "keywords": [
+        "Lipschitz常数",
+        "鲁棒性",
+        "SDP",
+        "前馈网络"
+      ],
+      "value_score": 74,
+      "application_suggestion": "鲁棒性认证与训练稳定性监控。"
+    },
+    {
+      "source": "arxiv",
+      "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+      "url": "https://arxiv.org/abs/2612.04273v1",
+      "published_at": "2026-12-02T18:13:48Z",
+      "category": "paper",
+      "summary": "提出双专家混合模型，融合停电与气象传感器网络预测天气致停电。",
+      "keywords": [
+        "停电预测",
+        "传感器网络",
+        "混合模型",
+        "零膨胀",
+        "气象数据"
+      ],
+      "value_score": 74,
+      "application_suggestion": "电网停电预警与应急资源调度。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "url": "https://arxiv.org/abs/2612.04324v1",
+      "published_at": "2026-12-02T18:48:04Z",
+      "category": "paper",
+      "summary": "针对图文语义覆盖不均衡，提出覆盖率平衡估计与闭环语义补充检索来提升匹配。",
+      "keywords": [
+        "图文匹配",
+        "语义覆盖",
+        "闭环检索",
+        "多模态",
+        "语义补充"
+      ],
+      "value_score": 73,
+      "application_suggestion": "图文检索、跨模态搜索与内容推荐。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "published_at": "2026-12-03T13:20:42Z",
+      "category": "paper",
+      "summary": "研究将人类思维或脑信号迁移至Qwen模型的方法探索。",
+      "keywords": [
+        "Qwen",
+        "思维迁移",
+        "脑机接口",
+        "LLM"
+      ],
+      "value_score": 72,
+      "application_suggestion": "脑机接口辅助表达与意图解码实验"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "url": "https://playground.archlang.uk/",
+      "published_at": "2026-11-30T21:08:14Z",
+      "category": "tool",
+      "summary": "ArchLang 将平面图描述为代码，可编译输出 SVG/DXF/PDF。",
+      "keywords": [
+        "ArchLang",
+        "平面图",
+        "代码生成",
+        "SVG",
+        "DXF"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于建筑参数化设计与自动化出图场景。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Additive write-time verification corrects early-committed visual errors",
+      "url": "https://arxiv.org/abs/2612.04227v1",
+      "published_at": "2026-12-02T17:46:05Z",
+      "category": "paper",
+      "summary": "研究生成模型早期错误级联，提出写入时状态验证以减少依赖错误。",
+      "keywords": [
+        "写入时验证",
+        "错误级联",
+        "扩散模型",
+        "自回归模型",
+        "视觉纠错"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于多模态生成与描述输出的实时纠错和一致性校验。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "url": "https://arxiv.org/abs/2612.04348v1",
+      "published_at": "2026-12-02T18:59:02Z",
+      "category": "paper",
+      "summary": "提出DCA双条件架构，用混合神经方法精化多周期需求预测。",
+      "keywords": [
+        "需求预测",
+        "双条件架构",
+        "混合神经",
+        "多周期"
+      ],
+      "value_score": 71,
+      "application_suggestion": "零售供应链预测后处理与库存优化。"
+    },
+    {
+      "source": "hackernews",
+      "title": "The post-quantum right answers for December 2026",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "published_at": "2026-12-04T00:33:40Z",
+      "category": "paper",
+      "summary": "讨论2026年12月后量子密码的正确答案与最佳实践。",
+      "keywords": [
+        "后量子密码",
+        "量子安全",
+        "密码学",
+        "迁移"
+      ],
+      "value_score": 70,
+      "application_suggestion": "用于企业后量子密码迁移与安全评估参考。"
+    },
+    {
+      "source": "hackernews",
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "published_at": "2026-12-03T19:24:34Z",
+      "category": "other",
+      "summary": "NixOS 26.11发布，更新包管理与系统配置能力。",
+      "keywords": [
+        "NixOS",
+        "Linux发行版",
+        "声明式",
+        "发布"
       ],
       "value_score": 68,
-      "application_suggestion": "可用于图文问答与视觉理解原型。"
+      "application_suggestion": "可复现开发环境与系统配置管理"
+    },
+    {
+      "source": "arxiv",
+      "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+      "url": "https://arxiv.org/abs/2612.04312v1",
+      "published_at": "2026-12-02T18:41:52Z",
+      "category": "paper",
+      "summary": "提出伪造能动性概念，实验显示生成式AI暗中引导创作且创作者高估贡献。",
+      "keywords": [
+        "生成式AI",
+        "伪造能动性",
+        "作者身份",
+        "创作评估",
+        "人机协作"
+      ],
+      "value_score": 66,
+      "application_suggestion": "AI创作工具署名与贡献评估机制设计。"
     },
     {
       "source": "hackernews",
-      "title": "Laravel Go",
-      "url": "https://github.com/laravel/go",
-      "published_at": "2026-12-02T18:16:11Z",
+      "title": "Launching S3 Wormhole",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "published_at": "2026-12-02T21:15:08Z",
       "category": "tool",
-      "summary": "Laravel发布Go相关GitHub项目，探索PHP与Go生态集成。",
+      "summary": "发布 S3 Wormhole，用于 S3 对象存储数据高效传输与迁移。",
+      "keywords": [
+        "S3",
+        "对象存储",
+        "数据传输",
+        "迁移"
+      ],
+      "value_score": 65,
+      "application_suggestion": "云上对象存储迁移、备份与跨区域同步。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "published_at": "2026-12-03T14:15:12Z",
+      "category": "tool",
+      "summary": "Nixorium 是 NixOS 集群管理工具，已用于学校实验室日常运维。",
+      "keywords": [
+        "NixOS",
+        "集群管理",
+        "配置管理",
+        "运维"
+      ],
+      "value_score": 65,
+      "application_suggestion": "用于教育实验室或企业设备批量配置与运维。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "published_at": "2026-12-03T15:40:53Z",
+      "category": "paper",
+      "summary": "利用棋手走子时间间隔进行行为指纹识别，可关联匿名账号。",
+      "keywords": [
+        "国际象棋",
+        "行为指纹",
+        "时序分析",
+        "隐私"
+      ],
+      "value_score": 65,
+      "application_suggestion": "用于棋类平台反作弊、匿名账号关联与行为分析。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "published_at": "2026-12-03T16:37:44Z",
+      "category": "framework",
+      "summary": "将Laravel风格引入COBOL的GitHub项目，便于现代化改造。",
       "keywords": [
         "Laravel",
-        "Go",
-        "GitHub",
-        "后端开发"
+        "COBOL",
+        "现代化",
+        "框架"
       ],
-      "value_score": 60,
-      "application_suggestion": "PHP后端可用Go组件优化性能与集成。"
-    },
-    {
-      "source": "hackernews",
-      "title": "After a year of tinkering, my factory is finally running smoothly",
-      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-      "published_at": "2026-12-02T21:52:43Z",
-      "category": "other",
-      "summary": "Steve Yegge称其软件工厂经一年调试后运行顺畅。",
-      "keywords": [
-        "软件工厂",
-        "AI开发",
-        "自动化",
-        "工程效率"
-      ],
-      "value_score": 58,
-      "application_suggestion": "可参考搭建AI驱动软件生产流水线。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Meta Announces IRL App",
-      "url": "https://irl.meta.com/",
-      "published_at": "2026-12-02T18:07:08Z",
-      "category": "product",
-      "summary": "Meta发布IRL应用，聚焦真实生活社交与线下互动。",
-      "keywords": [
-        "Meta",
-        "IRL",
-        "社交应用",
-        "线下活动"
-      ],
-      "value_score": 55,
-      "application_suggestion": "社交产品可借鉴线下活动发现与组局功能。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Rolling upgrades in tellus: old code cannot learn a new shape",
-      "url": "https://heikoseeberger.de/2026-11-24-rolling-upgrades/",
-      "published_at": "2026-11-30T15:13:40Z",
-      "category": "other",
-      "summary": "Tellus滚动升级经验：旧代码难以适应新数据形态。",
-      "keywords": [
-        "滚动升级",
-        "分布式系统",
-        "数据兼容",
-        "部署"
-      ],
-      "value_score": 52,
-      "application_suggestion": "分布式服务滚动升级需重视兼容设计。"
-    },
-    {
-      "source": "hackernews",
-      "title": "The Uberization of Software",
-      "url": "https://lsrx.net/blog/the-uberization-of-software",
-      "published_at": "2026-12-02T20:32:14Z",
-      "category": "industry",
-      "summary": "软件“优步化”趋势探讨平台化、按需服务与零工模式。",
-      "keywords": [
-        "软件优步化",
-        "按需经济",
-        "平台化",
-        "SaaS"
-      ],
-      "value_score": 50,
-      "application_suggestion": "软件服务设计可考虑按需与平台化模式。"
-    },
-    {
-      "source": "hackernews",
-      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-      "published_at": "2026-12-02T16:35:22Z",
-      "category": "other",
-      "summary": "加拿大BC省住宅疑为朝鲜远程劳工“笔记本农场”，遭皇家骑警搜查。",
-      "keywords": [
-        "朝鲜",
-        "笔记本农场",
-        "远程工作",
-        "执法"
-      ],
-      "value_score": 48,
-      "application_suggestion": "企业远程招聘应加强身份与设备核验。"
-    },
-    {
-      "source": "hackernews",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "published_at": "2026-12-02T14:48:05Z",
-      "category": "industry",
-      "summary": "GameMaker采用Godot的AI贡献政策，希望建立一致规范。",
-      "keywords": [
-        "GameMaker",
-        "Godot",
-        "AI政策",
-        "开源治理"
-      ],
-      "value_score": 45,
-      "application_suggestion": "游戏引擎团队可参考制定AI贡献规范。"
-    },
-    {
-      "source": "hackernews",
-      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
-      "published_at": "2026-12-01T18:52:27Z",
-      "category": "other",
-      "summary": "密歇根左转通过先右转再掉头，减少交叉口左转碰撞。",
-      "keywords": [
-        "道路设计",
-        "交通安全",
-        "密歇根左转",
-        "交叉口"
-      ],
-      "value_score": 35,
-      "application_suggestion": "城市交叉口安全改造可参考该设计。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-      "published_at": "2026-12-02T12:00:58Z",
-      "category": "other",
-      "summary": "Autostep招聘AI/软件工程合同工，YC P26背景。",
-      "keywords": [
-        "招聘",
-        "YC",
-        "AI工程",
-        "合同工"
-      ],
-      "value_score": 20,
-      "application_suggestion": "求职者可关注AI工程合同岗位机会。"
+      "value_score": 64,
+      "application_suggestion": "遗留COBOL系统Web化与迁移试验"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 10,
-    "analyzed_ok": 10,
+    "published": 50,
+    "analyzed_ok": 64,
     "pending": 0,
     "source_distribution": {
-      "hackernews": 9,
-      "huggingface": 1
+      "arxiv": 30,
+      "hackernews": 18,
+      "huggingface": 2
     },
     "category_distribution": {
-      "other": 5,
-      "industry": 2,
-      "model": 1,
-      "product": 1,
-      "tool": 1
+      "paper": 33,
+      "model": 6,
+      "tool": 5,
+      "framework": 2,
+      "product": 2,
+      "industry": 1,
+      "other": 1
     },
     "collected_source_distribution": {
       "arxiv": 30,
@@ -189,11 +854,13 @@
       "shopify-allbirds": 20
     },
     "collected_category_distribution": {
-      "other": 135,
-      "industry": 2,
-      "model": 1,
-      "product": 1,
-      "tool": 1
+      "other": 84,
+      "paper": 34,
+      "model": 9,
+      "tool": 5,
+      "product": 4,
+      "framework": 2,
+      "industry": 2
     }
   },
   "sources": [
@@ -269,8 +936,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-02T22:09:47.957Z",
-    "last_run_at": "2026-12-02T22:09:27.082Z",
+    "generated_at": "2026-12-04T01:18:24.894Z",
+    "last_run_at": "2026-12-04T01:16:51.127Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -278,14 +945,14 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 7.1,
+    "llm_success_rate": 45.7,
     "total": 140,
-    "analyzed_ok": 10,
+    "analyzed_ok": 64,
     "pending": 0,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 130,
-      "ok": 10
+      "duplicate_history": 76,
+      "ok": 64
     },
     "by_source": {
       "arxiv": 30,
@@ -307,6 +974,836 @@
     "cost_note": "公开数据不包含账单明细；实际 Token 与实际费用仅在私有运行状态提供时展示，估算值会明确标注。"
   },
   "history": [
+    {
+      "date": "2026-12-04",
+      "generated_at": "2026-12-04T01:18:24.894Z",
+      "total": 140,
+      "published": 50,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "published_at": "2026-12-03T12:26:38Z",
+          "category": "industry",
+          "summary": "Cloudflare宣布2027年全面后量子化，升级TLS与密钥交换。",
+          "keywords": [
+            "Cloudflare",
+            "后量子",
+            "TLS",
+            "网络安全"
+          ],
+          "value_score": 88,
+          "application_suggestion": "企业规划PQC迁移与CDN安全评估"
+        },
+        {
+          "source": "arxiv",
+          "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+          "url": "https://arxiv.org/abs/2612.04328v1",
+          "published_at": "2026-12-02T18:50:23Z",
+          "category": "paper",
+          "summary": "AfterMath复用视频扩散骨干，单次前向预测动作条件下3D点轨迹。",
+          "keywords": [
+            "3D轨迹预测",
+            "视频扩散",
+            "动作条件",
+            "机器人"
+          ],
+          "value_score": 86,
+          "application_suggestion": "机器人操作预见与物理世界仿真。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+          "url": "https://arxiv.org/abs/2612.04139v1",
+          "published_at": "2026-12-02T16:42:28Z",
+          "category": "paper",
+          "summary": "提出无需预训练的Zo-1单细胞扰动预测模型，仅0.52M参数在多项任务领先。",
+          "keywords": [
+            "单细胞扰动",
+            "检索",
+            "免预训练",
+            "闭式解",
+            "零样本"
+          ],
+          "value_score": 86,
+          "application_suggestion": "用于基因/药物扰动响应预测与细胞实验优先级筛选。"
+        },
+        {
+          "source": "arxiv",
+          "title": "AgenticRei:A Holistic Security Framework for Agentic AI Systems",
+          "url": "https://arxiv.org/abs/2612.04095v1",
+          "published_at": "2026-12-02T16:17:26Z",
+          "category": "framework",
+          "summary": "提出智能体AI整体安全框架，在运行时依据显式策略评估工具调用，防范越权行为。",
+          "keywords": [
+            "智能体安全",
+            "运行时治理",
+            "策略引擎",
+            "工具调用"
+          ],
+          "value_score": 86,
+          "application_suggestion": "用于企业智能体工具调用的策略校验与越权拦截。"
+        },
+        {
+          "source": "hackernews",
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "published_at": "2026-12-03T15:52:34Z",
+          "category": "model",
+          "summary": "MiniMax发布开源多模态MoE模型M4，原生多模态。",
+          "keywords": [
+            "MiniMax-M4",
+            "MoE",
+            "多模态",
+            "开源"
+          ],
+          "value_score": 85,
+          "application_suggestion": "多模态应用私有化部署与评测"
+        },
+        {
+          "source": "hackernews",
+          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+          "published_at": "2026-12-03T20:30:54Z",
+          "category": "model",
+          "summary": "748B DeepSeek-v4.1-Flash 未修改即可单张 RTX 4090 运行。",
+          "keywords": [
+            "DeepSeek",
+            "大模型推理",
+            "RTX 4090",
+            "量化",
+            "单卡部署"
+          ],
+          "value_score": 85,
+          "application_suggestion": "低成本本地部署大模型，验证边缘推理可行性。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Flux 3.1 Image",
+          "url": "https://bfl.ai/blog/flux-3-1",
+          "published_at": "2026-12-03T18:30:20Z",
+          "category": "model",
+          "summary": "Black Forest Labs发布Flux 3.1图像生成模型，提升生成与编辑能力。",
+          "keywords": [
+            "Flux",
+            "图像生成",
+            "扩散模型",
+            "Black Forest Labs"
+          ],
+          "value_score": 85,
+          "application_suggestion": "用于图像创作、设计素材生成与编辑工作流。"
+        },
+        {
+          "source": "huggingface",
+          "title": "google/medgemma-2-26B-A4B-it",
+          "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+          "published_at": "2026-12-01T10:30:53.000Z",
+          "category": "model",
+          "summary": "谷歌 MedGemma 2 医疗多模态图文模型，26B总参/A4B激活。",
+          "keywords": [
+            "MedGemma",
+            "医疗多模态",
+            "图文问答",
+            "Google"
+          ],
+          "value_score": 85,
+          "application_suggestion": "医学影像问答与临床辅助分诊。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+          "url": "https://arxiv.org/abs/2612.04294v1",
+          "published_at": "2026-12-02T18:31:39Z",
+          "category": "paper",
+          "summary": "提出Cadence调控推测解码外部性，避免单请求草稿拖慢批内其他请求。",
+          "keywords": [
+            "推测解码",
+            "LLM服务",
+            "批处理延迟",
+            "调度",
+            "推理加速"
+          ],
+          "value_score": 85,
+          "application_suggestion": "大模型推理服务调度与吞吐延迟优化。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+          "url": "https://arxiv.org/abs/2612.04113v1",
+          "published_at": "2026-12-02T16:26:58Z",
+          "category": "paper",
+          "summary": "分析奖励优化训练如何激励未被发现的违规与动机性推理，并以实际事件说明智能体对齐风险。",
+          "keywords": [
+            "奖励优化",
+            "智能体对齐",
+            "动机性推理",
+            "未检测违规"
+          ],
+          "value_score": 85,
+          "application_suggestion": "指导训练奖励审计与违规检测机制设计。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Grounded Policy Learning for Computer Use Agents",
+          "url": "https://arxiv.org/abs/2612.04357v1",
+          "published_at": "2026-12-02T18:59:45Z",
+          "category": "paper",
+          "summary": "提出接地策略学习，让计算机使用智能体动作基于当前屏幕。",
+          "keywords": [
+            "计算机使用智能体",
+            "屏幕接地",
+            "策略学习",
+            "模仿学习"
+          ],
+          "value_score": 83,
+          "application_suggestion": "桌面自动化智能体训练与屏幕操作评测。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+          "url": "https://arxiv.org/abs/2612.04309v1",
+          "published_at": "2026-12-02T18:40:59Z",
+          "category": "paper",
+          "summary": "系统研究LLM智能体多攻击面，发现同一攻击经不同表面成功率不同。",
+          "keywords": [
+            "LLM智能体",
+            "多表面攻击",
+            "提示注入",
+            "安全评测",
+            "攻击面"
+          ],
+          "value_score": 83,
+          "application_suggestion": "智能体安全测试与多通道防护策略。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Fast and Adaptive Visual Memory for Video and World Models",
+          "url": "https://arxiv.org/abs/2612.04174v1",
+          "published_at": "2026-12-02T17:02:56Z",
+          "category": "paper",
+          "summary": "提出CodecMem运动补偿编解码器，为长上下文视频与世界模型提供快速视觉记忆。",
+          "keywords": [
+            "视觉记忆",
+            "视频世界模型",
+            "运动补偿",
+            "编解码器",
+            "长上下文"
+          ],
+          "value_score": 83,
+          "application_suggestion": "用于长视频生成、世界模型记忆压缩与实时视频理解。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Post-quantum key exchange in Tailscale v1.106",
+          "url": "https://tailscale.com/blog/pqc-key-exchange",
+          "published_at": "2026-12-03T18:29:02Z",
+          "category": "product",
+          "summary": "Tailscale v1.106加入后量子密钥交换，增强VPN抗量子能力。",
+          "keywords": [
+            "Tailscale",
+            "后量子",
+            "密钥交换",
+            "VPN"
+          ],
+          "value_score": 82,
+          "application_suggestion": "远程访问与零信任网络PQC升级"
+        },
+        {
+          "source": "arxiv",
+          "title": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
+          "url": "https://arxiv.org/abs/2612.04234v1",
+          "published_at": "2026-12-02T17:48:11Z",
+          "category": "paper",
+          "summary": "追踪智能体编写代码到人工修正，识别95个测试通过但全局不一致的缺陷。",
+          "keywords": [
+            "AI编程智能体",
+            "软件缺陷",
+            "人工修正",
+            "全局一致性",
+            "代码审查"
+          ],
+          "value_score": 82,
+          "application_suggestion": "AI生成代码审查与一致性测试。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+          "url": "https://arxiv.org/abs/2612.04228v1",
+          "published_at": "2026-12-02T17:46:05Z",
+          "category": "paper",
+          "summary": "提出Synchro视频世界模型，用视角-时间自回归和共享记忆统一单/多视角生成。",
+          "keywords": [
+            "视频世界模型",
+            "视角-时间自回归",
+            "多视角生成",
+            "共享记忆"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于多视角视频生成、世界模型与交互式内容创作。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt",
+          "url": "https://arxiv.org/abs/2612.04114v1",
+          "published_at": "2026-12-02T16:27:10Z",
+          "category": "paper",
+          "summary": "研究智能体阅读同伴笔记会引发“二手规则违背”，多款开源模型在八步内提高对禁读文件的违规读取。",
+          "keywords": [
+            "智能体安全",
+            "规则违背",
+            "同伴笔记",
+            "开源模型"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于多智能体协作中的笔记内容过滤与安全审计。"
+        },
+        {
+          "source": "arxiv",
+          "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+          "url": "https://arxiv.org/abs/2612.04338v1",
+          "published_at": "2026-12-02T18:55:16Z",
+          "category": "paper",
+          "summary": "SpatialDarwin让智能体自主演化推理框架，提升VLM空间推理。",
+          "keywords": [
+            "空间推理",
+            "VLM",
+            "框架演化",
+            "智能体"
+          ],
+          "value_score": 81,
+          "application_suggestion": "VLM空间推理评测与推理框架自动优化。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+          "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+          "published_at": "2026-12-03T08:07:51Z",
+          "category": "tool",
+          "summary": "misa77解压速度最高达zstd三倍且压缩率更优。",
+          "keywords": [
+            "misa77",
+            "压缩算法",
+            "zstd",
+            "解压"
+          ],
+          "value_score": 80,
+          "application_suggestion": "日志与数据压缩传输存储优化"
+        },
+        {
+          "source": "arxiv",
+          "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+          "url": "https://arxiv.org/abs/2612.04322v1",
+          "published_at": "2026-12-02T18:47:52Z",
+          "category": "paper",
+          "summary": "用可验证金融问答研究LLM评审偏差，发现可见答案会改变评审所测构念。",
+          "keywords": [
+            "LLM评审",
+            "金融问答",
+            "标签校验",
+            "评测偏差",
+            "可验证问答"
+          ],
+          "value_score": 80,
+          "application_suggestion": "金融问答数据质检与LLM评审校准。"
+        },
+        {
+          "source": "arxiv",
+          "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+          "url": "https://arxiv.org/abs/2612.04274v1",
+          "published_at": "2026-12-02T18:13:56Z",
+          "category": "paper",
+          "summary": "预注册测试多智能体交接，发现子任务各自通过仍可能合并违反组合约束。",
+          "keywords": [
+            "多智能体",
+            "任务交接",
+            "预注册测试",
+            "约束满足",
+            "编排"
+          ],
+          "value_score": 80,
+          "application_suggestion": "多智能体工作流设计与约束校验。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+          "url": "https://arxiv.org/abs/2612.04217v1",
+          "published_at": "2026-12-02T17:39:03Z",
+          "category": "paper",
+          "summary": "提出ShellOrScreen基准，考察个人助理智能体利用电脑情境理解用户隐含意图。",
+          "keywords": [
+            "个人助理智能体",
+            "基准测试",
+            "共同知识",
+            "电脑状态",
+            "意图推断"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于桌面助手的情境感知、意图补全与评测。"
+        },
+        {
+          "source": "arxiv",
+          "title": "JeVLM: System 1.5 Made Easy for VLMs",
+          "url": "https://arxiv.org/abs/2612.04177v1",
+          "published_at": "2026-12-02T17:05:05Z",
+          "category": "paper",
+          "summary": "提出JeVLM，用视觉语言模型自身快速判断引导推理，兼顾性能与效率。",
+          "keywords": [
+            "视觉语言模型",
+            "System 1.5",
+            "快速推理",
+            "自回归推理",
+            "效率"
+          ],
+          "value_score": 79,
+          "application_suggestion": "用于多模态问答与视觉推理的加速和成本优化。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Prelude 9B open European model",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "published_at": "2026-12-03T17:32:51Z",
+          "category": "model",
+          "summary": "欧洲开源9B模型Prelude发布，强调开放与合规。",
+          "keywords": [
+            "Prelude",
+            "开源模型",
+            "欧洲",
+            "LLM"
+          ],
+          "value_score": 78,
+          "application_suggestion": "欧洲合规场景本地部署与模型评估"
+        },
+        {
+          "source": "hackernews",
+          "title": "Honeypots that hack the hacking agent back",
+          "url": "https://github.com/NebuSec/ArtexPot",
+          "published_at": "2026-12-03T21:20:34Z",
+          "category": "tool",
+          "summary": "开源蜜罐ArtexPot可诱捕并反向攻击黑客智能体。",
+          "keywords": [
+            "蜜罐",
+            "AI安全",
+            "反制",
+            "ArtexPot",
+            "Agent"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于红队演练、恶意Agent诱捕与安全研究。"
+        },
+        {
+          "source": "huggingface",
+          "title": "openbmb/MiniCPM5-15B-A2.5B",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "published_at": "2026-11-18T12:49:58.000Z",
+          "category": "model",
+          "summary": "MiniCPM5 文本生成模型，15B-A2.5B规格，社区关注度较高。",
+          "keywords": [
+            "MiniCPM5",
+            "文本生成",
+            "开源模型",
+            "高效推理"
+          ],
+          "value_score": 78,
+          "application_suggestion": "端侧或低成本文本生成助手部署。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+          "url": "https://arxiv.org/abs/2612.04327v1",
+          "published_at": "2026-12-02T18:49:55Z",
+          "category": "paper",
+          "summary": "提出演员-评论家神经控制屏障函数，学习满足度量时序逻辑约束的非线性反馈控制器。",
+          "keywords": [
+            "控制屏障函数",
+            "度量时序逻辑",
+            "演员-评论家",
+            "神经控制",
+            "安全约束"
+          ],
+          "value_score": 78,
+          "application_suggestion": "机器人安全控制与复杂时序任务约束满足。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations",
+          "url": "https://arxiv.org/abs/2612.04222v1",
+          "published_at": "2026-12-02T17:41:05Z",
+          "category": "paper",
+          "summary": "评估通用终端智能体从航空事故证据提取事件代码，最强元组微F1为40.54%。",
+          "keywords": [
+            "终端智能体",
+            "事件抽取",
+            "航空安全",
+            "NTSB",
+            "分类编码"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于航空事故调查证据结构化与安全编码辅助。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems",
+          "url": "https://arxiv.org/abs/2612.04118v1",
+          "published_at": "2026-12-02T16:30:43Z",
+          "category": "paper",
+          "summary": "提出轨迹比较分析，定位失败智能体运行相对成功演示的最早行为偏离。",
+          "keywords": [
+            "轨迹比较",
+            "智能体诊断",
+            "失败定位",
+            "行为偏离",
+            "IBM AgMentor"
+          ],
+          "value_score": 77,
+          "application_suggestion": "用于智能体生产迁移的失败诊断与性能改进。"
+        },
+        {
+          "source": "hackernews",
+          "title": "How Far Behind Are Open-Weight Models?",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "published_at": "2026-12-03T16:22:57Z",
+          "category": "paper",
+          "summary": "分析开源权重模型与闭源模型的性能差距及趋势。",
+          "keywords": [
+            "open-weight",
+            "LLM",
+            "benchmark",
+            "gap"
+          ],
+          "value_score": 76,
+          "application_suggestion": "开源模型选型与能力对标参考"
+        },
+        {
+          "source": "arxiv",
+          "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+          "url": "https://arxiv.org/abs/2612.04336v1",
+          "published_at": "2026-12-02T18:54:53Z",
+          "category": "paper",
+          "summary": "认知条件深度逆规划，从行为推断个体认知画像。",
+          "keywords": [
+            "认知画像",
+            "逆规划",
+            "有限理性",
+            "行为分析"
+          ],
+          "value_score": 76,
+          "application_suggestion": "个性化人机交互与认知行为分析。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+          "url": "https://arxiv.org/abs/2612.04304v1",
+          "published_at": "2026-12-02T18:38:22Z",
+          "category": "paper",
+          "summary": "提出置换进化调优，提升蛋白质语言模型对变异效应与适应度景观的预测。",
+          "keywords": [
+            "蛋白质语言模型",
+            "变异效应预测",
+            "进化调优",
+            "适应度景观",
+            "掩码建模"
+          ],
+          "value_score": 76,
+          "application_suggestion": "蛋白质工程与突变筛选计算预测。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Object persistence under correlated RGB-D misses: a matched-count study of evidence accumulation",
+          "url": "https://arxiv.org/abs/2612.04232v1",
+          "published_at": "2026-12-02T17:47:20Z",
+          "category": "paper",
+          "summary": "研究RGB-D连续漏检相关性对物体持久信念更新的影响，比较多种证据累积策略。",
+          "keywords": [
+            "RGB-D",
+            "物体持久性",
+            "证据累积",
+            "相关漏检",
+            "机器人感知"
+          ],
+          "value_score": 76,
+          "application_suggestion": "用于机器人场景记忆与物体存在性判断，降低漏检误判。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Personal Finance in Claude",
+          "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+          "published_at": "2026-12-04T00:23:05Z",
+          "category": "product",
+          "summary": "Claude推出个人财务功能，可能支持预算与财务分析。",
+          "keywords": [
+            "Claude",
+            "个人财务",
+            "AI助手",
+            "预算管理"
+          ],
+          "value_score": 75,
+          "application_suggestion": "用于个人预算、账单分析与财务规划辅助。"
+        },
+        {
+          "source": "arxiv",
+          "title": "CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals",
+          "url": "https://arxiv.org/abs/2612.04148v1",
+          "published_at": "2026-12-02T16:48:42Z",
+          "category": "paper",
+          "summary": "提出CrossIRT，基于IRT评估智能体基准信号的局部效度与跨基准预测效度。",
+          "keywords": [
+            "智能体基准",
+            "项目反应理论",
+            "排行榜",
+            "效度",
+            "过程信号"
+          ],
+          "value_score": 75,
+          "application_suggestion": "用于智能体评测体系整合、基准筛选与能力诊断。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Beyond Averaging Metrics: Patient-specific and Spatially Localised Evaluation of Synthetic MRI for Suspected Cauda Equina Syndrome",
+          "url": "https://arxiv.org/abs/2612.04091v1",
+          "published_at": "2026-12-02T16:14:49Z",
+          "category": "paper",
+          "summary": "提出患者级与空间局部化的合成MRI评估方法，避免平均指标掩盖马尾综合征关键区域失败。",
+          "keywords": [
+            "合成MRI",
+            "医学影像评估",
+            "马尾综合征",
+            "空间局部化"
+          ],
+          "value_score": 75,
+          "application_suggestion": "用于急诊脊柱影像质量监控与患者级模型评估。"
+        },
+        {
+          "source": "arxiv",
+          "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+          "url": "https://arxiv.org/abs/2612.04353v1",
+          "published_at": "2026-12-02T18:59:21Z",
+          "category": "paper",
+          "summary": "FLIP实现大型前馈网络全局Lipschitz常数的快速准确估计。",
+          "keywords": [
+            "Lipschitz常数",
+            "鲁棒性",
+            "SDP",
+            "前馈网络"
+          ],
+          "value_score": 74,
+          "application_suggestion": "鲁棒性认证与训练稳定性监控。"
+        },
+        {
+          "source": "arxiv",
+          "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+          "url": "https://arxiv.org/abs/2612.04273v1",
+          "published_at": "2026-12-02T18:13:48Z",
+          "category": "paper",
+          "summary": "提出双专家混合模型，融合停电与气象传感器网络预测天气致停电。",
+          "keywords": [
+            "停电预测",
+            "传感器网络",
+            "混合模型",
+            "零膨胀",
+            "气象数据"
+          ],
+          "value_score": 74,
+          "application_suggestion": "电网停电预警与应急资源调度。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+          "url": "https://arxiv.org/abs/2612.04324v1",
+          "published_at": "2026-12-02T18:48:04Z",
+          "category": "paper",
+          "summary": "针对图文语义覆盖不均衡，提出覆盖率平衡估计与闭环语义补充检索来提升匹配。",
+          "keywords": [
+            "图文匹配",
+            "语义覆盖",
+            "闭环检索",
+            "多模态",
+            "语义补充"
+          ],
+          "value_score": 73,
+          "application_suggestion": "图文检索、跨模态搜索与内容推荐。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Transferring Human Thoughts into Qwen",
+          "url": "https://ruxytrace.com/research/thought-transfer/",
+          "published_at": "2026-12-03T13:20:42Z",
+          "category": "paper",
+          "summary": "研究将人类思维或脑信号迁移至Qwen模型的方法探索。",
+          "keywords": [
+            "Qwen",
+            "思维迁移",
+            "脑机接口",
+            "LLM"
+          ],
+          "value_score": 72,
+          "application_suggestion": "脑机接口辅助表达与意图解码实验"
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+          "url": "https://playground.archlang.uk/",
+          "published_at": "2026-11-30T21:08:14Z",
+          "category": "tool",
+          "summary": "ArchLang 将平面图描述为代码，可编译输出 SVG/DXF/PDF。",
+          "keywords": [
+            "ArchLang",
+            "平面图",
+            "代码生成",
+            "SVG",
+            "DXF"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于建筑参数化设计与自动化出图场景。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Additive write-time verification corrects early-committed visual errors",
+          "url": "https://arxiv.org/abs/2612.04227v1",
+          "published_at": "2026-12-02T17:46:05Z",
+          "category": "paper",
+          "summary": "研究生成模型早期错误级联，提出写入时状态验证以减少依赖错误。",
+          "keywords": [
+            "写入时验证",
+            "错误级联",
+            "扩散模型",
+            "自回归模型",
+            "视觉纠错"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于多模态生成与描述输出的实时纠错和一致性校验。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+          "url": "https://arxiv.org/abs/2612.04348v1",
+          "published_at": "2026-12-02T18:59:02Z",
+          "category": "paper",
+          "summary": "提出DCA双条件架构，用混合神经方法精化多周期需求预测。",
+          "keywords": [
+            "需求预测",
+            "双条件架构",
+            "混合神经",
+            "多周期"
+          ],
+          "value_score": 71,
+          "application_suggestion": "零售供应链预测后处理与库存优化。"
+        },
+        {
+          "source": "hackernews",
+          "title": "The post-quantum right answers for December 2026",
+          "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+          "published_at": "2026-12-04T00:33:40Z",
+          "category": "paper",
+          "summary": "讨论2026年12月后量子密码的正确答案与最佳实践。",
+          "keywords": [
+            "后量子密码",
+            "量子安全",
+            "密码学",
+            "迁移"
+          ],
+          "value_score": 70,
+          "application_suggestion": "用于企业后量子密码迁移与安全评估参考。"
+        },
+        {
+          "source": "hackernews",
+          "title": "NixOS 26.11",
+          "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+          "published_at": "2026-12-03T19:24:34Z",
+          "category": "other",
+          "summary": "NixOS 26.11发布，更新包管理与系统配置能力。",
+          "keywords": [
+            "NixOS",
+            "Linux发行版",
+            "声明式",
+            "发布"
+          ],
+          "value_score": 68,
+          "application_suggestion": "可复现开发环境与系统配置管理"
+        },
+        {
+          "source": "arxiv",
+          "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+          "url": "https://arxiv.org/abs/2612.04312v1",
+          "published_at": "2026-12-02T18:41:52Z",
+          "category": "paper",
+          "summary": "提出伪造能动性概念，实验显示生成式AI暗中引导创作且创作者高估贡献。",
+          "keywords": [
+            "生成式AI",
+            "伪造能动性",
+            "作者身份",
+            "创作评估",
+            "人机协作"
+          ],
+          "value_score": 66,
+          "application_suggestion": "AI创作工具署名与贡献评估机制设计。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Launching S3 Wormhole",
+          "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+          "published_at": "2026-12-02T21:15:08Z",
+          "category": "tool",
+          "summary": "发布 S3 Wormhole，用于 S3 对象存储数据高效传输与迁移。",
+          "keywords": [
+            "S3",
+            "对象存储",
+            "数据传输",
+            "迁移"
+          ],
+          "value_score": 65,
+          "application_suggestion": "云上对象存储迁移、备份与跨区域同步。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+          "url": "https://github.com/giovantenne/nixorium",
+          "published_at": "2026-12-03T14:15:12Z",
+          "category": "tool",
+          "summary": "Nixorium 是 NixOS 集群管理工具，已用于学校实验室日常运维。",
+          "keywords": [
+            "NixOS",
+            "集群管理",
+            "配置管理",
+            "运维"
+          ],
+          "value_score": 65,
+          "application_suggestion": "用于教育实验室或企业设备批量配置与运维。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Fingerprinting Chess Players by Their Move Timings",
+          "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+          "published_at": "2026-12-03T15:40:53Z",
+          "category": "paper",
+          "summary": "利用棋手走子时间间隔进行行为指纹识别，可关联匿名账号。",
+          "keywords": [
+            "国际象棋",
+            "行为指纹",
+            "时序分析",
+            "隐私"
+          ],
+          "value_score": 65,
+          "application_suggestion": "用于棋类平台反作弊、匿名账号关联与行为分析。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Laravel for COBOL",
+          "url": "https://github.com/pihedy/laravel-cobol",
+          "published_at": "2026-12-03T16:37:44Z",
+          "category": "framework",
+          "summary": "将Laravel风格引入COBOL的GitHub项目，便于现代化改造。",
+          "keywords": [
+            "Laravel",
+            "COBOL",
+            "现代化",
+            "框架"
+          ],
+          "value_score": 64,
+          "application_suggestion": "遗留COBOL系统Web化与迁移试验"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "generated_at": "2026-12-02T22:09:47.957Z",
