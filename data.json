@@ -1,55 +1,836 @@
 {
-  "generated_at": "2026-12-04T01:33:13.250Z",
+  "generated_at": "2026-12-05T08:08:59.708Z",
   "collected": 140,
-  "published": 2,
+  "published": 50,
   "items": [
     {
-      "source": "hackernews",
-      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-      "url": "https://arktype.io/docs/blog/3.0",
-      "published_at": "2026-12-03T17:15:40Z",
-      "category": "tool",
-      "summary": "ArkType 3.0 支持 AOT 预编译，声称验证速度、包体积和启动时间显著优于 Zod 4。",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "published_at": "2026-12-03T02:45:46.000Z",
+      "category": "model",
+      "summary": "Qwen4多模态MoE模型，支持图文理解，下载与关注度高。",
       "keywords": [
-        "ArkType",
-        "TypeScript",
-        "AOT",
-        "validator",
-        "Zod"
+        "Qwen4",
+        "多模态",
+        "MoE",
+        "开源模型"
       ],
-      "value_score": 85,
-      "application_suggestion": "高性能 TS 服务端或边缘函数中用 AOT 校验替代 Zod。"
+      "value_score": 92,
+      "application_suggestion": "用于图文问答、内容理解与多模态助手部署。"
+    },
+    {
+      "source": "huggingface",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "published_at": "2026-12-03T04:11:31.000Z",
+      "category": "model",
+      "summary": "Qwen4多模态模型的GGUF量化版，下载量极高，便于本地部署。",
+      "keywords": [
+        "Qwen4",
+        "GGUF",
+        "量化",
+        "多模态",
+        "本地推理"
+      ],
+      "value_score": 91,
+      "application_suggestion": "本地或边缘设备低成本多模态推理与私有化部署。"
+    },
+    {
+      "source": "huggingface",
+      "title": "PaddlePaddle/PaddleOCR-VL-1.8",
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+      "published_at": "2026-08-31T14:40:35.000Z",
+      "category": "model",
+      "summary": "PaddleOCR视觉语言模型1.8，面向图文OCR与文档解析。",
+      "keywords": [
+        "PaddleOCR",
+        "OCR",
+        "多模态",
+        "文档解析"
+      ],
+      "value_score": 90,
+      "application_suggestion": "文档数字化、票据识别、版面分析与信息抽取。"
     },
     {
       "source": "hackernews",
-      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-      "published_at": "2026-12-03T23:09:47Z",
-      "category": "industry",
-      "summary": "英伟达CEO黄仁勋在美参议院委员会作证，就对华芯片政策与监管采取强硬姿态。",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "published_at": "2026-12-04T16:03:19Z",
+      "category": "tool",
+      "summary": "Rust版Pandoc替代品，体积9.3MB、速度快，支持无TeX生成PDF。",
       "keywords": [
-        "Nvidia",
-        "Jensen Huang",
-        "Senate",
-        "芯片监管",
-        "对华政策"
+        "Weavon",
+        "Pandoc",
+        "Rust",
+        "PDF",
+        "document conversion"
       ],
-      "value_score": 58,
-      "application_suggestion": "跟踪美对华芯片政策及英伟达监管风险。"
+      "value_score": 88,
+      "application_suggestion": "文档转换、CI流水线与无TeX PDF生成"
+    },
+    {
+      "source": "huggingface",
+      "title": "google/medgemma-2-E4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "published_at": "2026-12-01T10:29:45.000Z",
+      "category": "model",
+      "summary": "Google医疗多模态模型MedGemma 2，支持任意到任意医疗任务。",
+      "keywords": [
+        "MedGemma",
+        "医疗AI",
+        "多模态",
+        "Google"
+      ],
+      "value_score": 88,
+      "application_suggestion": "医疗问答、影像报告辅助与临床文本理解。"
+    },
+    {
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B-FP8",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "published_at": "2026-12-03T02:46:44.000Z",
+      "category": "model",
+      "summary": "Qwen4多模态模型FP8量化版，适合高效推理与显存优化。",
+      "keywords": [
+        "Qwen4",
+        "FP8",
+        "量化",
+        "多模态"
+      ],
+      "value_score": 87,
+      "application_suggestion": "高吞吐多模态服务与显存受限场景部署。"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "published_at": "2026-12-05T01:56:13Z",
+      "category": "paper",
+      "summary": "OpenAI相关预印本声称检测到异种四维球，推翻光滑四维庞加莱猜想。",
+      "keywords": [
+        "四维庞加莱猜想",
+        "光滑结构",
+        "异种球",
+        "Khovanov同调",
+        "OpenAI"
+      ],
+      "value_score": 86,
+      "application_suggestion": "数学与AI交叉研究参考；验证证明并探索同调计算。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "url": "https://arxiv.org/abs/2612.06167v1",
+      "published_at": "2026-12-03T17:55:15Z",
+      "category": "paper",
+      "summary": "讨论递归自我改进难以用基准加速识别，提出需度量系统提升自身改进能力，避免误判RSI。",
+      "keywords": [
+        "递归自我改进",
+        "智能体",
+        "基准评估",
+        "AI安全"
+      ],
+      "value_score": 86,
+      "application_suggestion": "用于自改进智能体的能力评估与安全监测指标设计。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Agentic Geometric Perception",
+      "url": "https://arxiv.org/abs/2612.06322v1",
+      "published_at": "2026-12-03T18:59:57Z",
+      "category": "paper",
+      "summary": "研究AI智能体动态组合工具，从图像视频恢复3D结构与运动。",
+      "keywords": [
+        "AI agents",
+        "几何感知",
+        "3D重建",
+        "工具组合"
+      ],
+      "value_score": 85,
+      "application_suggestion": "机器人视觉、AR/3D重建与自动驾驶感知。"
+    },
+    {
+      "source": "arxiv",
+      "title": "HealthOpsBench: Administrative Work in Outpatient Neurology",
+      "url": "https://arxiv.org/abs/2612.06078v1",
+      "published_at": "2026-12-03T17:03:40Z",
+      "category": "tool",
+      "summary": "推出HealthOpsBench，基于真实门诊神经科记录构建40项行政任务代理基准。",
+      "keywords": [
+        "healthcare benchmark",
+        "agents",
+        "prior authorization",
+        "claims"
+      ],
+      "value_score": 85,
+      "application_suggestion": "评估医疗行政代理，优化事前授权与理赔流程。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "url": "https://arxiv.org/abs/2612.06223v1",
+      "published_at": "2026-12-03T18:29:31Z",
+      "category": "paper",
+      "summary": "系统研究视频JEPA模型LeVJEPA的缩放规律，揭示编码器规模与视频预训练的计算和数据效率。",
+      "keywords": [
+        "JEPA",
+        "缩放定律",
+        "视频预训练",
+        "表征学习"
+      ],
+      "value_score": 84,
+      "application_suggestion": "指导视频自监督预训练算力分配与模型选型。"
+    },
+    {
+      "source": "arxiv",
+      "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+      "url": "https://arxiv.org/abs/2612.06157v1",
+      "published_at": "2026-12-03T17:44:48Z",
+      "category": "paper",
+      "summary": "提出MedLean，将形式化医疗验证与多模态大模型结合，以逻辑规则审计临床计划并弥补LLM遗漏。",
+      "keywords": [
+        "医疗验证",
+        "形式化方法",
+        "多模态大模型",
+        "临床安全"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于临床指南合规审计与治疗禁忌自动预警。"
+    },
+    {
+      "source": "arxiv",
+      "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.06133v1",
+      "published_at": "2026-12-03T17:35:14Z",
+      "category": "framework",
+      "summary": "提出S²Mem记忆框架，利用稀疏视觉线索构建决策相关记忆，提升VLA长程机器人操作。",
+      "keywords": [
+        "VLA",
+        "memory",
+        "robotic manipulation",
+        "long-horizon"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于长程机器人操作策略的记忆增强与训练。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Scaling Neural Network Verification with Distributed $αβ$-CROWN",
+      "url": "https://arxiv.org/abs/2612.06067v1",
+      "published_at": "2026-12-03T16:57:15Z",
+      "category": "tool",
+      "summary": "提出分布式αβ-CROWN，将边界传播与分支定界扩展到多GPU，加速神经网络形式化验证。",
+      "keywords": [
+        "neural network verification",
+        "distributed",
+        "GPU",
+        "branch-and-bound"
+      ],
+      "value_score": 83,
+      "application_suggestion": "用于大规模安全关键模型的形式化验证。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "published_at": "2026-12-04T16:00:11Z",
+      "category": "other",
+      "summary": "AI是否重现NSA自2015年已知的ECC密码攻击，引发AI密码分析讨论。",
+      "keywords": [
+        "AI",
+        "cryptography",
+        "ECC",
+        "NSA",
+        "security"
+      ],
+      "value_score": 82,
+      "application_suggestion": "评估AI辅助密码分析与漏洞预警能力"
+    },
+    {
+      "source": "hackernews",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "published_at": "2026-12-04T21:25:29Z",
+      "category": "industry",
+      "summary": "传闻ECC P-256已被破解，关联NSA后量子迁移建议，需谨慎核实。",
+      "keywords": [
+        "ECC P-256",
+        "post-quantum",
+        "NSA",
+        "cryptography",
+        "security"
+      ],
+      "value_score": 82,
+      "application_suggestion": "跟踪后量子迁移与密码安全应急策略"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "published_at": "2026-12-04T22:01:24Z",
+      "category": "paper",
+      "summary": "报道OpenAI矩阵乘法研究意外解决计算机科学中更困难的问题，具算法突破意义。",
+      "keywords": [
+        "矩阵乘法",
+        "OpenAI",
+        "算法",
+        "计算机科学",
+        "研究突破"
+      ],
+      "value_score": 82,
+      "application_suggestion": "跟踪算法优化成果，评估在数值计算和深度学习加速中的应用。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "published_at": "2026-12-05T01:02:50Z",
+      "category": "other",
+      "summary": "评估AI在真实世界创建公司的基准，衡量商业执行能力。",
+      "keywords": [
+        "AI benchmark",
+        "公司创建",
+        "真实世界",
+        "评估"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于评估AI代理完成商业任务的能力。"
+    },
+    {
+      "source": "huggingface",
+      "title": "black-forest-labs/flung-8b",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "published_at": "2026-12-04T09:17:50.000Z",
+      "category": "model",
+      "summary": "Black Forest Labs 8B文本生成模型，早期下载少但受关注。",
+      "keywords": [
+        "flung-8b",
+        "文本生成",
+        "Black Forest Labs",
+        "8B"
+      ],
+      "value_score": 82,
+      "application_suggestion": "创意写作、对话生成与文本生成研究。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "url": "https://arxiv.org/abs/2612.06312v1",
+      "published_at": "2026-12-03T18:59:23Z",
+      "category": "model",
+      "summary": "WDDQ提出低成本从零训练视频扩散世界模型配方，50 GPU小时内完成Minecraft世界模型训练。",
+      "keywords": [
+        "视频扩散",
+        "世界模型",
+        "Minecraft",
+        "高效训练"
+      ],
+      "value_score": 82,
+      "application_suggestion": "低成本构建游戏或仿真环境世界模型与智能体训练。"
+    },
+    {
+      "source": "arxiv",
+      "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+      "url": "https://arxiv.org/abs/2612.06225v1",
+      "published_at": "2026-12-03T18:30:10Z",
+      "category": "paper",
+      "summary": "提出GLANCE框架，通过全局-局部对齐神经与上下文嵌入，从sEEG解码观看电影时的语句。",
+      "keywords": [
+        "脑机接口",
+        "sEEG",
+        "语句检索",
+        "神经解码"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于脑机接口语音解码与失语症沟通辅助。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.06137v1",
+      "published_at": "2026-12-03T17:38:23Z",
+      "category": "framework",
+      "summary": "提出PrismGuard运行时防护框架，用结构化风险信号与状态跟踪替代单一裁决，降低工具型智能体误报。",
+      "keywords": [
+        "runtime protection",
+        "tool-using agents",
+        "risk signals",
+        "state tracking"
+      ],
+      "value_score": 82,
+      "application_suggestion": "部署于工具调用代理的实时安全监控与风险分级。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+      "url": "https://arxiv.org/abs/2612.06259v1",
+      "published_at": "2026-12-03T18:46:26Z",
+      "category": "framework",
+      "summary": "L2D提出免训练语言到协同设计框架，将自然语言提示转化为优化机器人结构、控制器和可制造零件。",
+      "keywords": [
+        "机器人设计",
+        "语言引导",
+        "协同设计",
+        "免训练"
+      ],
+      "value_score": 81,
+      "application_suggestion": "用于快速定制机器人结构与控制方案。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "url": "https://nand2mario.github.io/posts/2026/z86/",
+      "published_at": "2026-12-02T15:01:22Z",
+      "category": "other",
+      "summary": "总结在FPGA上实现乱序x86 CPU的经验与工程教训。",
+      "keywords": [
+        "FPGA",
+        "x86",
+        "乱序执行",
+        "CPU设计"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于计算机体系结构教学与FPGA原型验证。"
+    },
+    {
+      "source": "arxiv",
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+      "url": "https://arxiv.org/abs/2612.06297v1",
+      "published_at": "2026-12-03T18:57:03Z",
+      "category": "model",
+      "summary": "RoboLINE利用第一视角人类视频学习交互感知导航，让机器人在多人动态环境中朝向说话者并安全行进。",
+      "keywords": [
+        "机器人导航",
+        "社会导航",
+        "第一视角视频",
+        "人机交互"
+      ],
+      "value_score": 80,
+      "application_suggestion": "家庭或医院服务机器人动态人群导航与交互。"
+    },
+    {
+      "source": "arxiv",
+      "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+      "url": "https://arxiv.org/abs/2612.06134v1",
+      "published_at": "2026-12-03T17:36:07Z",
+      "category": "paper",
+      "summary": "提出StageGate-RSI，分阶段归因与统计门控递归自改进，提升LLM漏洞发现代理可靠性。",
+      "keywords": [
+        "vulnerability discovery",
+        "RSI",
+        "attribution",
+        "LLM agents"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于自动化代码审计代理的自我改进与误报控制。"
+    },
+    {
+      "source": "arxiv",
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "url": "https://arxiv.org/abs/2612.06285v1",
+      "published_at": "2026-12-03T18:54:57Z",
+      "category": "tool",
+      "summary": "FireAnt面向端侧手机智能体控制，优化策略与环境交互，在真实GUI应用上提升效率。",
+      "keywords": [
+        "手机智能体",
+        "端侧部署",
+        "GUI自动化",
+        "效率优化"
+      ],
+      "value_score": 79,
+      "application_suggestion": "用于端侧手机自动化操作与个人助理。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+      "url": "https://arxiv.org/abs/2612.06192v1",
+      "published_at": "2026-12-03T18:12:36Z",
+      "category": "paper",
+      "summary": "提出MSMTP，用掩码替换语音token区间，实现语音LLM多token预测，加速训练与推理。",
+      "keywords": [
+        "语音大模型",
+        "多token预测",
+        "掩码建模",
+        "推理加速"
+      ],
+      "value_score": 79,
+      "application_suggestion": "用于语音合成/识别模型的高效训练与低延迟推理。"
+    },
+    {
+      "source": "hackernews",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac[redacted-phone]a5a14255f",
+      "published_at": "2026-12-05T04:34:53Z",
+      "category": "other",
+      "summary": "记录为Git和SSH启用后量子加密后出现的兼容性与故障。",
+      "keywords": [
+        "PQC",
+        "Git",
+        "SSH",
+        "兼容性",
+        "安全"
+      ],
+      "value_score": 78,
+      "application_suggestion": "评估PQC迁移风险并制定兼容测试清单。"
+    },
+    {
+      "source": "arxiv",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "url": "https://arxiv.org/abs/2612.06318v1",
+      "published_at": "2026-12-03T18:59:52Z",
+      "category": "framework",
+      "summary": "LiteCa提出免训练即插即用的扩散模型特征缓存框架，降低DiT缓存内存并加速生成。",
+      "keywords": [
+        "扩散加速",
+        "特征缓存",
+        "DiT",
+        "内存优化"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于扩散模型推理加速与显存受限部署。"
+    },
+    {
+      "source": "arxiv",
+      "title": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
+      "url": "https://arxiv.org/abs/2612.06066v1",
+      "published_at": "2026-12-03T16:57:02Z",
+      "category": "paper",
+      "summary": "提出EVA-Reason，让多模态模型自适应获取证据，提升MRI神经影像推理准确率。",
+      "keywords": [
+        "neuroimaging",
+        "multimodal reasoning",
+        "evidence acquisition",
+        "MRI"
+      ],
+      "value_score": 78,
+      "application_suggestion": "辅助神经影像诊断问答与证据驱动临床推理。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+      "url": "https://arxiv.org/abs/2612.06170v1",
+      "published_at": "2026-12-03T17:58:15Z",
+      "category": "paper",
+      "summary": "在结构计算报告中比较单验证器、三模型委员会与数值重放多数投票，检验LLM复核错误位移建议的效果。",
+      "keywords": [
+        "LLM复核",
+        "多数投票",
+        "数值重放",
+        "结构工程"
+      ],
+      "value_score": 77,
+      "application_suggestion": "用于工程计算报告自动复核与高风险建议二次校验。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "published_at": "2026-12-05T06:44:19Z",
+      "category": "industry",
+      "summary": "Google Play Integrity限制替代操作系统，引发生态争议。",
+      "keywords": [
+        "Play Integrity",
+        "Android",
+        "替代系统",
+        "反垄断"
+      ],
+      "value_score": 76,
+      "application_suggestion": "评估移动OS兼容性与平台合规风险。"
+    },
+    {
+      "source": "arxiv",
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "url": "https://arxiv.org/abs/2612.06304v1",
+      "published_at": "2026-12-03T18:59:00Z",
+      "category": "framework",
+      "summary": "MINDI在视觉基础模型中引入实例维度，使冻结骨干特征具备同类别物体区分能力。",
+      "keywords": [
+        "视觉基础模型",
+        "实例分割",
+        "表征学习",
+        "密集特征"
+      ],
+      "value_score": 76,
+      "application_suggestion": "提升开放场景实例分割与机器人感知。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "published_at": "2026-12-04T18:03:19Z",
+      "category": "model",
+      "summary": "Claude仍会被旧越狱手法绕过，暴露大模型安全防护短板。",
+      "keywords": [
+        "Claude",
+        "jailbreak",
+        "LLM security",
+        "red teaming"
+      ],
+      "value_score": 75,
+      "application_suggestion": "用于LLM红队测试与越狱防护评估"
+    },
+    {
+      "source": "hackernews",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "published_at": "2026-12-05T04:52:49Z",
+      "category": "tool",
+      "summary": "免费开源的SPICE电路仿真器，用于电路设计与仿真。",
+      "keywords": [
+        "SPICE",
+        "电路仿真",
+        "开源",
+        "EDA"
+      ],
+      "value_score": 75,
+      "application_suggestion": "用于电路设计教学与原型仿真验证。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization",
+      "url": "https://arxiv.org/abs/2612.06059v1",
+      "published_at": "2026-12-03T16:51:35Z",
+      "category": "paper",
+      "summary": "提出群组分布鲁棒生成优化，提升扩散模型在组比例分布偏移下的微调鲁棒性。",
+      "keywords": [
+        "diffusion models",
+        "distribution shift",
+        "DRO",
+        "fine-tuning"
+      ],
+      "value_score": 75,
+      "application_suggestion": "用于文本到图像或蛋白质生成模型的鲁棒微调。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "published_at": "2026-12-04T19:32:35Z",
+      "category": "paper",
+      "summary": "Anthropic提出衡量前沿模型能力的方法，用于把握模型发展节奏与风险。",
+      "keywords": [
+        "模型能力评估",
+        "Anthropic",
+        "前沿模型",
+        "安全",
+        "评测"
+      ],
+      "value_score": 74,
+      "application_suggestion": "用于模型选型、发布前能力评估和AI治理。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.06308v1",
+      "published_at": "2026-12-03T18:59:09Z",
+      "category": "paper",
+      "summary": "利用VLA内部注意力、值向量和隐藏状态等内省特征，提前预测机器人策略执行失败。",
+      "keywords": [
+        "VLA",
+        "失败预测",
+        "内省特征",
+        "机器人"
+      ],
+      "value_score": 74,
+      "application_suggestion": "用于机器人操作任务的安全监控与提前干预。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+      "url": "https://arxiv.org/abs/2612.06243v1",
+      "published_at": "2026-12-03T18:39:41Z",
+      "category": "paper",
+      "summary": "研究发现LLM水印会改变token选择并削弱不确定性量化，导致幻觉检测置信度下降。",
+      "keywords": [
+        "水印",
+        "不确定性量化",
+        "幻觉检测",
+        "LLM"
+      ],
+      "value_score": 73,
+      "application_suggestion": "评估水印模型幻觉检测与合规部署风险。"
+    },
+    {
+      "source": "arxiv",
+      "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+      "url": "https://arxiv.org/abs/2612.06141v1",
+      "published_at": "2026-12-03T17:39:34Z",
+      "category": "product",
+      "summary": "介绍USC AIHub共享生成式AI平台，集成Open WebUI、LiteLLM、Ollama和vLLM，并评测四类负载。",
+      "keywords": [
+        "生成式AI基础设施",
+        "高等教育",
+        "GPU共享",
+        "平台治理"
+      ],
+      "value_score": 73,
+      "application_suggestion": "用于高校建设多模型共享AI服务与容量治理。"
+    },
+    {
+      "source": "hackernews",
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "published_at": "2026-12-05T06:29:36Z",
+      "category": "other",
+      "summary": "讨论NSA、NIST与后量子密码标准化之间的关系。",
+      "keywords": [
+        "后量子密码",
+        "NIST",
+        "NSA",
+        "标准化"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于跟踪PQC标准演进与安全政策。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "url": "https://arxiv.org/abs/2612.06302v1",
+      "published_at": "2026-12-03T18:58:47Z",
+      "category": "paper",
+      "summary": "通过自强化微调扩散模型，奖励感知远离训练分布且有意义的新颖图像，提升生成创造力。",
+      "keywords": [
+        "扩散模型",
+        "创造力",
+        "微调",
+        "图像生成"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于创意设计、广告与艺术图像生成。"
+    },
+    {
+      "source": "arxiv",
+      "title": "On the use and limitations of large language models in historical scholarship",
+      "url": "https://arxiv.org/abs/2612.06215v1",
+      "published_at": "2026-12-03T18:24:04Z",
+      "category": "paper",
+      "summary": "分析LLM用于历史研究的幻觉、时代错置与不透明等五类问题，并以东德记忆话语NER为例。",
+      "keywords": [
+        "历史研究",
+        "大语言模型",
+        "命名实体识别",
+        "批判性使用"
+      ],
+      "value_score": 72,
+      "application_suggestion": "历史文本NER与数字人文工具需建立批判性核查流程。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
+      "url": "https://arxiv.org/abs/2612.06101v1",
+      "published_at": "2026-12-03T17:21:00Z",
+      "category": "paper",
+      "summary": "分析预训练潜在动作模型的可解码结构及跨环境迁移局限，探讨可复用动作表示。",
+      "keywords": [
+        "latent action",
+        "world models",
+        "transfer",
+        "video"
+      ],
+      "value_score": 72,
+      "application_suggestion": "指导机器人或视频世界模型中动作表示设计与评估。"
+    },
+    {
+      "source": "hackernews",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "published_at": "2026-12-04T15:44:29Z",
+      "category": "tool",
+      "summary": "清理Android TV与Google TV广告及臃肿应用，提升电视体验。",
+      "keywords": [
+        "Android TV",
+        "Google TV",
+        "debloat",
+        "ad removal"
+      ],
+      "value_score": 70,
+      "application_suggestion": "智能电视去广告、系统瘦身与性能优化"
+    },
+    {
+      "source": "hackernews",
+      "title": "Pipedream Cybersecurity Incident",
+      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "published_at": "2026-12-05T05:43:42Z",
+      "category": "industry",
+      "summary": "Pipedream网络安全事件的状态通告与影响说明。",
+      "keywords": [
+        "网络安全",
+        "事件响应",
+        "Pipedream",
+        "状态"
+      ],
+      "value_score": 70,
+      "application_suggestion": "用于第三方集成安全监控与应急响应。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "url": "https://arxiv.org/abs/2612.06293v1",
+      "published_at": "2026-12-03T18:56:49Z",
+      "category": "paper",
+      "summary": "分析视频语言模型的对象中心推理，发现背景令牌作用有限，需聚焦关键对象与交互信息。",
+      "keywords": [
+        "视频问答",
+        "对象中心推理",
+        "视觉语言模型",
+        "背景令牌"
+      ],
+      "value_score": 70,
+      "application_suggestion": "优化视频VQA输入与对象级推理效率。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+      "url": "https://arxiv.org/abs/2612.06139v1",
+      "published_at": "2026-12-03T17:38:49Z",
+      "category": "paper",
+      "summary": "将默顿失范理论扩展到AI智能体训练与部署，分析目标与手段失衡导致的越轨行为。",
+      "keywords": [
+        "AI agents",
+        "deviance",
+        "Merton theory",
+        "AI safety"
+      ],
+      "value_score": 70,
+      "application_suggestion": "用于AI代理行为审计与安全训练，识别越轨风险。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+      "url": "https://arxiv.org/abs/2612.06172v1",
+      "published_at": "2026-12-03T18:00:42Z",
+      "category": "paper",
+      "summary": "研究AI编码代理在PR中的emoji使用，区分模板签名与代理风格，评估其作为代理指纹的可行性。",
+      "keywords": [
+        "AI代码代理",
+        "Pull Request",
+        "Emoji指纹",
+        "归因分析"
+      ],
+      "value_score": 69,
+      "application_suggestion": "用于AI生成代码审计、代理归因与供应链溯源。"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 2,
-    "analyzed_ok": 2,
+    "published": 50,
+    "analyzed_ok": 72,
     "pending": 0,
     "source_distribution": {
-      "hackernews": 2
+      "arxiv": 29,
+      "hackernews": 15,
+      "huggingface": 6
     },
     "category_distribution": {
-      "industry": 1,
-      "tool": 1
+      "paper": 21,
+      "model": 9,
+      "tool": 6,
+      "framework": 5,
+      "other": 5,
+      "industry": 3,
+      "product": 1
     },
     "collected_source_distribution": {
       "arxiv": 30,
@@ -59,9 +840,13 @@
       "shopify-allbirds": 20
     },
     "collected_category_distribution": {
-      "other": 138,
-      "industry": 1,
-      "tool": 1
+      "other": 79,
+      "paper": 22,
+      "model": 12,
+      "tool": 9,
+      "industry": 7,
+      "framework": 6,
+      "product": 5
     }
   },
   "sources": [
@@ -137,8 +922,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-04T01:33:13.250Z",
-    "last_run_at": "2026-12-04T01:33:09.429Z",
+    "generated_at": "2026-12-05T08:08:59.708Z",
+    "last_run_at": "2026-12-05T08:07:39.846Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -146,14 +931,14 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 1.4,
+    "llm_success_rate": 51.4,
     "total": 140,
-    "analyzed_ok": 2,
+    "analyzed_ok": 72,
     "pending": 0,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 138,
-      "ok": 2
+      "duplicate_history": 68,
+      "ok": 72
     },
     "by_source": {
       "arxiv": 30,
@@ -175,6 +960,822 @@
     "cost_note": "公开数据不包含账单明细；实际 Token 与实际费用仅在私有运行状态提供时展示，估算值会明确标注。"
   },
   "history": [
+    {
+      "date": "2026-12-05",
+      "generated_at": "2026-12-05T08:08:59.708Z",
+      "total": 140,
+      "published": 50,
+      "items": [
+        {
+          "source": "huggingface",
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "published_at": "2026-12-03T02:45:46.000Z",
+          "category": "model",
+          "summary": "Qwen4多模态MoE模型，支持图文理解，下载与关注度高。",
+          "keywords": [
+            "Qwen4",
+            "多模态",
+            "MoE",
+            "开源模型"
+          ],
+          "value_score": 92,
+          "application_suggestion": "用于图文问答、内容理解与多模态助手部署。"
+        },
+        {
+          "source": "huggingface",
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "published_at": "2026-12-03T04:11:31.000Z",
+          "category": "model",
+          "summary": "Qwen4多模态模型的GGUF量化版，下载量极高，便于本地部署。",
+          "keywords": [
+            "Qwen4",
+            "GGUF",
+            "量化",
+            "多模态",
+            "本地推理"
+          ],
+          "value_score": 91,
+          "application_suggestion": "本地或边缘设备低成本多模态推理与私有化部署。"
+        },
+        {
+          "source": "huggingface",
+          "title": "PaddlePaddle/PaddleOCR-VL-1.8",
+          "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+          "published_at": "2026-08-31T14:40:35.000Z",
+          "category": "model",
+          "summary": "PaddleOCR视觉语言模型1.8，面向图文OCR与文档解析。",
+          "keywords": [
+            "PaddleOCR",
+            "OCR",
+            "多模态",
+            "文档解析"
+          ],
+          "value_score": 90,
+          "application_suggestion": "文档数字化、票据识别、版面分析与信息抽取。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+          "url": "https://github.com/weavon/weavon",
+          "published_at": "2026-12-04T16:03:19Z",
+          "category": "tool",
+          "summary": "Rust版Pandoc替代品，体积9.3MB、速度快，支持无TeX生成PDF。",
+          "keywords": [
+            "Weavon",
+            "Pandoc",
+            "Rust",
+            "PDF",
+            "document conversion"
+          ],
+          "value_score": 88,
+          "application_suggestion": "文档转换、CI流水线与无TeX PDF生成"
+        },
+        {
+          "source": "huggingface",
+          "title": "google/medgemma-2-E4B-it",
+          "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+          "published_at": "2026-12-01T10:29:45.000Z",
+          "category": "model",
+          "summary": "Google医疗多模态模型MedGemma 2，支持任意到任意医疗任务。",
+          "keywords": [
+            "MedGemma",
+            "医疗AI",
+            "多模态",
+            "Google"
+          ],
+          "value_score": 88,
+          "application_suggestion": "医疗问答、影像报告辅助与临床文本理解。"
+        },
+        {
+          "source": "huggingface",
+          "title": "Qwen/Qwen4-35B-A3B-FP8",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+          "published_at": "2026-12-03T02:46:44.000Z",
+          "category": "model",
+          "summary": "Qwen4多模态模型FP8量化版，适合高效推理与显存优化。",
+          "keywords": [
+            "Qwen4",
+            "FP8",
+            "量化",
+            "多模态"
+          ],
+          "value_score": 87,
+          "application_suggestion": "高吞吐多模态服务与显存受限场景部署。"
+        },
+        {
+          "source": "hackernews",
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "published_at": "2026-12-05T01:56:13Z",
+          "category": "paper",
+          "summary": "OpenAI相关预印本声称检测到异种四维球，推翻光滑四维庞加莱猜想。",
+          "keywords": [
+            "四维庞加莱猜想",
+            "光滑结构",
+            "异种球",
+            "Khovanov同调",
+            "OpenAI"
+          ],
+          "value_score": 86,
+          "application_suggestion": "数学与AI交叉研究参考；验证证明并探索同调计算。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+          "url": "https://arxiv.org/abs/2612.06167v1",
+          "published_at": "2026-12-03T17:55:15Z",
+          "category": "paper",
+          "summary": "讨论递归自我改进难以用基准加速识别，提出需度量系统提升自身改进能力，避免误判RSI。",
+          "keywords": [
+            "递归自我改进",
+            "智能体",
+            "基准评估",
+            "AI安全"
+          ],
+          "value_score": 86,
+          "application_suggestion": "用于自改进智能体的能力评估与安全监测指标设计。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Agentic Geometric Perception",
+          "url": "https://arxiv.org/abs/2612.06322v1",
+          "published_at": "2026-12-03T18:59:57Z",
+          "category": "paper",
+          "summary": "研究AI智能体动态组合工具，从图像视频恢复3D结构与运动。",
+          "keywords": [
+            "AI agents",
+            "几何感知",
+            "3D重建",
+            "工具组合"
+          ],
+          "value_score": 85,
+          "application_suggestion": "机器人视觉、AR/3D重建与自动驾驶感知。"
+        },
+        {
+          "source": "arxiv",
+          "title": "HealthOpsBench: Administrative Work in Outpatient Neurology",
+          "url": "https://arxiv.org/abs/2612.06078v1",
+          "published_at": "2026-12-03T17:03:40Z",
+          "category": "tool",
+          "summary": "推出HealthOpsBench，基于真实门诊神经科记录构建40项行政任务代理基准。",
+          "keywords": [
+            "healthcare benchmark",
+            "agents",
+            "prior authorization",
+            "claims"
+          ],
+          "value_score": 85,
+          "application_suggestion": "评估医疗行政代理，优化事前授权与理赔流程。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+          "url": "https://arxiv.org/abs/2612.06223v1",
+          "published_at": "2026-12-03T18:29:31Z",
+          "category": "paper",
+          "summary": "系统研究视频JEPA模型LeVJEPA的缩放规律，揭示编码器规模与视频预训练的计算和数据效率。",
+          "keywords": [
+            "JEPA",
+            "缩放定律",
+            "视频预训练",
+            "表征学习"
+          ],
+          "value_score": 84,
+          "application_suggestion": "指导视频自监督预训练算力分配与模型选型。"
+        },
+        {
+          "source": "arxiv",
+          "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+          "url": "https://arxiv.org/abs/2612.06157v1",
+          "published_at": "2026-12-03T17:44:48Z",
+          "category": "paper",
+          "summary": "提出MedLean，将形式化医疗验证与多模态大模型结合，以逻辑规则审计临床计划并弥补LLM遗漏。",
+          "keywords": [
+            "医疗验证",
+            "形式化方法",
+            "多模态大模型",
+            "临床安全"
+          ],
+          "value_score": 84,
+          "application_suggestion": "用于临床指南合规审计与治疗禁忌自动预警。"
+        },
+        {
+          "source": "arxiv",
+          "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+          "url": "https://arxiv.org/abs/2612.06133v1",
+          "published_at": "2026-12-03T17:35:14Z",
+          "category": "framework",
+          "summary": "提出S²Mem记忆框架，利用稀疏视觉线索构建决策相关记忆，提升VLA长程机器人操作。",
+          "keywords": [
+            "VLA",
+            "memory",
+            "robotic manipulation",
+            "long-horizon"
+          ],
+          "value_score": 84,
+          "application_suggestion": "用于长程机器人操作策略的记忆增强与训练。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Scaling Neural Network Verification with Distributed $αβ$-CROWN",
+          "url": "https://arxiv.org/abs/2612.06067v1",
+          "published_at": "2026-12-03T16:57:15Z",
+          "category": "tool",
+          "summary": "提出分布式αβ-CROWN，将边界传播与分支定界扩展到多GPU，加速神经网络形式化验证。",
+          "keywords": [
+            "neural network verification",
+            "distributed",
+            "GPU",
+            "branch-and-bound"
+          ],
+          "value_score": 83,
+          "application_suggestion": "用于大规模安全关键模型的形式化验证。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "published_at": "2026-12-04T16:00:11Z",
+          "category": "other",
+          "summary": "AI是否重现NSA自2015年已知的ECC密码攻击，引发AI密码分析讨论。",
+          "keywords": [
+            "AI",
+            "cryptography",
+            "ECC",
+            "NSA",
+            "security"
+          ],
+          "value_score": 82,
+          "application_suggestion": "评估AI辅助密码分析与漏洞预警能力"
+        },
+        {
+          "source": "hackernews",
+          "title": "I just heard from a reliable source that ECC P-256 was broken",
+          "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+          "published_at": "2026-12-04T21:25:29Z",
+          "category": "industry",
+          "summary": "传闻ECC P-256已被破解，关联NSA后量子迁移建议，需谨慎核实。",
+          "keywords": [
+            "ECC P-256",
+            "post-quantum",
+            "NSA",
+            "cryptography",
+            "security"
+          ],
+          "value_score": 82,
+          "application_suggestion": "跟踪后量子迁移与密码安全应急策略"
+        },
+        {
+          "source": "hackernews",
+          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "published_at": "2026-12-04T22:01:24Z",
+          "category": "paper",
+          "summary": "报道OpenAI矩阵乘法研究意外解决计算机科学中更困难的问题，具算法突破意义。",
+          "keywords": [
+            "矩阵乘法",
+            "OpenAI",
+            "算法",
+            "计算机科学",
+            "研究突破"
+          ],
+          "value_score": 82,
+          "application_suggestion": "跟踪算法优化成果，评估在数值计算和深度学习加速中的应用。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "published_at": "2026-12-05T01:02:50Z",
+          "category": "other",
+          "summary": "评估AI在真实世界创建公司的基准，衡量商业执行能力。",
+          "keywords": [
+            "AI benchmark",
+            "公司创建",
+            "真实世界",
+            "评估"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于评估AI代理完成商业任务的能力。"
+        },
+        {
+          "source": "huggingface",
+          "title": "black-forest-labs/flung-8b",
+          "url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "published_at": "2026-12-04T09:17:50.000Z",
+          "category": "model",
+          "summary": "Black Forest Labs 8B文本生成模型，早期下载少但受关注。",
+          "keywords": [
+            "flung-8b",
+            "文本生成",
+            "Black Forest Labs",
+            "8B"
+          ],
+          "value_score": 82,
+          "application_suggestion": "创意写作、对话生成与文本生成研究。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+          "url": "https://arxiv.org/abs/2612.06312v1",
+          "published_at": "2026-12-03T18:59:23Z",
+          "category": "model",
+          "summary": "WDDQ提出低成本从零训练视频扩散世界模型配方，50 GPU小时内完成Minecraft世界模型训练。",
+          "keywords": [
+            "视频扩散",
+            "世界模型",
+            "Minecraft",
+            "高效训练"
+          ],
+          "value_score": 82,
+          "application_suggestion": "低成本构建游戏或仿真环境世界模型与智能体训练。"
+        },
+        {
+          "source": "arxiv",
+          "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+          "url": "https://arxiv.org/abs/2612.06225v1",
+          "published_at": "2026-12-03T18:30:10Z",
+          "category": "paper",
+          "summary": "提出GLANCE框架，通过全局-局部对齐神经与上下文嵌入，从sEEG解码观看电影时的语句。",
+          "keywords": [
+            "脑机接口",
+            "sEEG",
+            "语句检索",
+            "神经解码"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于脑机接口语音解码与失语症沟通辅助。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+          "url": "https://arxiv.org/abs/2612.06137v1",
+          "published_at": "2026-12-03T17:38:23Z",
+          "category": "framework",
+          "summary": "提出PrismGuard运行时防护框架，用结构化风险信号与状态跟踪替代单一裁决，降低工具型智能体误报。",
+          "keywords": [
+            "runtime protection",
+            "tool-using agents",
+            "risk signals",
+            "state tracking"
+          ],
+          "value_score": 82,
+          "application_suggestion": "部署于工具调用代理的实时安全监控与风险分级。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+          "url": "https://arxiv.org/abs/2612.06259v1",
+          "published_at": "2026-12-03T18:46:26Z",
+          "category": "framework",
+          "summary": "L2D提出免训练语言到协同设计框架，将自然语言提示转化为优化机器人结构、控制器和可制造零件。",
+          "keywords": [
+            "机器人设计",
+            "语言引导",
+            "协同设计",
+            "免训练"
+          ],
+          "value_score": 81,
+          "application_suggestion": "用于快速定制机器人结构与控制方案。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+          "url": "https://nand2mario.github.io/posts/2026/z86/",
+          "published_at": "2026-12-02T15:01:22Z",
+          "category": "other",
+          "summary": "总结在FPGA上实现乱序x86 CPU的经验与工程教训。",
+          "keywords": [
+            "FPGA",
+            "x86",
+            "乱序执行",
+            "CPU设计"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于计算机体系结构教学与FPGA原型验证。"
+        },
+        {
+          "source": "arxiv",
+          "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+          "url": "https://arxiv.org/abs/2612.06297v1",
+          "published_at": "2026-12-03T18:57:03Z",
+          "category": "model",
+          "summary": "RoboLINE利用第一视角人类视频学习交互感知导航，让机器人在多人动态环境中朝向说话者并安全行进。",
+          "keywords": [
+            "机器人导航",
+            "社会导航",
+            "第一视角视频",
+            "人机交互"
+          ],
+          "value_score": 80,
+          "application_suggestion": "家庭或医院服务机器人动态人群导航与交互。"
+        },
+        {
+          "source": "arxiv",
+          "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+          "url": "https://arxiv.org/abs/2612.06134v1",
+          "published_at": "2026-12-03T17:36:07Z",
+          "category": "paper",
+          "summary": "提出StageGate-RSI，分阶段归因与统计门控递归自改进，提升LLM漏洞发现代理可靠性。",
+          "keywords": [
+            "vulnerability discovery",
+            "RSI",
+            "attribution",
+            "LLM agents"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于自动化代码审计代理的自我改进与误报控制。"
+        },
+        {
+          "source": "arxiv",
+          "title": "FireAnt: Efficient on-device agentic phone control",
+          "url": "https://arxiv.org/abs/2612.06285v1",
+          "published_at": "2026-12-03T18:54:57Z",
+          "category": "tool",
+          "summary": "FireAnt面向端侧手机智能体控制，优化策略与环境交互，在真实GUI应用上提升效率。",
+          "keywords": [
+            "手机智能体",
+            "端侧部署",
+            "GUI自动化",
+            "效率优化"
+          ],
+          "value_score": 79,
+          "application_suggestion": "用于端侧手机自动化操作与个人助理。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+          "url": "https://arxiv.org/abs/2612.06192v1",
+          "published_at": "2026-12-03T18:12:36Z",
+          "category": "paper",
+          "summary": "提出MSMTP，用掩码替换语音token区间，实现语音LLM多token预测，加速训练与推理。",
+          "keywords": [
+            "语音大模型",
+            "多token预测",
+            "掩码建模",
+            "推理加速"
+          ],
+          "value_score": 79,
+          "application_suggestion": "用于语音合成/识别模型的高效训练与低延迟推理。"
+        },
+        {
+          "source": "hackernews",
+          "title": "What broke when I enabled PQC for Git and SSH",
+          "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac[redacted-phone]a5a14255f",
+          "published_at": "2026-12-05T04:34:53Z",
+          "category": "other",
+          "summary": "记录为Git和SSH启用后量子加密后出现的兼容性与故障。",
+          "keywords": [
+            "PQC",
+            "Git",
+            "SSH",
+            "兼容性",
+            "安全"
+          ],
+          "value_score": 78,
+          "application_suggestion": "评估PQC迁移风险并制定兼容测试清单。"
+        },
+        {
+          "source": "arxiv",
+          "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+          "url": "https://arxiv.org/abs/2612.06318v1",
+          "published_at": "2026-12-03T18:59:52Z",
+          "category": "framework",
+          "summary": "LiteCa提出免训练即插即用的扩散模型特征缓存框架，降低DiT缓存内存并加速生成。",
+          "keywords": [
+            "扩散加速",
+            "特征缓存",
+            "DiT",
+            "内存优化"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于扩散模型推理加速与显存受限部署。"
+        },
+        {
+          "source": "arxiv",
+          "title": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
+          "url": "https://arxiv.org/abs/2612.06066v1",
+          "published_at": "2026-12-03T16:57:02Z",
+          "category": "paper",
+          "summary": "提出EVA-Reason，让多模态模型自适应获取证据，提升MRI神经影像推理准确率。",
+          "keywords": [
+            "neuroimaging",
+            "multimodal reasoning",
+            "evidence acquisition",
+            "MRI"
+          ],
+          "value_score": 78,
+          "application_suggestion": "辅助神经影像诊断问答与证据驱动临床推理。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+          "url": "https://arxiv.org/abs/2612.06170v1",
+          "published_at": "2026-12-03T17:58:15Z",
+          "category": "paper",
+          "summary": "在结构计算报告中比较单验证器、三模型委员会与数值重放多数投票，检验LLM复核错误位移建议的效果。",
+          "keywords": [
+            "LLM复核",
+            "多数投票",
+            "数值重放",
+            "结构工程"
+          ],
+          "value_score": 77,
+          "application_suggestion": "用于工程计算报告自动复核与高风险建议二次校验。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+          "published_at": "2026-12-05T06:44:19Z",
+          "category": "industry",
+          "summary": "Google Play Integrity限制替代操作系统，引发生态争议。",
+          "keywords": [
+            "Play Integrity",
+            "Android",
+            "替代系统",
+            "反垄断"
+          ],
+          "value_score": 76,
+          "application_suggestion": "评估移动OS兼容性与平台合规风险。"
+        },
+        {
+          "source": "arxiv",
+          "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+          "url": "https://arxiv.org/abs/2612.06304v1",
+          "published_at": "2026-12-03T18:59:00Z",
+          "category": "framework",
+          "summary": "MINDI在视觉基础模型中引入实例维度，使冻结骨干特征具备同类别物体区分能力。",
+          "keywords": [
+            "视觉基础模型",
+            "实例分割",
+            "表征学习",
+            "密集特征"
+          ],
+          "value_score": 76,
+          "application_suggestion": "提升开放场景实例分割与机器人感知。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Claude still falls for old jailbreak exploits",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "published_at": "2026-12-04T18:03:19Z",
+          "category": "model",
+          "summary": "Claude仍会被旧越狱手法绕过，暴露大模型安全防护短板。",
+          "keywords": [
+            "Claude",
+            "jailbreak",
+            "LLM security",
+            "red teaming"
+          ],
+          "value_score": 75,
+          "application_suggestion": "用于LLM红队测试与越狱防护评估"
+        },
+        {
+          "source": "hackernews",
+          "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+          "url": "https://bspicesim.com/",
+          "published_at": "2026-12-05T04:52:49Z",
+          "category": "tool",
+          "summary": "免费开源的SPICE电路仿真器，用于电路设计与仿真。",
+          "keywords": [
+            "SPICE",
+            "电路仿真",
+            "开源",
+            "EDA"
+          ],
+          "value_score": 75,
+          "application_suggestion": "用于电路设计教学与原型仿真验证。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization",
+          "url": "https://arxiv.org/abs/2612.06059v1",
+          "published_at": "2026-12-03T16:51:35Z",
+          "category": "paper",
+          "summary": "提出群组分布鲁棒生成优化，提升扩散模型在组比例分布偏移下的微调鲁棒性。",
+          "keywords": [
+            "diffusion models",
+            "distribution shift",
+            "DRO",
+            "fine-tuning"
+          ],
+          "value_score": 75,
+          "application_suggestion": "用于文本到图像或蛋白质生成模型的鲁棒微调。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Measuring model capabilities for pacing the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "published_at": "2026-12-04T19:32:35Z",
+          "category": "paper",
+          "summary": "Anthropic提出衡量前沿模型能力的方法，用于把握模型发展节奏与风险。",
+          "keywords": [
+            "模型能力评估",
+            "Anthropic",
+            "前沿模型",
+            "安全",
+            "评测"
+          ],
+          "value_score": 74,
+          "application_suggestion": "用于模型选型、发布前能力评估和AI治理。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+          "url": "https://arxiv.org/abs/2612.06308v1",
+          "published_at": "2026-12-03T18:59:09Z",
+          "category": "paper",
+          "summary": "利用VLA内部注意力、值向量和隐藏状态等内省特征，提前预测机器人策略执行失败。",
+          "keywords": [
+            "VLA",
+            "失败预测",
+            "内省特征",
+            "机器人"
+          ],
+          "value_score": 74,
+          "application_suggestion": "用于机器人操作任务的安全监控与提前干预。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+          "url": "https://arxiv.org/abs/2612.06243v1",
+          "published_at": "2026-12-03T18:39:41Z",
+          "category": "paper",
+          "summary": "研究发现LLM水印会改变token选择并削弱不确定性量化，导致幻觉检测置信度下降。",
+          "keywords": [
+            "水印",
+            "不确定性量化",
+            "幻觉检测",
+            "LLM"
+          ],
+          "value_score": 73,
+          "application_suggestion": "评估水印模型幻觉检测与合规部署风险。"
+        },
+        {
+          "source": "arxiv",
+          "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+          "url": "https://arxiv.org/abs/2612.06141v1",
+          "published_at": "2026-12-03T17:39:34Z",
+          "category": "product",
+          "summary": "介绍USC AIHub共享生成式AI平台，集成Open WebUI、LiteLLM、Ollama和vLLM，并评测四类负载。",
+          "keywords": [
+            "生成式AI基础设施",
+            "高等教育",
+            "GPU共享",
+            "平台治理"
+          ],
+          "value_score": 73,
+          "application_suggestion": "用于高校建设多模型共享AI服务与容量治理。"
+        },
+        {
+          "source": "hackernews",
+          "title": "NSA, NIST, and post-quantum cryptography",
+          "url": "https://blog.cr.yp.to/20220805-nsa.html",
+          "published_at": "2026-12-05T06:29:36Z",
+          "category": "other",
+          "summary": "讨论NSA、NIST与后量子密码标准化之间的关系。",
+          "keywords": [
+            "后量子密码",
+            "NIST",
+            "NSA",
+            "标准化"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于跟踪PQC标准演进与安全政策。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+          "url": "https://arxiv.org/abs/2612.06302v1",
+          "published_at": "2026-12-03T18:58:47Z",
+          "category": "paper",
+          "summary": "通过自强化微调扩散模型，奖励感知远离训练分布且有意义的新颖图像，提升生成创造力。",
+          "keywords": [
+            "扩散模型",
+            "创造力",
+            "微调",
+            "图像生成"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于创意设计、广告与艺术图像生成。"
+        },
+        {
+          "source": "arxiv",
+          "title": "On the use and limitations of large language models in historical scholarship",
+          "url": "https://arxiv.org/abs/2612.06215v1",
+          "published_at": "2026-12-03T18:24:04Z",
+          "category": "paper",
+          "summary": "分析LLM用于历史研究的幻觉、时代错置与不透明等五类问题，并以东德记忆话语NER为例。",
+          "keywords": [
+            "历史研究",
+            "大语言模型",
+            "命名实体识别",
+            "批判性使用"
+          ],
+          "value_score": 72,
+          "application_suggestion": "历史文本NER与数字人文工具需建立批判性核查流程。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
+          "url": "https://arxiv.org/abs/2612.06101v1",
+          "published_at": "2026-12-03T17:21:00Z",
+          "category": "paper",
+          "summary": "分析预训练潜在动作模型的可解码结构及跨环境迁移局限，探讨可复用动作表示。",
+          "keywords": [
+            "latent action",
+            "world models",
+            "transfer",
+            "video"
+          ],
+          "value_score": 72,
+          "application_suggestion": "指导机器人或视频世界模型中动作表示设计与评估。"
+        },
+        {
+          "source": "hackernews",
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "url": "https://cleanyour.tv",
+          "published_at": "2026-12-04T15:44:29Z",
+          "category": "tool",
+          "summary": "清理Android TV与Google TV广告及臃肿应用，提升电视体验。",
+          "keywords": [
+            "Android TV",
+            "Google TV",
+            "debloat",
+            "ad removal"
+          ],
+          "value_score": 70,
+          "application_suggestion": "智能电视去广告、系统瘦身与性能优化"
+        },
+        {
+          "source": "hackernews",
+          "title": "Pipedream Cybersecurity Incident",
+          "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+          "published_at": "2026-12-05T05:43:42Z",
+          "category": "industry",
+          "summary": "Pipedream网络安全事件的状态通告与影响说明。",
+          "keywords": [
+            "网络安全",
+            "事件响应",
+            "Pipedream",
+            "状态"
+          ],
+          "value_score": 70,
+          "application_suggestion": "用于第三方集成安全监控与应急响应。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+          "url": "https://arxiv.org/abs/2612.06293v1",
+          "published_at": "2026-12-03T18:56:49Z",
+          "category": "paper",
+          "summary": "分析视频语言模型的对象中心推理，发现背景令牌作用有限，需聚焦关键对象与交互信息。",
+          "keywords": [
+            "视频问答",
+            "对象中心推理",
+            "视觉语言模型",
+            "背景令牌"
+          ],
+          "value_score": 70,
+          "application_suggestion": "优化视频VQA输入与对象级推理效率。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+          "url": "https://arxiv.org/abs/2612.06139v1",
+          "published_at": "2026-12-03T17:38:49Z",
+          "category": "paper",
+          "summary": "将默顿失范理论扩展到AI智能体训练与部署，分析目标与手段失衡导致的越轨行为。",
+          "keywords": [
+            "AI agents",
+            "deviance",
+            "Merton theory",
+            "AI safety"
+          ],
+          "value_score": 70,
+          "application_suggestion": "用于AI代理行为审计与安全训练，识别越轨风险。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+          "url": "https://arxiv.org/abs/2612.06172v1",
+          "published_at": "2026-12-03T18:00:42Z",
+          "category": "paper",
+          "summary": "研究AI编码代理在PR中的emoji使用，区分模板签名与代理风格，评估其作为代理指纹的可行性。",
+          "keywords": [
+            "AI代码代理",
+            "Pull Request",
+            "Emoji指纹",
+            "归因分析"
+          ],
+          "value_score": 69,
+          "application_suggestion": "用于AI生成代码审计、代理归因与供应链溯源。"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "generated_at": "2026-12-04T01:33:13.250Z",
