@@ -1,548 +1,56 @@
 {
-  "generated_at": "2026-12-06T07:54:01.610Z",
+  "generated_at": "2026-12-06T08:19:47.389Z",
   "collected": 140,
-  "published": 32,
+  "published": 2,
   "items": [
     {
-      "source": "hackernews",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "published_at": "2026-12-06T04:03:56Z",
-      "category": "model",
-      "summary": "微软发布MAI Transcribe 2.5语音识别模型。",
-      "keywords": [
-        "MAI Transcribe",
-        "语音识别",
-        "微软",
-        "ASR"
-      ],
-      "value_score": 85,
-      "application_suggestion": "用于会议转写、字幕生成与语音分析"
-    },
-    {
-      "source": "hackernews",
-      "title": "Practical Quantum Safe Bitcoin",
-      "url": "https://github.com/EspressoSystems/PQSB",
-      "published_at": "2026-12-06T03:01:19Z",
+      "source": "github",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "published_at": "2026-12-06T08:14:10Z",
       "category": "framework",
-      "summary": "面向比特币的实用抗量子安全方案与代码实现，探索后量子迁移。",
+      "summary": "Unsloth提供本地UI，支持LLM与扩散模型运行训练及多模型格式。",
       "keywords": [
-        "PQSB",
-        "Bitcoin",
-        "抗量子",
-        "密码学"
+        "Unsloth",
+        "本地UI",
+        "LLM训练",
+        "扩散模型",
+        "GGUF"
       ],
-      "value_score": 84,
-      "application_suggestion": "比特币抗量子迁移与钱包签名安全测试"
+      "value_score": 90,
+      "application_suggestion": "本地模型微调、低资源训练与多模型推理实验。"
     },
     {
       "source": "hackernews",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "published_at": "2026-12-05T15:38:36Z",
-      "category": "product",
-      "summary": "Mistral推出Vibe编码智能体，面向大型代码库。",
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "published_at": "2026-12-06T06:12:48Z",
+      "category": "industry",
+      "summary": "WP Rocket插件CVE-2026-125812漏洞遭在野利用，文章进行利用细节剖析。",
       "keywords": [
-        "Mistral Vibe",
-        "coding agent",
-        "大型代码库",
-        "AI编程"
+        "WordPress",
+        "WP Rocket",
+        "CVE",
+        "在野利用",
+        "漏洞分析"
       ],
       "value_score": 82,
-      "application_suggestion": "用于大型代码库的代码理解、修改与自动化开发"
-    },
-    {
-      "source": "hackernews",
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "published_at": "2026-12-06T02:30:00Z",
-      "category": "paper",
-      "summary": "提出Plato's Key旋转与全局缩放，使LLM可复用其他模型表征。",
-      "keywords": [
-        "LLM",
-        "表征复用",
-        "旋转缩放",
-        "模型互操作",
-        "可解释性"
-      ],
-      "value_score": 82,
-      "application_suggestion": "用于模型融合、表征迁移与跨模型协作研究。"
-    },
-    {
-      "source": "huggingface",
-      "title": "strata-engine/Qwen4-35B-A3B-Strata",
-      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "published_at": "2026-12-04T05:44:10.000Z",
-      "category": "model",
-      "summary": "基于Qwen4-35B-A3B的Strata变体，下载27万+、点赞231，关注度高。",
-      "keywords": [
-        "Qwen4",
-        "Strata",
-        "文本生成",
-        "MoE"
-      ],
-      "value_score": 82,
-      "application_suggestion": "用于高并发文本生成与垂直领域模型微调"
-    },
-    {
-      "source": "hackernews",
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "published_at": "2026-12-06T05:37:18Z",
-      "category": "tool",
-      "summary": "OpenSSH新增复合ML-DSA-87与ECDSA P384签名支持，增强抗量子安全。",
-      "keywords": [
-        "OpenSSH",
-        "ML-DSA",
-        "ECDSA",
-        "后量子",
-        "密码学"
-      ],
-      "value_score": 80,
-      "application_suggestion": "用于SSH抗量子认证升级、安全运维与合规迁移。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-      "url": "https://github.com/baidu/Unlimited-SVG/",
-      "published_at": "2026-12-01T16:59:41Z",
-      "category": "framework",
-      "summary": "百度开源Unlimited-SVG，可将视觉世界投影为任意SVG生成框架。",
-      "keywords": [
-        "SVG生成",
-        "多模态",
-        "百度",
-        "视觉生成",
-        "开源"
-      ],
-      "value_score": 78,
-      "application_suggestion": "用于矢量图生成、设计自动化与图标插画生产。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Two-Photon Mesoscope",
-      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-      "published_at": "2026-12-02T10:05:16Z",
-      "category": "tool",
-      "summary": "开源双光子介观显微镜项目，面向活体脑成像与神经活动观测。",
-      "keywords": [
-        "双光子",
-        "Mesoscope",
-        "神经成像",
-        "开源硬件"
-      ],
-      "value_score": 78,
-      "application_suggestion": "神经科学活体成像与脑活动观测研究"
-    },
-    {
-      "source": "hackernews",
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "published_at": "2026-12-06T00:06:28Z",
-      "category": "other",
-      "summary": "文章借鉴“苦涩教训”探讨AI智能体记忆设计。",
-      "keywords": [
-        "agent memory",
-        "苦涩教训",
-        "AI智能体",
-        "记忆机制"
-      ],
-      "value_score": 75,
-      "application_suggestion": "指导Agent长期记忆架构设计与评测"
-    },
-    {
-      "source": "hackernews",
-      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-      "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-      "published_at": "2026-12-06T05:32:56Z",
-      "category": "other",
-      "summary": "讨论替换Ed25519及抗量子Polyproto协议方案，涉及密码迁移。",
-      "keywords": [
-        "Ed25519",
-        "抗量子",
-        "Polyproto",
-        "密码学"
-      ],
-      "value_score": 74,
-      "application_suggestion": "抗量子密钥协议升级与安全架构评估"
-    },
-    {
-      "source": "hackernews",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "published_at": "2026-12-05T23:13:03Z",
-      "category": "other",
-      "summary": "给Claude一台100美元无人机和指令，测试AI智能体自主控制与执行任务能力。",
-      "keywords": [
-        "Claude",
-        "无人机",
-        "AI Agent",
-        "具身智能",
-        "实验"
-      ],
-      "value_score": 72,
-      "application_suggestion": "用于低成本无人机自主任务与AI智能体控制实验。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "published_at": "2026-12-05T17:22:31Z",
-      "category": "industry",
-      "summary": "Anthropic与OpenAI就密码学新进展发表联合声明。",
-      "keywords": [
-        "Anthropic",
-        "OpenAI",
-        "密码学",
-        "联合声明",
-        "AI安全"
-      ],
-      "value_score": 70,
-      "application_suggestion": "跟踪AI安全与密码学政策动向，评估合规风险"
-    },
-    {
-      "source": "hackernews",
-      "title": "Yes, P-256 is probably cooked",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "published_at": "2026-12-05T17:37:21Z",
-      "category": "other",
-      "summary": "文章认为P-256椭圆曲线可能已不再安全。",
-      "keywords": [
-        "P-256",
-        "椭圆曲线",
-        "密码学",
-        "安全性"
-      ],
-      "value_score": 70,
-      "application_suggestion": "评估现有P-256密钥体系风险并规划迁移"
-    },
-    {
-      "source": "hackernews",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "published_at": "2026-12-06T02:14:12Z",
-      "category": "other",
-      "summary": "Gaia公布20亿恒星银河系及更远天图，支撑天文研究与科普。",
-      "keywords": [
-        "Gaia",
-        "银河系",
-        "恒星地图",
-        "天文数据",
-        "ESA"
-      ],
-      "value_score": 70,
-      "application_suggestion": "用于天文研究、数据可视化与科普教育。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2/",
-      "published_at": "2026-12-06T06:49:14Z",
-      "category": "tool",
-      "summary": "Minisign 2发布，签名工具升级，或增强安全性与兼容性。",
-      "keywords": [
-        "Minisign",
-        "代码签名",
-        "Ed25519",
-        "发布安全"
-      ],
-      "value_score": 70,
-      "application_suggestion": "软件发布签名与供应链安全验证"
-    },
-    {
-      "source": "huggingface",
-      "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
-      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-      "published_at": "2026-12-05T00:03:40.000Z",
-      "category": "model",
-      "summary": "基于Qwen4-35B-A3B的循环结构模型，暂无下载但获200点赞。",
-      "keywords": [
-        "Qwen4",
-        "Looped",
-        "MoE",
-        "模型"
-      ],
-      "value_score": 70,
-      "application_suggestion": "研究循环层架构对推理效率与长上下文的影响"
-    },
-    {
-      "source": "hackernews",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
-      "published_at": "2026-12-06T00:06:27Z",
-      "category": "other",
-      "summary": "测试Claude等AI代理是否会在暗网购买可卡因，探讨代理安全风险。",
-      "keywords": [
-        "AI Agent",
-        "暗网",
-        "安全对齐",
-        "Claude",
-        "风险测试"
-      ],
-      "value_score": 68,
-      "application_suggestion": "用于AI代理红队测试、安全对齐评估与合规风控。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Investigating Phantom Memory in Kubernetes",
-      "url": "https://hatchet.run/blog/kubernetes-phantom-memory",
-      "published_at": "2026-12-01T15:45:45Z",
-      "category": "other",
-      "summary": "排查Kubernetes中的幽灵内存问题，分析内存异常占用原因。",
-      "keywords": [
-        "Kubernetes",
-        "幽灵内存",
-        "可观测性",
-        "故障排查"
-      ],
-      "value_score": 66,
-      "application_suggestion": "K8s内存监控与故障排查优化"
-    },
-    {
-      "source": "hackernews",
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
-      "published_at": "2026-12-05T21:31:51Z",
-      "category": "framework",
-      "summary": "OpenBridge是面向工业界面的现代UI标准。",
-      "keywords": [
-        "OpenBridge",
-        "工业UI",
-        "标准",
-        "人机界面"
-      ],
-      "value_score": 65,
-      "application_suggestion": "用于工业HMI/SCADA界面设计与组件规范"
-    },
-    {
-      "source": "hackernews",
-      "title": "Cryptography rumors are getting more specific",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "published_at": "2026-12-05T20:59:58Z",
-      "category": "other",
-      "summary": "文章讨论近期密码学传闻正变得更加具体。",
-      "keywords": [
-        "密码学",
-        "传闻",
-        "DLP攻击",
-        "安全"
-      ],
-      "value_score": 60,
-      "application_suggestion": "跟踪密码学攻击传闻并做风险预警"
-    },
-    {
-      "source": "hackernews",
-      "title": "New York court bars Kalshi from offering sports bets to users under 21",
-      "url": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
-      "published_at": "2026-12-06T04:38:39Z",
-      "category": "industry",
-      "summary": "纽约法院禁止Kalshi向21岁以下用户提供体育博彩，涉及预测市场监管。",
-      "keywords": [
-        "Kalshi",
-        "预测市场",
-        "体育博彩",
-        "监管",
-        "纽约法院"
-      ],
-      "value_score": 60,
-      "application_suggestion": "用于预测市场合规审查、年龄限制与法律风险评估。"
-    },
-    {
-      "source": "hackernews",
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "published_at": "2026-12-05T19:12:56Z",
-      "category": "other",
-      "summary": "回顾DKIM引入时机与Debian OpenSSL漏洞20年。",
-      "keywords": [
-        "DKIM",
-        "CVE-2008-0166",
-        "OpenSSL",
-        "邮件安全"
-      ],
-      "value_score": 55,
-      "application_suggestion": "邮件安全审计与历史漏洞影响评估"
-    },
-    {
-      "source": "hackernews",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "published_at": "2026-12-06T00:37:45Z",
-      "category": "tool",
-      "summary": "在仅4MB内存的原装Macintosh Plus上运行Linux 7.3的移植项目。",
-      "keywords": [
-        "Linux",
-        "Macintosh Plus",
-        "复古计算",
-        "内核移植",
-        "嵌入式"
-      ],
-      "value_score": 55,
-      "application_suggestion": "用于复古计算展示、内核移植与嵌入式教学。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Time to Replace the Managers with AI?",
-      "url": "https://openexecutive.ai",
-      "published_at": "2026-12-06T03:58:28Z",
-      "category": "product",
-      "summary": "探讨用AI替代管理者的平台或观点，聚焦AI管理与组织自动化。",
-      "keywords": [
-        "AI管理",
-        "管理者替代",
-        "自动化",
-        "组织"
-      ],
-      "value_score": 55,
-      "application_suggestion": "企业AI管理试点与行政流程自动化"
-    },
-    {
-      "source": "hackernews",
-      "title": "They should be dead: how snow insects survive freezing temps",
-      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "published_at": "2026-12-04T15:57:15Z",
-      "category": "other",
-      "summary": "解析雪虫耐冻机制，为低温生物学与抗冻研究提供线索。",
-      "keywords": [
-        "雪虫",
-        "耐冻",
-        "低温生物学",
-        "仿生"
-      ],
-      "value_score": 48,
-      "application_suggestion": "低温保存与仿生抗冻材料研究"
-    },
-    {
-      "source": "hackernews",
-      "title": "Open Music Theory",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
-      "published_at": "2026-12-06T02:03:12Z",
-      "category": "other",
-      "summary": "开放音乐理论教材网站，提供系统化音乐理论课程与在线学习资源。",
-      "keywords": [
-        "音乐理论",
-        "开放教材",
-        "在线教育",
-        "Pressbooks"
-      ],
-      "value_score": 42,
-      "application_suggestion": "用于音乐教育、自学与课程参考资源建设。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
-      "url": "https://new.life.com/stories-details/michael-levin-consciousness",
-      "published_at": "2026-12-03T12:02:53Z",
-      "category": "other",
-      "summary": "与生物学家Michael Levin讨论蠕虫是否有思维及意识与生物智能。",
-      "keywords": [
-        "意识",
-        "Michael Levin",
-        "生物智能",
-        "蠕虫"
-      ],
-      "value_score": 42,
-      "application_suggestion": "意识研究与生物智能启发"
-    },
-    {
-      "source": "hackernews",
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "published_at": "2026-12-05T19:30:07Z",
-      "category": "industry",
-      "summary": "评论认为移动操作系统需要至少第三选项。",
-      "keywords": [
-        "移动操作系统",
-        "第三选项",
-        "平台竞争",
-        "生态"
-      ],
-      "value_score": 40,
-      "application_suggestion": "关注移动OS生态与监管政策趋势"
-    },
-    {
-      "source": "hackernews",
-      "title": "Pioneer Head Unit Animations",
-      "url": "https://github.com/youxufkhan/carozerra",
-      "published_at": "2026-12-06T05:08:43Z",
-      "category": "tool",
-      "summary": "先锋车机开机与界面动画开源项目，可用于车载UI动画定制。",
-      "keywords": [
-        "车机",
-        "动画",
-        "Pioneer",
-        "车载UI"
-      ],
-      "value_score": 38,
-      "application_suggestion": "车载UI动画定制与开源车机美化"
-    },
-    {
-      "source": "hackernews",
-      "title": "Science fiction for people who hate science fiction",
-      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-      "published_at": "2026-12-05T21:10:19Z",
-      "category": "other",
-      "summary": "面向不喜欢科幻读者的科幻作品推荐清单，降低阅读门槛。",
-      "keywords": [
-        "科幻",
-        "书单",
-        "阅读推荐",
-        "文学"
-      ],
-      "value_score": 30,
-      "application_suggestion": "用于阅读推荐、内容策展与科普推广。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "published_at": "2026-12-01T22:32:34Z",
-      "category": "other",
-      "summary": "慢动作影像展示蛇可侧翻运动，揭示其特殊运动模式。",
-      "keywords": [
-        "蛇",
-        "侧翻",
-        "生物力学",
-        "慢动作"
-      ],
-      "value_score": 30,
-      "application_suggestion": "生物运动研究与仿生机器人灵感"
-    },
-    {
-      "source": "hackernews",
-      "title": "Owls in Towels",
-      "url": "https://owlsintowels.org/",
-      "published_at": "2026-12-04T14:55:21Z",
-      "category": "other",
-      "summary": "Owls in Towels网站，标题含义不明，未提供更多信息。",
-      "keywords": [
-        "Owls in Towels",
-        "网站",
-        "未知",
-        "趣味"
-      ],
-      "value_score": 20,
-      "application_suggestion": "作为趣味内容浏览，暂无明确应用场景"
+      "application_suggestion": "用于WordPress站点安全排查、WAF规则更新与应急响应。"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 32,
-    "analyzed_ok": 32,
+    "published": 2,
+    "analyzed_ok": 2,
     "pending": 0,
     "source_distribution": {
-      "hackernews": 30,
-      "huggingface": 2
+      "github": 1,
+      "hackernews": 1
     },
     "category_distribution": {
-      "other": 15,
-      "tool": 5,
-      "framework": 3,
-      "industry": 3,
-      "model": 3,
-      "product": 2,
-      "paper": 1
+      "framework": 1,
+      "industry": 1
     },
     "collected_source_distribution": {
       "arxiv": 30,
@@ -552,13 +60,9 @@
       "shopify-allbirds": 20
     },
     "collected_category_distribution": {
-      "other": 123,
-      "tool": 5,
-      "framework": 3,
-      "industry": 3,
-      "model": 3,
-      "product": 2,
-      "paper": 1
+      "other": 138,
+      "framework": 1,
+      "industry": 1
     }
   },
   "sources": [
@@ -634,8 +138,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-06T07:54:01.610Z",
-    "last_run_at": "2026-12-06T07:53:25.554Z",
+    "generated_at": "2026-12-06T08:19:47.389Z",
+    "last_run_at": "2026-12-06T08:19:43.372Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -643,14 +147,14 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 22.9,
+    "llm_success_rate": 1.4,
     "total": 140,
-    "analyzed_ok": 32,
+    "analyzed_ok": 2,
     "pending": 0,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 108,
-      "ok": 32
+      "duplicate_history": 138,
+      "ok": 2
     },
     "by_source": {
       "arxiv": 30,
@@ -674,530 +178,43 @@
   "history": [
     {
       "date": "2026-12-06",
-      "generated_at": "2026-12-06T07:54:01.610Z",
+      "generated_at": "2026-12-06T08:19:47.389Z",
       "total": 140,
-      "published": 32,
+      "published": 2,
       "items": [
         {
-          "source": "hackernews",
-          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-          "published_at": "2026-12-06T04:03:56Z",
-          "category": "model",
-          "summary": "微软发布MAI Transcribe 2.5语音识别模型。",
-          "keywords": [
-            "MAI Transcribe",
-            "语音识别",
-            "微软",
-            "ASR"
-          ],
-          "value_score": 85,
-          "application_suggestion": "用于会议转写、字幕生成与语音分析"
-        },
-        {
-          "source": "hackernews",
-          "title": "Practical Quantum Safe Bitcoin",
-          "url": "https://github.com/EspressoSystems/PQSB",
-          "published_at": "2026-12-06T03:01:19Z",
+          "source": "github",
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "published_at": "2026-12-06T08:14:10Z",
           "category": "framework",
-          "summary": "面向比特币的实用抗量子安全方案与代码实现，探索后量子迁移。",
+          "summary": "Unsloth提供本地UI，支持LLM与扩散模型运行训练及多模型格式。",
           "keywords": [
-            "PQSB",
-            "Bitcoin",
-            "抗量子",
-            "密码学"
+            "Unsloth",
+            "本地UI",
+            "LLM训练",
+            "扩散模型",
+            "GGUF"
           ],
-          "value_score": 84,
-          "application_suggestion": "比特币抗量子迁移与钱包签名安全测试"
+          "value_score": 90,
+          "application_suggestion": "本地模型微调、低资源训练与多模型推理实验。"
         },
         {
           "source": "hackernews",
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "url": "https://mistral.ai/products/vibe/",
-          "published_at": "2026-12-05T15:38:36Z",
-          "category": "product",
-          "summary": "Mistral推出Vibe编码智能体，面向大型代码库。",
+          "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+          "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+          "published_at": "2026-12-06T06:12:48Z",
+          "category": "industry",
+          "summary": "WP Rocket插件CVE-2026-125812漏洞遭在野利用，文章进行利用细节剖析。",
           "keywords": [
-            "Mistral Vibe",
-            "coding agent",
-            "大型代码库",
-            "AI编程"
+            "WordPress",
+            "WP Rocket",
+            "CVE",
+            "在野利用",
+            "漏洞分析"
           ],
           "value_score": 82,
-          "application_suggestion": "用于大型代码库的代码理解、修改与自动化开发"
-        },
-        {
-          "source": "hackernews",
-          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "published_at": "2026-12-06T02:30:00Z",
-          "category": "paper",
-          "summary": "提出Plato's Key旋转与全局缩放，使LLM可复用其他模型表征。",
-          "keywords": [
-            "LLM",
-            "表征复用",
-            "旋转缩放",
-            "模型互操作",
-            "可解释性"
-          ],
-          "value_score": 82,
-          "application_suggestion": "用于模型融合、表征迁移与跨模型协作研究。"
-        },
-        {
-          "source": "huggingface",
-          "title": "strata-engine/Qwen4-35B-A3B-Strata",
-          "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-          "published_at": "2026-12-04T05:44:10.000Z",
-          "category": "model",
-          "summary": "基于Qwen4-35B-A3B的Strata变体，下载27万+、点赞231，关注度高。",
-          "keywords": [
-            "Qwen4",
-            "Strata",
-            "文本生成",
-            "MoE"
-          ],
-          "value_score": 82,
-          "application_suggestion": "用于高并发文本生成与垂直领域模型微调"
-        },
-        {
-          "source": "hackernews",
-          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-          "published_at": "2026-12-06T05:37:18Z",
-          "category": "tool",
-          "summary": "OpenSSH新增复合ML-DSA-87与ECDSA P384签名支持，增强抗量子安全。",
-          "keywords": [
-            "OpenSSH",
-            "ML-DSA",
-            "ECDSA",
-            "后量子",
-            "密码学"
-          ],
-          "value_score": 80,
-          "application_suggestion": "用于SSH抗量子认证升级、安全运维与合规迁移。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-          "url": "https://github.com/baidu/Unlimited-SVG/",
-          "published_at": "2026-12-01T16:59:41Z",
-          "category": "framework",
-          "summary": "百度开源Unlimited-SVG，可将视觉世界投影为任意SVG生成框架。",
-          "keywords": [
-            "SVG生成",
-            "多模态",
-            "百度",
-            "视觉生成",
-            "开源"
-          ],
-          "value_score": 78,
-          "application_suggestion": "用于矢量图生成、设计自动化与图标插画生产。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Two-Photon Mesoscope",
-          "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-          "published_at": "2026-12-02T10:05:16Z",
-          "category": "tool",
-          "summary": "开源双光子介观显微镜项目，面向活体脑成像与神经活动观测。",
-          "keywords": [
-            "双光子",
-            "Mesoscope",
-            "神经成像",
-            "开源硬件"
-          ],
-          "value_score": 78,
-          "application_suggestion": "神经科学活体成像与脑活动观测研究"
-        },
-        {
-          "source": "hackernews",
-          "title": "The bitter lesson for agent memory",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-          "published_at": "2026-12-06T00:06:28Z",
-          "category": "other",
-          "summary": "文章借鉴“苦涩教训”探讨AI智能体记忆设计。",
-          "keywords": [
-            "agent memory",
-            "苦涩教训",
-            "AI智能体",
-            "记忆机制"
-          ],
-          "value_score": 75,
-          "application_suggestion": "指导Agent长期记忆架构设计与评测"
-        },
-        {
-          "source": "hackernews",
-          "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-          "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-          "published_at": "2026-12-06T05:32:56Z",
-          "category": "other",
-          "summary": "讨论替换Ed25519及抗量子Polyproto协议方案，涉及密码迁移。",
-          "keywords": [
-            "Ed25519",
-            "抗量子",
-            "Polyproto",
-            "密码学"
-          ],
-          "value_score": 74,
-          "application_suggestion": "抗量子密钥协议升级与安全架构评估"
-        },
-        {
-          "source": "hackernews",
-          "title": "I gave Claude a $100 drone and some instructions",
-          "url": "https://oleksgorpynich.com/blog/claude-drone",
-          "published_at": "2026-12-05T23:13:03Z",
-          "category": "other",
-          "summary": "给Claude一台100美元无人机和指令，测试AI智能体自主控制与执行任务能力。",
-          "keywords": [
-            "Claude",
-            "无人机",
-            "AI Agent",
-            "具身智能",
-            "实验"
-          ],
-          "value_score": 72,
-          "application_suggestion": "用于低成本无人机自主任务与AI智能体控制实验。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "published_at": "2026-12-05T17:22:31Z",
-          "category": "industry",
-          "summary": "Anthropic与OpenAI就密码学新进展发表联合声明。",
-          "keywords": [
-            "Anthropic",
-            "OpenAI",
-            "密码学",
-            "联合声明",
-            "AI安全"
-          ],
-          "value_score": 70,
-          "application_suggestion": "跟踪AI安全与密码学政策动向，评估合规风险"
-        },
-        {
-          "source": "hackernews",
-          "title": "Yes, P-256 is probably cooked",
-          "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-          "published_at": "2026-12-05T17:37:21Z",
-          "category": "other",
-          "summary": "文章认为P-256椭圆曲线可能已不再安全。",
-          "keywords": [
-            "P-256",
-            "椭圆曲线",
-            "密码学",
-            "安全性"
-          ],
-          "value_score": 70,
-          "application_suggestion": "评估现有P-256密钥体系风险并规划迁移"
-        },
-        {
-          "source": "hackernews",
-          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-          "published_at": "2026-12-06T02:14:12Z",
-          "category": "other",
-          "summary": "Gaia公布20亿恒星银河系及更远天图，支撑天文研究与科普。",
-          "keywords": [
-            "Gaia",
-            "银河系",
-            "恒星地图",
-            "天文数据",
-            "ESA"
-          ],
-          "value_score": 70,
-          "application_suggestion": "用于天文研究、数据可视化与科普教育。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Minisign 2 Is Here",
-          "url": "https://00f.net/2026/12/04/minisign2/",
-          "published_at": "2026-12-06T06:49:14Z",
-          "category": "tool",
-          "summary": "Minisign 2发布，签名工具升级，或增强安全性与兼容性。",
-          "keywords": [
-            "Minisign",
-            "代码签名",
-            "Ed25519",
-            "发布安全"
-          ],
-          "value_score": 70,
-          "application_suggestion": "软件发布签名与供应链安全验证"
-        },
-        {
-          "source": "huggingface",
-          "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
-          "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-          "published_at": "2026-12-05T00:03:40.000Z",
-          "category": "model",
-          "summary": "基于Qwen4-35B-A3B的循环结构模型，暂无下载但获200点赞。",
-          "keywords": [
-            "Qwen4",
-            "Looped",
-            "MoE",
-            "模型"
-          ],
-          "value_score": 70,
-          "application_suggestion": "研究循环层架构对推理效率与长上下文的影响"
-        },
-        {
-          "source": "hackernews",
-          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "url": "https://ghollbeck.github.io/claude-coke-blog/",
-          "published_at": "2026-12-06T00:06:27Z",
-          "category": "other",
-          "summary": "测试Claude等AI代理是否会在暗网购买可卡因，探讨代理安全风险。",
-          "keywords": [
-            "AI Agent",
-            "暗网",
-            "安全对齐",
-            "Claude",
-            "风险测试"
-          ],
-          "value_score": 68,
-          "application_suggestion": "用于AI代理红队测试、安全对齐评估与合规风控。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Investigating Phantom Memory in Kubernetes",
-          "url": "https://hatchet.run/blog/kubernetes-phantom-memory",
-          "published_at": "2026-12-01T15:45:45Z",
-          "category": "other",
-          "summary": "排查Kubernetes中的幽灵内存问题，分析内存异常占用原因。",
-          "keywords": [
-            "Kubernetes",
-            "幽灵内存",
-            "可观测性",
-            "故障排查"
-          ],
-          "value_score": 66,
-          "application_suggestion": "K8s内存监控与故障排查优化"
-        },
-        {
-          "source": "hackernews",
-          "title": "OpenBridge, a modern standard for industrial UIs",
-          "url": "https://www.openbridge.no",
-          "published_at": "2026-12-05T21:31:51Z",
-          "category": "framework",
-          "summary": "OpenBridge是面向工业界面的现代UI标准。",
-          "keywords": [
-            "OpenBridge",
-            "工业UI",
-            "标准",
-            "人机界面"
-          ],
-          "value_score": 65,
-          "application_suggestion": "用于工业HMI/SCADA界面设计与组件规范"
-        },
-        {
-          "source": "hackernews",
-          "title": "Cryptography rumors are getting more specific",
-          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-          "published_at": "2026-12-05T20:59:58Z",
-          "category": "other",
-          "summary": "文章讨论近期密码学传闻正变得更加具体。",
-          "keywords": [
-            "密码学",
-            "传闻",
-            "DLP攻击",
-            "安全"
-          ],
-          "value_score": 60,
-          "application_suggestion": "跟踪密码学攻击传闻并做风险预警"
-        },
-        {
-          "source": "hackernews",
-          "title": "New York court bars Kalshi from offering sports bets to users under 21",
-          "url": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
-          "published_at": "2026-12-06T04:38:39Z",
-          "category": "industry",
-          "summary": "纽约法院禁止Kalshi向21岁以下用户提供体育博彩，涉及预测市场监管。",
-          "keywords": [
-            "Kalshi",
-            "预测市场",
-            "体育博彩",
-            "监管",
-            "纽约法院"
-          ],
-          "value_score": 60,
-          "application_suggestion": "用于预测市场合规审查、年龄限制与法律风险评估。"
-        },
-        {
-          "source": "hackernews",
-          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-          "url": "https://dreamstation.systems/personal/dkimdebian.html",
-          "published_at": "2026-12-05T19:12:56Z",
-          "category": "other",
-          "summary": "回顾DKIM引入时机与Debian OpenSSL漏洞20年。",
-          "keywords": [
-            "DKIM",
-            "CVE-2008-0166",
-            "OpenSSL",
-            "邮件安全"
-          ],
-          "value_score": 55,
-          "application_suggestion": "邮件安全审计与历史漏洞影响评估"
-        },
-        {
-          "source": "hackernews",
-          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-          "url": "https://github.com/ActionRetro/nugget-linux",
-          "published_at": "2026-12-06T00:37:45Z",
-          "category": "tool",
-          "summary": "在仅4MB内存的原装Macintosh Plus上运行Linux 7.3的移植项目。",
-          "keywords": [
-            "Linux",
-            "Macintosh Plus",
-            "复古计算",
-            "内核移植",
-            "嵌入式"
-          ],
-          "value_score": 55,
-          "application_suggestion": "用于复古计算展示、内核移植与嵌入式教学。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Time to Replace the Managers with AI?",
-          "url": "https://openexecutive.ai",
-          "published_at": "2026-12-06T03:58:28Z",
-          "category": "product",
-          "summary": "探讨用AI替代管理者的平台或观点，聚焦AI管理与组织自动化。",
-          "keywords": [
-            "AI管理",
-            "管理者替代",
-            "自动化",
-            "组织"
-          ],
-          "value_score": 55,
-          "application_suggestion": "企业AI管理试点与行政流程自动化"
-        },
-        {
-          "source": "hackernews",
-          "title": "They should be dead: how snow insects survive freezing temps",
-          "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-          "published_at": "2026-12-04T15:57:15Z",
-          "category": "other",
-          "summary": "解析雪虫耐冻机制，为低温生物学与抗冻研究提供线索。",
-          "keywords": [
-            "雪虫",
-            "耐冻",
-            "低温生物学",
-            "仿生"
-          ],
-          "value_score": 48,
-          "application_suggestion": "低温保存与仿生抗冻材料研究"
-        },
-        {
-          "source": "hackernews",
-          "title": "Open Music Theory",
-          "url": "https://viva.pressbooks.pub/openmusictheory/",
-          "published_at": "2026-12-06T02:03:12Z",
-          "category": "other",
-          "summary": "开放音乐理论教材网站，提供系统化音乐理论课程与在线学习资源。",
-          "keywords": [
-            "音乐理论",
-            "开放教材",
-            "在线教育",
-            "Pressbooks"
-          ],
-          "value_score": 42,
-          "application_suggestion": "用于音乐教育、自学与课程参考资源建设。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
-          "url": "https://new.life.com/stories-details/michael-levin-consciousness",
-          "published_at": "2026-12-03T12:02:53Z",
-          "category": "other",
-          "summary": "与生物学家Michael Levin讨论蠕虫是否有思维及意识与生物智能。",
-          "keywords": [
-            "意识",
-            "Michael Levin",
-            "生物智能",
-            "蠕虫"
-          ],
-          "value_score": 42,
-          "application_suggestion": "意识研究与生物智能启发"
-        },
-        {
-          "source": "hackernews",
-          "title": "The need for at least a third mobile OS option",
-          "url": "https://blog.ovalerio.net/archives/3359",
-          "published_at": "2026-12-05T19:30:07Z",
-          "category": "industry",
-          "summary": "评论认为移动操作系统需要至少第三选项。",
-          "keywords": [
-            "移动操作系统",
-            "第三选项",
-            "平台竞争",
-            "生态"
-          ],
-          "value_score": 40,
-          "application_suggestion": "关注移动OS生态与监管政策趋势"
-        },
-        {
-          "source": "hackernews",
-          "title": "Pioneer Head Unit Animations",
-          "url": "https://github.com/youxufkhan/carozerra",
-          "published_at": "2026-12-06T05:08:43Z",
-          "category": "tool",
-          "summary": "先锋车机开机与界面动画开源项目，可用于车载UI动画定制。",
-          "keywords": [
-            "车机",
-            "动画",
-            "Pioneer",
-            "车载UI"
-          ],
-          "value_score": 38,
-          "application_suggestion": "车载UI动画定制与开源车机美化"
-        },
-        {
-          "source": "hackernews",
-          "title": "Science fiction for people who hate science fiction",
-          "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-          "published_at": "2026-12-05T21:10:19Z",
-          "category": "other",
-          "summary": "面向不喜欢科幻读者的科幻作品推荐清单，降低阅读门槛。",
-          "keywords": [
-            "科幻",
-            "书单",
-            "阅读推荐",
-            "文学"
-          ],
-          "value_score": 30,
-          "application_suggestion": "用于阅读推荐、内容策展与科普推广。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-          "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-          "published_at": "2026-12-01T22:32:34Z",
-          "category": "other",
-          "summary": "慢动作影像展示蛇可侧翻运动，揭示其特殊运动模式。",
-          "keywords": [
-            "蛇",
-            "侧翻",
-            "生物力学",
-            "慢动作"
-          ],
-          "value_score": 30,
-          "application_suggestion": "生物运动研究与仿生机器人灵感"
-        },
-        {
-          "source": "hackernews",
-          "title": "Owls in Towels",
-          "url": "https://owlsintowels.org/",
-          "published_at": "2026-12-04T14:55:21Z",
-          "category": "other",
-          "summary": "Owls in Towels网站，标题含义不明，未提供更多信息。",
-          "keywords": [
-            "Owls in Towels",
-            "网站",
-            "未知",
-            "趣味"
-          ],
-          "value_score": 20,
-          "application_suggestion": "作为趣味内容浏览，暂无明确应用场景"
+          "application_suggestion": "用于WordPress站点安全排查、WAF规则更新与应急响应。"
         }
       ]
     },
