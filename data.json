@@ -1,83 +1,852 @@
 {
-  "generated_at": "2026-12-07T09:05:31.274Z",
+  "generated_at": "2026-12-08T11:15:07.014Z",
   "collected": 140,
-  "published": 3,
+  "published": 50,
   "items": [
+    {
+      "source": "hackernews",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "published_at": "2026-12-07T23:34:06Z",
+      "category": "paper",
+      "summary": "数学家Alpöge声称证明ABC、Vojta等重大数论猜想，尚待同行评审。",
+      "keywords": [
+        "ABC猜想",
+        "Vojta猜想",
+        "数论",
+        "数学证明"
+      ],
+      "value_score": 95,
+      "application_suggestion": "跟踪证明验证及对数论和密码学的影响"
+    },
+    {
+      "source": "hackernews",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "published_at": "2026-12-07T21:20:41Z",
+      "category": "other",
+      "summary": "Orca披露Linux内核存在21年历史漏洞，可借特制IPv6包绕过防火墙。",
+      "keywords": [
+        "Linux内核",
+        "IPv6",
+        "防火墙绕过",
+        "漏洞"
+      ],
+      "value_score": 88,
+      "application_suggestion": "排查IPv6防火墙规则并尽快修补内核"
+    },
     {
       "source": "github",
       "title": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "published_at": "2026-12-07T09:05:07Z",
+      "published_at": "2026-12-08T11:00:32Z",
       "category": "framework",
-      "summary": "Unsloth 本地 UI，可运行和训练 LLM 与扩散模型，支持 GGUF、MLX 及多种新模型。",
+      "summary": "Unsloth提供本地LLM与扩散模型训练/运行UI，支持多种模型格式",
       "keywords": [
         "Unsloth",
         "LLM训练",
-        "本地UI",
         "扩散模型",
+        "本地UI",
         "GGUF"
       ],
-      "value_score": 88,
-      "application_suggestion": "本地低成本微调、模型评测与实验"
+      "value_score": 85,
+      "application_suggestion": "用于本地微调与低资源模型训练实验"
     },
     {
-      "source": "hackernews",
-      "title": "Chess Openings",
-      "url": "https://chess-visualization.joshuadam.com/",
-      "published_at": "2026-12-03T11:34:14Z",
-      "category": "tool",
-      "summary": "国际象棋开局可视化网页，帮助浏览和比较开局路线。",
+      "source": "arxiv",
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "url": "https://arxiv.org/abs/2612.11687v1",
+      "published_at": "2026-12-07T18:53:35Z",
+      "category": "paper",
+      "summary": "MedNav将LLM作为代理，在可执行编码指南知识图谱中导航并引用病历，用于手术操作CPT编码。",
       "keywords": [
-        "chess",
-        "openings",
-        "visualization",
-        "web app"
+        "Procedure Coding",
+        "Knowledge Graph",
+        "LLM Agent",
+        "CPT"
       ],
-      "value_score": 58,
-      "application_suggestion": "棋类教学、开局训练与对局准备"
+      "value_score": 85,
+      "application_suggestion": "落地于手术病历自动CPT编码、合规审核与医保结算辅助。"
+    },
+    {
+      "source": "arxiv",
+      "title": "LLM agents refine a single-site water model",
+      "url": "https://arxiv.org/abs/2612.11592v1",
+      "published_at": "2026-12-07T18:03:16Z",
+      "category": "paper",
+      "summary": "LLM智能体循环进行提案、分子动力学测试、诊断与模型冻结，改进单点位mW水势函数。",
+      "keywords": [
+        "LLM智能体",
+        "水模型",
+        "分子动力学",
+        "势函数",
+        "自动化科学"
+      ],
+      "value_score": 85,
+      "application_suggestion": "用于材料/分子模拟势函数自动迭代优化，辅助自动化科研"
+    },
+    {
+      "source": "arxiv",
+      "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+      "url": "https://arxiv.org/abs/2612.11646v1",
+      "published_at": "2026-12-07T18:37:06Z",
+      "category": "paper",
+      "summary": "提出ARG，基于结果门控重读进行零超参token级信用分配，缓解失败轨迹中均匀负更新误伤正确片段。",
+      "keywords": [
+        "RLVR",
+        "Credit Assignment",
+        "Token-Level",
+        "GRPO"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于工具调用、检索增强摘要等忠实生成的RL训练与错误定位。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Obfuscation as the Next Stage of Prompt Injections",
+      "url": "https://arxiv.org/abs/2612.11588v1",
+      "published_at": "2026-12-07T18:01:20Z",
+      "category": "paper",
+      "summary": "提出Dolos对抗图像，内含混淆提示注入，仅在触发短语出现后激活，预示提示注入混淆化。",
+      "keywords": [
+        "提示注入",
+        "混淆攻击",
+        "对抗图像",
+        "AI安全",
+        "触发词"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于多模态Agent安全测试与防护，检测触发式混淆注入攻击"
     },
     {
       "source": "hackernews",
-      "title": "Quantifying the Mathocalypse",
-      "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
-      "published_at": "2026-12-07T05:41:56Z",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "published_at": "2026-12-08T02:03:23Z",
+      "category": "paper",
+      "summary": "提出神经可变形优化器，用学习式迭代求解器加速布料仿真。",
+      "keywords": [
+        "布料仿真",
+        "学习式优化器",
+        "神经求解器",
+        "物理仿真"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于游戏影视布料实时仿真与物理引擎"
+    },
+    {
+      "source": "arxiv",
+      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+      "url": "https://arxiv.org/abs/2612.11675v1",
+      "published_at": "2026-12-07T18:50:24Z",
+      "category": "paper",
+      "summary": "提出HIVE图值概率潜记忆，让多智能体以持久潜表示协作，替代语言消息解码再编码。",
+      "keywords": [
+        "Multi-Agent",
+        "Latent Memory",
+        "Graph",
+        "Cooperative LLM"
+      ],
+      "value_score": 82,
+      "application_suggestion": "可用于多智能体协作推理、分布式证据融合与复杂任务编排。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+      "url": "https://arxiv.org/abs/2612.11642v1",
+      "published_at": "2026-12-07T18:33:47Z",
+      "category": "paper",
+      "summary": "利用病理基础模型与HETA在TCGA泛癌验证H&E生物标志物预后价值，推动标准化和可扩展量化。",
+      "keywords": [
+        "Computational Pathology",
+        "H&E Biomarkers",
+        "Pan-Cancer",
+        "Prognosis"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于病理AI预后标志物标准化、药研伴随诊断与临床风险分层。"
+    },
+    {
+      "source": "arxiv",
+      "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+      "url": "https://arxiv.org/abs/2612.11614v1",
+      "published_at": "2026-12-07T18:18:53Z",
+      "category": "paper",
+      "summary": "提出WebArena-Drift基准，评估界面与流程漂移使GUI智能体外部记忆过时，并探索修复方法。",
+      "keywords": [
+        "GUI智能体",
+        "环境漂移",
+        "记忆修复",
+        "基准评测"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于Web智能体记忆更新与界面漂移鲁棒性测试。"
+    },
+    {
+      "source": "arxiv",
+      "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",
+      "url": "https://arxiv.org/abs/2612.11602v1",
+      "published_at": "2026-12-07T18:06:52Z",
+      "category": "paper",
+      "summary": "提出MIRAGE，用图像流合成数据预微调，使流式视频助手学会主动发言并高效记忆历史。",
+      "keywords": [
+        "主动视频理解",
+        "图像流",
+        "合成数据",
+        "流式助手",
+        "记忆效率"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于直播/监控助手，自动判断发言时机并压缩历史画面记忆"
+    },
+    {
+      "source": "arxiv",
+      "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
+      "url": "https://arxiv.org/abs/2612.11604v1",
+      "published_at": "2026-12-07T18:10:42Z",
+      "category": "model",
+      "summary": "提出AnyContrast通用MoE对比嵌入器，按任务指令统一双编码器检索与决策式表示学习。",
+      "keywords": [
+        "多模态嵌入",
+        "对比学习",
+        "混合专家",
+        "通用检索"
+      ],
+      "value_score": 81,
+      "application_suggestion": "用于多任务多模态检索和指令跟随嵌入服务。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "published_at": "2026-12-07T21:06:26Z",
+      "category": "industry",
+      "summary": "Linux 4.11以来非特权用户可劫持TCP端口，存在安全风险。",
+      "keywords": [
+        "Linux内核",
+        "TCP端口劫持",
+        "安全漏洞",
+        "网络安全"
+      ],
+      "value_score": 80,
+      "application_suggestion": "排查Linux主机并更新内核或缓解端口劫持风险。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "published_at": "2026-12-08T01:32:55Z",
       "category": "other",
-      "summary": "量化“数学末日”现象，探讨数学能力或教育面临的风险与趋势。",
+      "summary": "研究者披露在Zoom自定义视频编解码器中发现零日RCE漏洞的过程。",
       "keywords": [
-        "Mathocalypse",
-        "数学教育",
-        "量化分析",
-        "风险评估"
+        "Zoom",
+        "零日漏洞",
+        "RCE",
+        "视频编解码器"
       ],
-      "value_score": 42,
-      "application_suggestion": "数学教育风险评估与趋势监测"
+      "value_score": 80,
+      "application_suggestion": "用于视频会议软件安全审计与漏洞复现"
+    },
+    {
+      "source": "arxiv",
+      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+      "url": "https://arxiv.org/abs/2612.11667v1",
+      "published_at": "2026-12-07T18:48:05Z",
+      "category": "paper",
+      "summary": "SWELL将自然语言投资意图蒸馏为持久股票特征，低成本把LLM对公司披露判断转为量化变量。",
+      "keywords": [
+        "Equity Research",
+        "LLM Judgment",
+        "Corporate Disclosure",
+        "Factor"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于量化投研中生成可维护的ESG/AI采用等股票特征因子。"
+    },
+    {
+      "source": "arxiv",
+      "title": "R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects",
+      "url": "https://arxiv.org/abs/2612.11634v1",
+      "published_at": "2026-12-07T18:29:10Z",
+      "category": "framework",
+      "summary": "提出R-HDLO框架，融合多物理仿真学习预测动力学，实现面向目标的软管与管线布线并适应新物体。",
+      "keywords": [
+        "可变形线性物体",
+        "软管布线",
+        "预测动力学",
+        "机器人操作"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于机器人软管/线缆布线、装配与工业自动化。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+      "url": "https://arxiv.org/abs/2612.11607v1",
+      "published_at": "2026-12-07T18:12:18Z",
+      "category": "paper",
+      "summary": "综述2024-2026代理式攻击框架的发展时间线，分析LLM驱动入侵工具的生态、报告与安全影响。",
+      "keywords": [
+        "攻击智能体",
+        "网络安全",
+        "LLM滥用",
+        "威胁情报"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于攻防演练、威胁情报汇总与智能体安全治理。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries",
+      "url": "https://arxiv.org/abs/2612.11599v1",
+      "published_at": "2026-12-07T18:06:12Z",
+      "category": "paper",
+      "summary": "研究LLM工具选择边界的不确定性，分解升级价值为错误机会与可修复性，优化工具调用纠错。",
+      "keywords": [
+        "不确定性",
+        "工具选择",
+        "LLM智能体",
+        "升级决策",
+        "可修复性"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于Agent工具调用路由，判断是否升级强模型并减少无效替换"
+    },
+    {
+      "source": "arxiv",
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "url": "https://arxiv.org/abs/2612.11688v1",
+      "published_at": "2026-12-07T18:54:03Z",
+      "category": "paper",
+      "summary": "提出公开基准EX在检索不完整且表名/键值陌生时高估Text-to-SQL性能，建议重思评估。",
+      "keywords": [
+        "Text-to-SQL",
+        "Execution Accuracy",
+        "Retrieval-Augmented",
+        "Benchmark Evaluation"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于Text-to-SQL基准去偏和检索增强系统鲁棒性评估。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
+      "url": "https://arxiv.org/abs/2612.11636v1",
+      "published_at": "2026-12-07T18:30:18Z",
+      "category": "paper",
+      "summary": "指出现有事实性评估将幻觉二值化不足，提出按严重程度评估摘要中部分有据的推断与扭曲内容。",
+      "keywords": [
+        "幻觉严重度",
+        "事实性评估",
+        "摘要生成",
+        "LLM"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于摘要生成质量评估和幻觉风险分级治理。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models",
+      "url": "https://arxiv.org/abs/2612.11606v1",
+      "published_at": "2026-12-07T18:11:55Z",
+      "category": "paper",
+      "summary": "复现JEPA世界模型发现长程规划性能骤降，分析短视界与预测误差累积问题并提出改进方向。",
+      "keywords": [
+        "JEPA",
+        "世界模型",
+        "长程规划",
+        "PushT"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于机器人长程任务规划与世界模型评测。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+      "url": "https://arxiv.org/abs/2612.11660v1",
+      "published_at": "2026-12-07T18:46:04Z",
+      "category": "paper",
+      "summary": "基于10个部署系统和6位从业者访谈，构建从历史轨迹定制AI编码代理的6层16维交互设计空间。",
+      "keywords": [
+        "Agent Customization",
+        "Interaction Design",
+        "Coding Agents",
+        "Trajectories"
+      ],
+      "value_score": 76,
+      "application_suggestion": "指导AI编码助手从历史会话生成AGENTS.md规则与技能的用户交互。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining",
+      "url": "https://arxiv.org/abs/2612.11626v1",
+      "published_at": "2026-12-07T18:24:20Z",
+      "category": "paper",
+      "summary": "审计离线强化学习遗忘：降低被删轨迹价值不等于删除，应与仅用保留数据重训目标对齐评估。",
+      "keywords": [
+        "离线强化学习",
+        "机器遗忘",
+        "价值抑制",
+        "数据删除"
+      ],
+      "value_score": 76,
+      "application_suggestion": "用于合规数据删除场景下的RL模型遗忘审计。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "published_at": "2026-12-07T11:35:17Z",
+      "category": "product",
+      "summary": "TeamViewer客户端存在严重漏洞链，可能影响远程控制安全。",
+      "keywords": [
+        "TeamViewer",
+        "漏洞链",
+        "远程控制",
+        "安全公告"
+      ],
+      "value_score": 75,
+      "application_suggestion": "企业排查TeamViewer版本并升级或限制远程访问。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "published_at": "2026-12-07T19:49:54Z",
+      "category": "model",
+      "summary": "Cohere发布开放权重语音识别模型Transcribe 2。",
+      "keywords": [
+        "Cohere",
+        "语音识别",
+        "开放权重",
+        "ASR"
+      ],
+      "value_score": 75,
+      "application_suggestion": "用于私有化部署的会议转写与语音分析。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Can Ocean Dynamics Unlock Near Real-Time Underwater Acoustic Communications?",
+      "url": "https://arxiv.org/abs/2612.11612v1",
+      "published_at": "2026-12-07T18:18:41Z",
+      "category": "paper",
+      "summary": "主张水下声通信从反应式信道估计转向基于海洋环境预测的信道规划，并提出TIDE ACOMMs。",
+      "keywords": [
+        "水声通信",
+        "海洋动力学",
+        "信道预测",
+        "近实时通信"
+      ],
+      "value_score": 74,
+      "application_suggestion": "用于近岸水下通信链路规划与环境自适应传输。"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "published_at": "2026-12-06T00:55:53Z",
+      "category": "product",
+      "summary": "OpenRouter的GPT-4/3.5端点被指实际路由至GPT-4.1 mini/4o。",
+      "keywords": [
+        "OpenRouter",
+        "GPT-4",
+        "模型路由",
+        "API"
+      ],
+      "value_score": 72,
+      "application_suggestion": "调用前核验模型端点与真实模型版本"
+    },
+    {
+      "source": "arxiv",
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "url": "https://arxiv.org/abs/2612.11677v1",
+      "published_at": "2026-12-07T18:51:25Z",
+      "category": "paper",
+      "summary": "提出AI有效市场假说：在推理预算约束下，简单集成应难显著超越最佳单模型，并讨论模型单一化。",
+      "keywords": [
+        "AIEMH",
+        "Ensemble",
+        "Model Market",
+        "Inference Budget"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于模型组合策略评估、采购决策与反模型同质化监测。"
+    },
+    {
+      "source": "arxiv",
+      "title": "The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks",
+      "url": "https://arxiv.org/abs/2612.11641v1",
+      "published_at": "2026-12-07T18:32:17Z",
+      "category": "paper",
+      "summary": "提出置信度门控评估方法，识别链式记录任务中答案未随关键事实改变而变化的“幸运正确”，用分数移动距离区分真假。",
+      "keywords": [
+        "置信度校准",
+        "链式任务",
+        "模型可信度",
+        "幸运答案"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于LLM推理预算分配与高风险问答的置信度门控。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "published_at": "2026-12-08T07:54:20Z",
+      "category": "model",
+      "summary": "提出冻结视觉语言模型，将512px图像作为一次决策输入",
+      "keywords": [
+        "视觉语言模型",
+        "VLM",
+        "冻结模型",
+        "图像决策"
+      ],
+      "value_score": 70,
+      "application_suggestion": "用于低成本图像分类决策与多模态研究"
+    },
+    {
+      "source": "hackernews",
+      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+      "url": "https://news.ycombinator.com/item?id=50782864",
+      "published_at": "2026-12-06T11:01:42Z",
+      "category": "tool",
+      "summary": "Clx 0.6.0为AOT Lua 5.5原生编译器，并通过官方测试套件",
+      "keywords": [
+        "Lua",
+        "编译器",
+        "AOT",
+        "Clx",
+        "原生可执行文件"
+      ],
+      "value_score": 70,
+      "application_suggestion": "将Lua脚本编译为独立原生程序，用于嵌入式分发"
+    },
+    {
+      "source": "arxiv",
+      "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
+      "url": "https://arxiv.org/abs/2612.11662v1",
+      "published_at": "2026-12-07T18:46:08Z",
+      "category": "paper",
+      "summary": "研究噪声下恒定深度局部源是否保持量子记忆的指数样本优势，并给出正反条件与多项式后处理。",
+      "keywords": [
+        "Quantum Learning",
+        "Noise Robustness",
+        "Sample Advantage",
+        "Quantum Memory"
+      ],
+      "value_score": 68,
+      "application_suggestion": "为量子机器学习在噪声环境下的算法设计与资源评估提供理论依据。"
+    },
+    {
+      "source": "arxiv",
+      "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+      "url": "https://arxiv.org/abs/2612.11651v1",
+      "published_at": "2026-12-07T18:40:21Z",
+      "category": "paper",
+      "summary": "SindhiLLM通过继续预训练、SFT和重建词表将TinyLlama适配信德语，新闻与情感分类提升，NLI仍弱。",
+      "keywords": [
+        "SindhiLLM",
+        "TinyLlama",
+        "Continued Pretraining",
+        "Low-Resource"
+      ],
+      "value_score": 68,
+      "application_suggestion": "用于低资源语言模型适配、信德语NLP工具与教育应用。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Density speciation events in Diffusion Models: Hessian critical directions and modal leverage",
+      "url": "https://arxiv.org/abs/2612.11618v1",
+      "published_at": "2026-12-07T18:21:48Z",
+      "category": "paper",
+      "summary": "研究扩散模型密度分种事件，用Hessian临界方向与模态杠杆解释类别分量的局部生成机制。",
+      "keywords": [
+        "扩散模型",
+        "密度分种",
+        "Hessian",
+        "生成机制"
+      ],
+      "value_score": 68,
+      "application_suggestion": "用于诊断扩散模型模式分离与生成多样性控制。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "published_at": "2026-12-07T23:56:19Z",
+      "category": "other",
+      "summary": "David Bessis讨论数学界定理经济之外的变化，及其与AI冲击的关系。",
+      "keywords": [
+        "定理经济",
+        "数学",
+        "AI",
+        "学术生态"
+      ],
+      "value_score": 66,
+      "application_suggestion": "用于研判AI对数学研究范式的影响"
+    },
+    {
+      "source": "hackernews",
+      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+      "url": "https://est900.com/writeup",
+      "published_at": "2026-12-05T19:27:44Z",
+      "category": "other",
+      "summary": "将2000年摩托罗拉寻呼机改造成ESP32 Meshtastic节点",
+      "keywords": [
+        "ESP32",
+        "Meshtastic",
+        "寻呼机",
+        "硬件改造",
+        "LoRa"
+      ],
+      "value_score": 65,
+      "application_suggestion": "复古设备改造为离网通信节点，适合创客项目"
+    },
+    {
+      "source": "hackernews",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "published_at": "2026-12-07T10:46:20Z",
+      "category": "other",
+      "summary": "用LoRa为无网络高山小屋搭建离网通信方案。",
+      "keywords": [
+        "LoRa",
+        "离网通信",
+        "高山小屋",
+        "物联网"
+      ],
+      "value_score": 60,
+      "application_suggestion": "用于偏远地区或野外设施低功耗通信部署。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "published_at": "2026-12-07T12:12:10Z",
+      "category": "industry",
+      "summary": "特斯拉与SpaceX据报终止合并谈判，马斯克旗下公司资本整合暂缓。",
+      "keywords": [
+        "Tesla",
+        "SpaceX",
+        "合并",
+        "Musk"
+      ],
+      "value_score": 60,
+      "application_suggestion": "跟踪马斯克系企业资本动向与监管影响"
+    },
+    {
+      "source": "hackernews",
+      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+      "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+      "published_at": "2026-12-05T13:28:06Z",
+      "category": "other",
+      "summary": "用R分析维基百科浏览量，统计类文章四年流失过半读者",
+      "keywords": [
+        "维基百科",
+        "浏览量",
+        "R语言",
+        "统计分析"
+      ],
+      "value_score": 60,
+      "application_suggestion": "可借鉴做内容热度监测与选题优化"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "published_at": "2026-12-07T17:37:36Z",
+      "category": "industry",
+      "summary": "开发者耗时三年做时间追踪器，被人称可用AI 25分钟克隆。",
+      "keywords": [
+        "AI编程",
+        "学习价值",
+        "时间追踪器",
+        "开发者"
+      ],
+      "value_score": 55,
+      "application_suggestion": "评估AI对开发门槛与产品护城河的影响。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "published_at": "2026-12-07T15:39:06Z",
+      "category": "industry",
+      "summary": "讨论AI使用技巧是否无关，认为领域知识与模型能力更关键。",
+      "keywords": [
+        "AI技能",
+        "领域知识",
+        "提示工程",
+        "工作流"
+      ],
+      "value_score": 55,
+      "application_suggestion": "企业AI培训应侧重业务知识而非提示技巧。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "published_at": "2026-12-08T01:43:08Z",
+      "category": "industry",
+      "summary": "Allstate CEO称大规模技术中断是必要且有意为之，引发争议。",
+      "keywords": [
+        "Allstate",
+        "技术中断",
+        "CEO",
+        "IT治理"
+      ],
+      "value_score": 55,
+      "application_suggestion": "关注企业IT变更管理与公关风险"
+    },
+    {
+      "source": "hackernews",
+      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+      "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+      "published_at": "2026-12-04T21:40:33Z",
+      "category": "industry",
+      "summary": "真实赛道授权费上涨，赛车游戏开发成本压力加大",
+      "keywords": [
+        "赛车游戏",
+        "赛道授权",
+        "游戏产业",
+        "成本"
+      ],
+      "value_score": 55,
+      "application_suggestion": "用于评估赛车游戏授权成本与替代赛道方案"
+    },
+    {
+      "source": "hackernews",
+      "title": "Chrome Prerendering Is Weird",
+      "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
+      "published_at": "2026-12-05T14:36:12Z",
+      "category": "other",
+      "summary": "分析Chrome预渲染机制的异常行为与实现细节",
+      "keywords": [
+        "Chrome",
+        "预渲染",
+        "Web性能",
+        "浏览器"
+      ],
+      "value_score": 55,
+      "application_suggestion": "前端性能优化时规避预渲染陷阱"
+    },
+    {
+      "source": "hackernews",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "published_at": "2026-12-07T17:00:54Z",
+      "category": "industry",
+      "summary": "讨论田野或现场场景中的“氛围编程”实践。",
+      "keywords": [
+        "Vibecoding",
+        "AI编程",
+        "现场开发",
+        "低代码"
+      ],
+      "value_score": 45,
+      "application_suggestion": "参考用于非专业开发者AI辅助现场开发。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Let's Make a Theremin",
+      "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+      "published_at": "2026-12-07T23:45:13Z",
+      "category": "other",
+      "summary": "特雷门琴DIY制作教程，涉及电子电路与音频发声",
+      "keywords": [
+        "特雷门琴",
+        "DIY",
+        "电子电路",
+        "音频"
+      ],
+      "value_score": 45,
+      "application_suggestion": "用于创客教育或互动音乐装置原型"
+    },
+    {
+      "source": "hackernews",
+      "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+      "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+      "published_at": "2026-12-07T23:50:44Z",
+      "category": "other",
+      "summary": "回顾乔姆斯基名句“无色绿想法狂睡”的由来与影响",
+      "keywords": [
+        "乔姆斯基",
+        "语言学",
+        "句法",
+        "语义"
+      ],
+      "value_score": 40,
+      "application_suggestion": "用于语言学教学与AI语言理解讨论"
+    },
+    {
+      "source": "hackernews",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "published_at": "2026-12-07T18:46:09Z",
+      "category": "other",
+      "summary": "受HN评论启发，在职六年业余学习数学并获硕士学位。",
+      "keywords": [
+        "终身学习",
+        "数学教育",
+        "HN",
+        "个人成长"
+      ],
+      "value_score": 35,
+      "application_suggestion": "用于学习社区激励案例与教育宣传。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Men's Wool Runner NZ Mid Waterproof - Dark Grey (Light Grey Sole)",
+      "url": "https://www.allbirds.com/products/mens-wool-runner-nz-mid-waterproof-dark-grey",
+      "published_at": "2026-12-07T09:05:54-08:00",
+      "category": "product",
+      "summary": "Allbirds男款Wool Runner NZ Mid防水羊毛跑鞋，深灰色，售价160美元，支持退货。",
+      "keywords": [
+        "Allbirds",
+        "防水跑鞋",
+        "羊毛",
+        "男鞋",
+        "商品"
+      ],
+      "value_score": 35,
+      "application_suggestion": "用于电商商品目录、推荐和库存标签管理"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 3,
-    "analyzed_ok": 4,
-    "pending": 0,
+    "published": 50,
+    "analyzed_ok": 56,
+    "pending": 10,
     "source_distribution": {
-      "hackernews": 2,
-      "github": 1
+      "arxiv": 24,
+      "hackernews": 24,
+      "github": 1,
+      "shopify-allbirds": 1
     },
     "category_distribution": {
-      "framework": 1,
-      "other": 1,
+      "paper": 24,
+      "other": 10,
+      "industry": 7,
+      "model": 3,
+      "product": 3,
+      "framework": 2,
       "tool": 1
     },
     "collected_source_distribution": {
       "arxiv": 30,
       "github": 30,
-      "hackernews": 30,
       "huggingface": 30,
-      "shopify-allbirds": 20
+      "hackernews": 29,
+      "shopify-allbirds": 21
     },
     "collected_category_distribution": {
-      "other": 138,
-      "framework": 1,
+      "other": 98,
+      "paper": 24,
+      "industry": 8,
+      "product": 4,
+      "model": 3,
+      "framework": 2,
       "tool": 1
     }
   },
@@ -90,7 +859,7 @@
       "enabled": true,
       "endpoint_host": "hn.algolia.com",
       "limit": 30,
-      "collected_count": 30
+      "collected_count": 29
     },
     {
       "id": "github",
@@ -150,12 +919,12 @@
       "enabled": true,
       "endpoint_host": "www.allbirds.com",
       "limit": 30,
-      "collected_count": 20
+      "collected_count": 21
     }
   ],
   "status": {
-    "generated_at": "2026-12-07T09:05:31.274Z",
-    "last_run_at": "2026-12-07T09:05:24.629Z",
+    "generated_at": "2026-12-08T11:15:07.014Z",
+    "last_run_at": "2026-12-08T11:03:47.711Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -163,21 +932,22 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 2.9,
+    "llm_success_rate": 40.0,
     "total": 140,
-    "analyzed_ok": 4,
-    "pending": 0,
+    "analyzed_ok": 56,
+    "pending": 10,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 136,
-      "ok": 4
+      "duplicate_history": 74,
+      "ok": 56,
+      "pending_llm": 10
     },
     "by_source": {
       "arxiv": 30,
       "github": 30,
-      "hackernews": 30,
       "huggingface": 30,
-      "shopify-allbirds": 20
+      "hackernews": 29,
+      "shopify-allbirds": 21
     },
     "provider": "",
     "model": "",
@@ -192,6 +962,822 @@
     "cost_note": "公开数据不包含账单明细；实际 Token 与实际费用仅在私有运行状态提供时展示，估算值会明确标注。"
   },
   "history": [
+    {
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T11:15:07.014Z",
+      "total": 140,
+      "published": 50,
+      "items": [
+        {
+          "source": "hackernews",
+          "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+          "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+          "published_at": "2026-12-07T23:34:06Z",
+          "category": "paper",
+          "summary": "数学家Alpöge声称证明ABC、Vojta等重大数论猜想，尚待同行评审。",
+          "keywords": [
+            "ABC猜想",
+            "Vojta猜想",
+            "数论",
+            "数学证明"
+          ],
+          "value_score": 95,
+          "application_suggestion": "跟踪证明验证及对数论和密码学的影响"
+        },
+        {
+          "source": "hackernews",
+          "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+          "published_at": "2026-12-07T21:20:41Z",
+          "category": "other",
+          "summary": "Orca披露Linux内核存在21年历史漏洞，可借特制IPv6包绕过防火墙。",
+          "keywords": [
+            "Linux内核",
+            "IPv6",
+            "防火墙绕过",
+            "漏洞"
+          ],
+          "value_score": 88,
+          "application_suggestion": "排查IPv6防火墙规则并尽快修补内核"
+        },
+        {
+          "source": "github",
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "published_at": "2026-12-08T11:00:32Z",
+          "category": "framework",
+          "summary": "Unsloth提供本地LLM与扩散模型训练/运行UI，支持多种模型格式",
+          "keywords": [
+            "Unsloth",
+            "LLM训练",
+            "扩散模型",
+            "本地UI",
+            "GGUF"
+          ],
+          "value_score": 85,
+          "application_suggestion": "用于本地微调与低资源模型训练实验"
+        },
+        {
+          "source": "arxiv",
+          "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+          "url": "https://arxiv.org/abs/2612.11687v1",
+          "published_at": "2026-12-07T18:53:35Z",
+          "category": "paper",
+          "summary": "MedNav将LLM作为代理，在可执行编码指南知识图谱中导航并引用病历，用于手术操作CPT编码。",
+          "keywords": [
+            "Procedure Coding",
+            "Knowledge Graph",
+            "LLM Agent",
+            "CPT"
+          ],
+          "value_score": 85,
+          "application_suggestion": "落地于手术病历自动CPT编码、合规审核与医保结算辅助。"
+        },
+        {
+          "source": "arxiv",
+          "title": "LLM agents refine a single-site water model",
+          "url": "https://arxiv.org/abs/2612.11592v1",
+          "published_at": "2026-12-07T18:03:16Z",
+          "category": "paper",
+          "summary": "LLM智能体循环进行提案、分子动力学测试、诊断与模型冻结，改进单点位mW水势函数。",
+          "keywords": [
+            "LLM智能体",
+            "水模型",
+            "分子动力学",
+            "势函数",
+            "自动化科学"
+          ],
+          "value_score": 85,
+          "application_suggestion": "用于材料/分子模拟势函数自动迭代优化，辅助自动化科研"
+        },
+        {
+          "source": "arxiv",
+          "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+          "url": "https://arxiv.org/abs/2612.11646v1",
+          "published_at": "2026-12-07T18:37:06Z",
+          "category": "paper",
+          "summary": "提出ARG，基于结果门控重读进行零超参token级信用分配，缓解失败轨迹中均匀负更新误伤正确片段。",
+          "keywords": [
+            "RLVR",
+            "Credit Assignment",
+            "Token-Level",
+            "GRPO"
+          ],
+          "value_score": 84,
+          "application_suggestion": "用于工具调用、检索增强摘要等忠实生成的RL训练与错误定位。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Obfuscation as the Next Stage of Prompt Injections",
+          "url": "https://arxiv.org/abs/2612.11588v1",
+          "published_at": "2026-12-07T18:01:20Z",
+          "category": "paper",
+          "summary": "提出Dolos对抗图像，内含混淆提示注入，仅在触发短语出现后激活，预示提示注入混淆化。",
+          "keywords": [
+            "提示注入",
+            "混淆攻击",
+            "对抗图像",
+            "AI安全",
+            "触发词"
+          ],
+          "value_score": 84,
+          "application_suggestion": "用于多模态Agent安全测试与防护，检测触发式混淆注入攻击"
+        },
+        {
+          "source": "hackernews",
+          "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "url": "https://zhoujingyu.com/nedo/",
+          "published_at": "2026-12-08T02:03:23Z",
+          "category": "paper",
+          "summary": "提出神经可变形优化器，用学习式迭代求解器加速布料仿真。",
+          "keywords": [
+            "布料仿真",
+            "学习式优化器",
+            "神经求解器",
+            "物理仿真"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于游戏影视布料实时仿真与物理引擎"
+        },
+        {
+          "source": "arxiv",
+          "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+          "url": "https://arxiv.org/abs/2612.11675v1",
+          "published_at": "2026-12-07T18:50:24Z",
+          "category": "paper",
+          "summary": "提出HIVE图值概率潜记忆，让多智能体以持久潜表示协作，替代语言消息解码再编码。",
+          "keywords": [
+            "Multi-Agent",
+            "Latent Memory",
+            "Graph",
+            "Cooperative LLM"
+          ],
+          "value_score": 82,
+          "application_suggestion": "可用于多智能体协作推理、分布式证据融合与复杂任务编排。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+          "url": "https://arxiv.org/abs/2612.11642v1",
+          "published_at": "2026-12-07T18:33:47Z",
+          "category": "paper",
+          "summary": "利用病理基础模型与HETA在TCGA泛癌验证H&E生物标志物预后价值，推动标准化和可扩展量化。",
+          "keywords": [
+            "Computational Pathology",
+            "H&E Biomarkers",
+            "Pan-Cancer",
+            "Prognosis"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于病理AI预后标志物标准化、药研伴随诊断与临床风险分层。"
+        },
+        {
+          "source": "arxiv",
+          "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+          "url": "https://arxiv.org/abs/2612.11614v1",
+          "published_at": "2026-12-07T18:18:53Z",
+          "category": "paper",
+          "summary": "提出WebArena-Drift基准，评估界面与流程漂移使GUI智能体外部记忆过时，并探索修复方法。",
+          "keywords": [
+            "GUI智能体",
+            "环境漂移",
+            "记忆修复",
+            "基准评测"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于Web智能体记忆更新与界面漂移鲁棒性测试。"
+        },
+        {
+          "source": "arxiv",
+          "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",
+          "url": "https://arxiv.org/abs/2612.11602v1",
+          "published_at": "2026-12-07T18:06:52Z",
+          "category": "paper",
+          "summary": "提出MIRAGE，用图像流合成数据预微调，使流式视频助手学会主动发言并高效记忆历史。",
+          "keywords": [
+            "主动视频理解",
+            "图像流",
+            "合成数据",
+            "流式助手",
+            "记忆效率"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于直播/监控助手，自动判断发言时机并压缩历史画面记忆"
+        },
+        {
+          "source": "arxiv",
+          "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
+          "url": "https://arxiv.org/abs/2612.11604v1",
+          "published_at": "2026-12-07T18:10:42Z",
+          "category": "model",
+          "summary": "提出AnyContrast通用MoE对比嵌入器，按任务指令统一双编码器检索与决策式表示学习。",
+          "keywords": [
+            "多模态嵌入",
+            "对比学习",
+            "混合专家",
+            "通用检索"
+          ],
+          "value_score": 81,
+          "application_suggestion": "用于多任务多模态检索和指令跟随嵌入服务。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "published_at": "2026-12-07T21:06:26Z",
+          "category": "industry",
+          "summary": "Linux 4.11以来非特权用户可劫持TCP端口，存在安全风险。",
+          "keywords": [
+            "Linux内核",
+            "TCP端口劫持",
+            "安全漏洞",
+            "网络安全"
+          ],
+          "value_score": 80,
+          "application_suggestion": "排查Linux主机并更新内核或缓解端口劫持风险。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Finding a zero-day RCE in Zoom's custom video codec",
+          "url": "https://mrbruh.com/zoom/",
+          "published_at": "2026-12-08T01:32:55Z",
+          "category": "other",
+          "summary": "研究者披露在Zoom自定义视频编解码器中发现零日RCE漏洞的过程。",
+          "keywords": [
+            "Zoom",
+            "零日漏洞",
+            "RCE",
+            "视频编解码器"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于视频会议软件安全审计与漏洞复现"
+        },
+        {
+          "source": "arxiv",
+          "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+          "url": "https://arxiv.org/abs/2612.11667v1",
+          "published_at": "2026-12-07T18:48:05Z",
+          "category": "paper",
+          "summary": "SWELL将自然语言投资意图蒸馏为持久股票特征，低成本把LLM对公司披露判断转为量化变量。",
+          "keywords": [
+            "Equity Research",
+            "LLM Judgment",
+            "Corporate Disclosure",
+            "Factor"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于量化投研中生成可维护的ESG/AI采用等股票特征因子。"
+        },
+        {
+          "source": "arxiv",
+          "title": "R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects",
+          "url": "https://arxiv.org/abs/2612.11634v1",
+          "published_at": "2026-12-07T18:29:10Z",
+          "category": "framework",
+          "summary": "提出R-HDLO框架，融合多物理仿真学习预测动力学，实现面向目标的软管与管线布线并适应新物体。",
+          "keywords": [
+            "可变形线性物体",
+            "软管布线",
+            "预测动力学",
+            "机器人操作"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于机器人软管/线缆布线、装配与工业自动化。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+          "url": "https://arxiv.org/abs/2612.11607v1",
+          "published_at": "2026-12-07T18:12:18Z",
+          "category": "paper",
+          "summary": "综述2024-2026代理式攻击框架的发展时间线，分析LLM驱动入侵工具的生态、报告与安全影响。",
+          "keywords": [
+            "攻击智能体",
+            "网络安全",
+            "LLM滥用",
+            "威胁情报"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于攻防演练、威胁情报汇总与智能体安全治理。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries",
+          "url": "https://arxiv.org/abs/2612.11599v1",
+          "published_at": "2026-12-07T18:06:12Z",
+          "category": "paper",
+          "summary": "研究LLM工具选择边界的不确定性，分解升级价值为错误机会与可修复性，优化工具调用纠错。",
+          "keywords": [
+            "不确定性",
+            "工具选择",
+            "LLM智能体",
+            "升级决策",
+            "可修复性"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于Agent工具调用路由，判断是否升级强模型并减少无效替换"
+        },
+        {
+          "source": "arxiv",
+          "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+          "url": "https://arxiv.org/abs/2612.11688v1",
+          "published_at": "2026-12-07T18:54:03Z",
+          "category": "paper",
+          "summary": "提出公开基准EX在检索不完整且表名/键值陌生时高估Text-to-SQL性能，建议重思评估。",
+          "keywords": [
+            "Text-to-SQL",
+            "Execution Accuracy",
+            "Retrieval-Augmented",
+            "Benchmark Evaluation"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于Text-to-SQL基准去偏和检索增强系统鲁棒性评估。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
+          "url": "https://arxiv.org/abs/2612.11636v1",
+          "published_at": "2026-12-07T18:30:18Z",
+          "category": "paper",
+          "summary": "指出现有事实性评估将幻觉二值化不足，提出按严重程度评估摘要中部分有据的推断与扭曲内容。",
+          "keywords": [
+            "幻觉严重度",
+            "事实性评估",
+            "摘要生成",
+            "LLM"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于摘要生成质量评估和幻觉风险分级治理。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models",
+          "url": "https://arxiv.org/abs/2612.11606v1",
+          "published_at": "2026-12-07T18:11:55Z",
+          "category": "paper",
+          "summary": "复现JEPA世界模型发现长程规划性能骤降，分析短视界与预测误差累积问题并提出改进方向。",
+          "keywords": [
+            "JEPA",
+            "世界模型",
+            "长程规划",
+            "PushT"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于机器人长程任务规划与世界模型评测。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+          "url": "https://arxiv.org/abs/2612.11660v1",
+          "published_at": "2026-12-07T18:46:04Z",
+          "category": "paper",
+          "summary": "基于10个部署系统和6位从业者访谈，构建从历史轨迹定制AI编码代理的6层16维交互设计空间。",
+          "keywords": [
+            "Agent Customization",
+            "Interaction Design",
+            "Coding Agents",
+            "Trajectories"
+          ],
+          "value_score": 76,
+          "application_suggestion": "指导AI编码助手从历史会话生成AGENTS.md规则与技能的用户交互。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining",
+          "url": "https://arxiv.org/abs/2612.11626v1",
+          "published_at": "2026-12-07T18:24:20Z",
+          "category": "paper",
+          "summary": "审计离线强化学习遗忘：降低被删轨迹价值不等于删除，应与仅用保留数据重训目标对齐评估。",
+          "keywords": [
+            "离线强化学习",
+            "机器遗忘",
+            "价值抑制",
+            "数据删除"
+          ],
+          "value_score": 76,
+          "application_suggestion": "用于合规数据删除场景下的RL模型遗忘审计。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Critical Vulnerability Chain in TeamViewer Clients",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "published_at": "2026-12-07T11:35:17Z",
+          "category": "product",
+          "summary": "TeamViewer客户端存在严重漏洞链，可能影响远程控制安全。",
+          "keywords": [
+            "TeamViewer",
+            "漏洞链",
+            "远程控制",
+            "安全公告"
+          ],
+          "value_score": 75,
+          "application_suggestion": "企业排查TeamViewer版本并升级或限制远程访问。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "published_at": "2026-12-07T19:49:54Z",
+          "category": "model",
+          "summary": "Cohere发布开放权重语音识别模型Transcribe 2。",
+          "keywords": [
+            "Cohere",
+            "语音识别",
+            "开放权重",
+            "ASR"
+          ],
+          "value_score": 75,
+          "application_suggestion": "用于私有化部署的会议转写与语音分析。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Can Ocean Dynamics Unlock Near Real-Time Underwater Acoustic Communications?",
+          "url": "https://arxiv.org/abs/2612.11612v1",
+          "published_at": "2026-12-07T18:18:41Z",
+          "category": "paper",
+          "summary": "主张水下声通信从反应式信道估计转向基于海洋环境预测的信道规划，并提出TIDE ACOMMs。",
+          "keywords": [
+            "水声通信",
+            "海洋动力学",
+            "信道预测",
+            "近实时通信"
+          ],
+          "value_score": 74,
+          "application_suggestion": "用于近岸水下通信链路规划与环境自适应传输。"
+        },
+        {
+          "source": "hackernews",
+          "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+          "published_at": "2026-12-06T00:55:53Z",
+          "category": "product",
+          "summary": "OpenRouter的GPT-4/3.5端点被指实际路由至GPT-4.1 mini/4o。",
+          "keywords": [
+            "OpenRouter",
+            "GPT-4",
+            "模型路由",
+            "API"
+          ],
+          "value_score": 72,
+          "application_suggestion": "调用前核验模型端点与真实模型版本"
+        },
+        {
+          "source": "arxiv",
+          "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+          "url": "https://arxiv.org/abs/2612.11677v1",
+          "published_at": "2026-12-07T18:51:25Z",
+          "category": "paper",
+          "summary": "提出AI有效市场假说：在推理预算约束下，简单集成应难显著超越最佳单模型，并讨论模型单一化。",
+          "keywords": [
+            "AIEMH",
+            "Ensemble",
+            "Model Market",
+            "Inference Budget"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于模型组合策略评估、采购决策与反模型同质化监测。"
+        },
+        {
+          "source": "arxiv",
+          "title": "The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks",
+          "url": "https://arxiv.org/abs/2612.11641v1",
+          "published_at": "2026-12-07T18:32:17Z",
+          "category": "paper",
+          "summary": "提出置信度门控评估方法，识别链式记录任务中答案未随关键事实改变而变化的“幸运正确”，用分数移动距离区分真假。",
+          "keywords": [
+            "置信度校准",
+            "链式任务",
+            "模型可信度",
+            "幸运答案"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于LLM推理预算分配与高风险问答的置信度门控。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+          "url": "https://carol-lyh.github.io/Jeveration/",
+          "published_at": "2026-12-08T07:54:20Z",
+          "category": "model",
+          "summary": "提出冻结视觉语言模型，将512px图像作为一次决策输入",
+          "keywords": [
+            "视觉语言模型",
+            "VLM",
+            "冻结模型",
+            "图像决策"
+          ],
+          "value_score": 70,
+          "application_suggestion": "用于低成本图像分类决策与多模态研究"
+        },
+        {
+          "source": "hackernews",
+          "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+          "url": "https://news.ycombinator.com/item?id=50782864",
+          "published_at": "2026-12-06T11:01:42Z",
+          "category": "tool",
+          "summary": "Clx 0.6.0为AOT Lua 5.5原生编译器，并通过官方测试套件",
+          "keywords": [
+            "Lua",
+            "编译器",
+            "AOT",
+            "Clx",
+            "原生可执行文件"
+          ],
+          "value_score": 70,
+          "application_suggestion": "将Lua脚本编译为独立原生程序，用于嵌入式分发"
+        },
+        {
+          "source": "arxiv",
+          "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
+          "url": "https://arxiv.org/abs/2612.11662v1",
+          "published_at": "2026-12-07T18:46:08Z",
+          "category": "paper",
+          "summary": "研究噪声下恒定深度局部源是否保持量子记忆的指数样本优势，并给出正反条件与多项式后处理。",
+          "keywords": [
+            "Quantum Learning",
+            "Noise Robustness",
+            "Sample Advantage",
+            "Quantum Memory"
+          ],
+          "value_score": 68,
+          "application_suggestion": "为量子机器学习在噪声环境下的算法设计与资源评估提供理论依据。"
+        },
+        {
+          "source": "arxiv",
+          "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+          "url": "https://arxiv.org/abs/2612.11651v1",
+          "published_at": "2026-12-07T18:40:21Z",
+          "category": "paper",
+          "summary": "SindhiLLM通过继续预训练、SFT和重建词表将TinyLlama适配信德语，新闻与情感分类提升，NLI仍弱。",
+          "keywords": [
+            "SindhiLLM",
+            "TinyLlama",
+            "Continued Pretraining",
+            "Low-Resource"
+          ],
+          "value_score": 68,
+          "application_suggestion": "用于低资源语言模型适配、信德语NLP工具与教育应用。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Density speciation events in Diffusion Models: Hessian critical directions and modal leverage",
+          "url": "https://arxiv.org/abs/2612.11618v1",
+          "published_at": "2026-12-07T18:21:48Z",
+          "category": "paper",
+          "summary": "研究扩散模型密度分种事件，用Hessian临界方向与模态杠杆解释类别分量的局部生成机制。",
+          "keywords": [
+            "扩散模型",
+            "密度分种",
+            "Hessian",
+            "生成机制"
+          ],
+          "value_score": 68,
+          "application_suggestion": "用于诊断扩散模型模式分离与生成多样性控制。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Beyond the Theorem Economy",
+          "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+          "published_at": "2026-12-07T23:56:19Z",
+          "category": "other",
+          "summary": "David Bessis讨论数学界定理经济之外的变化，及其与AI冲击的关系。",
+          "keywords": [
+            "定理经济",
+            "数学",
+            "AI",
+            "学术生态"
+          ],
+          "value_score": 66,
+          "application_suggestion": "用于研判AI对数学研究范式的影响"
+        },
+        {
+          "source": "hackernews",
+          "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+          "url": "https://est900.com/writeup",
+          "published_at": "2026-12-05T19:27:44Z",
+          "category": "other",
+          "summary": "将2000年摩托罗拉寻呼机改造成ESP32 Meshtastic节点",
+          "keywords": [
+            "ESP32",
+            "Meshtastic",
+            "寻呼机",
+            "硬件改造",
+            "LoRa"
+          ],
+          "value_score": 65,
+          "application_suggestion": "复古设备改造为离网通信节点，适合创客项目"
+        },
+        {
+          "source": "hackernews",
+          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "published_at": "2026-12-07T10:46:20Z",
+          "category": "other",
+          "summary": "用LoRa为无网络高山小屋搭建离网通信方案。",
+          "keywords": [
+            "LoRa",
+            "离网通信",
+            "高山小屋",
+            "物联网"
+          ],
+          "value_score": 60,
+          "application_suggestion": "用于偏远地区或野外设施低功耗通信部署。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Tesla and SpaceX end talks over merger",
+          "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+          "published_at": "2026-12-07T12:12:10Z",
+          "category": "industry",
+          "summary": "特斯拉与SpaceX据报终止合并谈判，马斯克旗下公司资本整合暂缓。",
+          "keywords": [
+            "Tesla",
+            "SpaceX",
+            "合并",
+            "Musk"
+          ],
+          "value_score": 60,
+          "application_suggestion": "跟踪马斯克系企业资本动向与监管影响"
+        },
+        {
+          "source": "hackernews",
+          "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+          "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+          "published_at": "2026-12-05T13:28:06Z",
+          "category": "other",
+          "summary": "用R分析维基百科浏览量，统计类文章四年流失过半读者",
+          "keywords": [
+            "维基百科",
+            "浏览量",
+            "R语言",
+            "统计分析"
+          ],
+          "value_score": 60,
+          "application_suggestion": "可借鉴做内容热度监测与选题优化"
+        },
+        {
+          "source": "hackernews",
+          "title": "Ask HN: Is learning a waste of time?",
+          "url": "https://news.ycombinator.com/item?id=50797973",
+          "published_at": "2026-12-07T17:37:36Z",
+          "category": "industry",
+          "summary": "开发者耗时三年做时间追踪器，被人称可用AI 25分钟克隆。",
+          "keywords": [
+            "AI编程",
+            "学习价值",
+            "时间追踪器",
+            "开发者"
+          ],
+          "value_score": 55,
+          "application_suggestion": "评估AI对开发门槛与产品护城河的影响。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+          "url": "https://news.ycombinator.com/item?id=50796504",
+          "published_at": "2026-12-07T15:39:06Z",
+          "category": "industry",
+          "summary": "讨论AI使用技巧是否无关，认为领域知识与模型能力更关键。",
+          "keywords": [
+            "AI技能",
+            "领域知识",
+            "提示工程",
+            "工作流"
+          ],
+          "value_score": 55,
+          "application_suggestion": "企业AI培训应侧重业务知识而非提示技巧。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+          "published_at": "2026-12-08T01:43:08Z",
+          "category": "industry",
+          "summary": "Allstate CEO称大规模技术中断是必要且有意为之，引发争议。",
+          "keywords": [
+            "Allstate",
+            "技术中断",
+            "CEO",
+            "IT治理"
+          ],
+          "value_score": 55,
+          "application_suggestion": "关注企业IT变更管理与公关风险"
+        },
+        {
+          "source": "hackernews",
+          "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+          "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+          "published_at": "2026-12-04T21:40:33Z",
+          "category": "industry",
+          "summary": "真实赛道授权费上涨，赛车游戏开发成本压力加大",
+          "keywords": [
+            "赛车游戏",
+            "赛道授权",
+            "游戏产业",
+            "成本"
+          ],
+          "value_score": 55,
+          "application_suggestion": "用于评估赛车游戏授权成本与替代赛道方案"
+        },
+        {
+          "source": "hackernews",
+          "title": "Chrome Prerendering Is Weird",
+          "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
+          "published_at": "2026-12-05T14:36:12Z",
+          "category": "other",
+          "summary": "分析Chrome预渲染机制的异常行为与实现细节",
+          "keywords": [
+            "Chrome",
+            "预渲染",
+            "Web性能",
+            "浏览器"
+          ],
+          "value_score": 55,
+          "application_suggestion": "前端性能优化时规避预渲染陷阱"
+        },
+        {
+          "source": "hackernews",
+          "title": "They are vibecoding in the field",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "published_at": "2026-12-07T17:00:54Z",
+          "category": "industry",
+          "summary": "讨论田野或现场场景中的“氛围编程”实践。",
+          "keywords": [
+            "Vibecoding",
+            "AI编程",
+            "现场开发",
+            "低代码"
+          ],
+          "value_score": 45,
+          "application_suggestion": "参考用于非专业开发者AI辅助现场开发。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Let's Make a Theremin",
+          "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+          "published_at": "2026-12-07T23:45:13Z",
+          "category": "other",
+          "summary": "特雷门琴DIY制作教程，涉及电子电路与音频发声",
+          "keywords": [
+            "特雷门琴",
+            "DIY",
+            "电子电路",
+            "音频"
+          ],
+          "value_score": 45,
+          "application_suggestion": "用于创客教育或互动音乐装置原型"
+        },
+        {
+          "source": "hackernews",
+          "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+          "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+          "published_at": "2026-12-07T23:50:44Z",
+          "category": "other",
+          "summary": "回顾乔姆斯基名句“无色绿想法狂睡”的由来与影响",
+          "keywords": [
+            "乔姆斯基",
+            "语言学",
+            "句法",
+            "语义"
+          ],
+          "value_score": 40,
+          "application_suggestion": "用于语言学教学与AI语言理解讨论"
+        },
+        {
+          "source": "hackernews",
+          "title": "Thank You HN: Six Years of Mathematics",
+          "url": "https://news.ycombinator.com/item?id=50798828",
+          "published_at": "2026-12-07T18:46:09Z",
+          "category": "other",
+          "summary": "受HN评论启发，在职六年业余学习数学并获硕士学位。",
+          "keywords": [
+            "终身学习",
+            "数学教育",
+            "HN",
+            "个人成长"
+          ],
+          "value_score": 35,
+          "application_suggestion": "用于学习社区激励案例与教育宣传。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Men's Wool Runner NZ Mid Waterproof - Dark Grey (Light Grey Sole)",
+          "url": "https://www.allbirds.com/products/mens-wool-runner-nz-mid-waterproof-dark-grey",
+          "published_at": "2026-12-07T09:05:54-08:00",
+          "category": "product",
+          "summary": "Allbirds男款Wool Runner NZ Mid防水羊毛跑鞋，深灰色，售价160美元，支持退货。",
+          "keywords": [
+            "Allbirds",
+            "防水跑鞋",
+            "羊毛",
+            "男鞋",
+            "商品"
+          ],
+          "value_score": 35,
+          "application_suggestion": "用于电商商品目录、推荐和库存标签管理"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "generated_at": "2026-12-07T09:05:31.274Z",
