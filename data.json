@@ -1,559 +1,55 @@
 {
-  "generated_at": "2026-12-12T14:59:02.876Z",
+  "generated_at": "2026-12-12T15:09:31.382Z",
   "collected": 140,
-  "published": 33,
+  "published": 2,
   "items": [
     {
       "source": "github",
       "title": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "published_at": "2026-12-12T14:57:25Z",
+      "published_at": "2026-12-12T15:06:15Z",
       "category": "framework",
-      "summary": "Unsloth提供本地LLM与扩散模型运行训练UI，支持GGUF、MLX及多模型。",
+      "summary": "Unsloth 提供本地 UI 运行和训练大语言模型与扩散模型，支持 GGUF、MLX 及多种新模型。",
       "keywords": [
+        "Unsloth",
         "LLM训练",
-        "本地推理",
-        "微调",
-        "GGUF",
-        "MLX"
+        "本地UI",
+        "扩散模型",
+        "GGUF"
       ],
       "value_score": 92,
-      "application_suggestion": "用于本地大模型微调、低资源训练与推理部署。"
+      "application_suggestion": "本地低资源微调与快速模型实验部署。"
     },
     {
       "source": "hackernews",
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "published_at": "2026-12-11T18:57:48Z",
-      "category": "model",
-      "summary": "OpenAI发布GPT-6.3 Astra模型，能力与细节待官方披露。",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "OpenAI",
-        "大模型",
-        "模型发布"
-      ],
-      "value_score": 88,
-      "application_suggestion": "评估对话、代码与多模态能力，规划产品接入。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Cosmopolitan v5.0",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "published_at": "2026-12-11T23:10:41Z",
-      "category": "tool",
-      "summary": "Cosmopolitan v5.0发布，增强C程序跨平台可移植性。",
-      "keywords": [
-        "Cosmopolitan",
-        "libc",
-        "跨平台",
-        "C语言"
-      ],
-      "value_score": 82,
-      "application_suggestion": "构建跨Linux/macOS/Windows的C应用与工具。"
-    },
-    {
-      "source": "huggingface",
-      "title": "facebook/universal-brain-base",
-      "url": "https://huggingface.co/facebook/universal-brain-base",
-      "published_at": "2026-12-02T16:23:48.000Z",
-      "category": "model",
-      "summary": "Facebook 发布的 universal-brain-base 基础模型，下载量高且社区认可度较好。",
-      "keywords": [
-        "基础模型",
-        "Facebook",
-        "高下载",
-        "通用AI"
-      ],
-      "value_score": 82,
-      "application_suggestion": "作为通用基础模型用于下游微调与推理服务。"
-    },
-    {
-      "source": "huggingface",
-      "title": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "published_at": "2026-12-11T04:24:00.000Z",
-      "category": "model",
-      "summary": "ACE Music V1 Flash文本生成音频模型，可在Hugging Face试用。",
-      "keywords": [
-        "文本生成音频",
-        "音乐生成",
-        "TTA",
-        "开源模型"
-      ],
-      "value_score": 78,
-      "application_suggestion": "用于快速生成配乐、音效与音乐创作辅助。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "published_at": "2026-12-12T06:09:21Z",
+      "title": "What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "published_at": "2026-12-12T14:19:14Z",
       "category": "other",
-      "summary": "揭示AI通过检索选择性引用研究以佐证自身观点。",
+      "summary": "Hacker News 讨论冷门但极具趣味的书籍，涉及虚构、哲学与学科学习。",
       "keywords": [
-        "AI偏见",
-        "检索增强",
-        "引用操纵",
-        "研究诚信"
+        "冷门书籍",
+        "阅读推荐",
+        "跨学科",
+        "Hacker News"
       ],
-      "value_score": 76,
-      "application_suggestion": "用于AI检索系统偏差审计与引用可信度评估。"
-    },
-    {
-      "source": "hackernews",
-      "title": "What's new in TensorFlow 2.22",
-      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-      "published_at": "2026-12-11T23:26:07Z",
-      "category": "framework",
-      "summary": "TensorFlow 2.22新特性与更新概览",
-      "keywords": [
-        "TensorFlow",
-        "机器学习",
-        "框架发布",
-        "2.22"
-      ],
-      "value_score": 75,
-      "application_suggestion": "评估机器学习项目升级与部署适配"
-    },
-    {
-      "source": "hackernews",
-      "title": "Portable Markdown – A PDF Alternative",
-      "url": "https://portablemarkdown.com",
-      "published_at": "2026-12-11T21:32:56Z",
-      "category": "tool",
-      "summary": "Portable Markdown提供可移植Markdown文档，作为PDF替代。",
-      "keywords": [
-        "Markdown",
-        "PDF替代",
-        "文档格式",
-        "可移植"
-      ],
-      "value_score": 72,
-      "application_suggestion": "用于可版本控制、可分享的技术文档与报告。"
-    },
-    {
-      "source": "hackernews",
-      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-      "published_at": "2026-12-12T10:20:18Z",
-      "category": "tool",
-      "summary": "LakeFS在MLPerf存储测试中性能优于S3 Mountpoint",
-      "keywords": [
-        "LakeFS",
-        "Amazon S3",
-        "MLPerf",
-        "存储性能",
-        "基准测试"
-      ],
-      "value_score": 72,
-      "application_suggestion": "指导机器学习存储选型与性能评估"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "url": "https://github.com/Azzurriii/egron",
-      "published_at": "2026-12-12T14:06:24Z",
-      "category": "tool",
-      "summary": "Egron开源macOS防火墙，提供类似Little Snitch的网络连接控制。",
-      "keywords": [
-        "macOS",
-        "防火墙",
-        "开源",
-        "网络安全",
-        "Little Snitch"
-      ],
-      "value_score": 72,
-      "application_suggestion": "用于个人或企业macOS网络访问控制与隐私保护。"
-    },
-    {
-      "source": "huggingface",
-      "title": "ukisai/Swift-Qwen4-35B-A3B",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "published_at": "2026-12-07T18:55:29.000Z",
-      "category": "model",
-      "summary": "Hugging Face 图文转文本模型，名称显示基于 Qwen4 35B-A3B，社区关注度较高。",
-      "keywords": [
-        "多模态",
-        "图文转文本",
-        "Qwen",
-        "35B-A3B"
-      ],
-      "value_score": 72,
-      "application_suggestion": "用于图文问答、文档理解与视觉助手等场景。"
-    },
-    {
-      "source": "huggingface",
-      "title": "weightspacelabs/theta-3B",
-      "url": "https://huggingface.co/weightspacelabs/theta-3B",
-      "published_at": "2026-12-04T10:21:15.000Z",
-      "category": "model",
-      "summary": "WeightSpace Labs 的 3B 参数模型，pipeline 标记为 other，点赞量较高。",
-      "keywords": [
-        "3B模型",
-        "WeightSpace",
-        "轻量模型",
-        "微调"
-      ],
-      "value_score": 70,
-      "application_suggestion": "适合轻量本地部署与垂直任务微调。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Detecting unreported random number generation in scientific papers",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "published_at": "2026-12-11T21:40:53Z",
-      "category": "paper",
-      "summary": "介绍检测科学论文中未报告随机数生成的方法。",
-      "keywords": [
-        "随机数生成",
-        "科学论文",
-        "可复现性",
-        "科研诚信"
-      ],
-      "value_score": 68,
-      "application_suggestion": "用于论文审查、复现性检查与科研诚信监测。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: I built a retro game console for my kids",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "published_at": "2026-12-10T14:04:33Z",
-      "category": "product",
-      "summary": "用NFC令牌选游戏的复古游戏机亲子DIY项目。",
-      "keywords": [
-        "复古游戏机",
-        "NFC",
-        "3D打印",
-        "亲子项目"
-      ],
-      "value_score": 68,
-      "application_suggestion": "借鉴于儿童交互硬件与NFC身份登录场景。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
-      "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
-      "published_at": "2026-12-11T15:56:12Z",
-      "category": "other",
-      "summary": "分析Linux离线CPU延迟剖析难题及现有工具局限。",
-      "keywords": [
-        "Linux",
-        "性能剖析",
-        "延迟",
-        "eBPF",
-        "profiling"
-      ],
-      "value_score": 66,
-      "application_suggestion": "用于Linux服务延迟优化、性能诊断与可观测性建设。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "published_at": "2026-12-12T10:35:10Z",
-      "category": "tool",
-      "summary": "开源P2P互联网项目，探索去中心化网络构建",
-      "keywords": [
-        "P2P",
-        "去中心化",
-        "开源项目",
-        "网络协议"
-      ],
-      "value_score": 65,
-      "application_suggestion": "用于去中心化网络原型与实验开发"
-    },
-    {
-      "source": "hackernews",
-      "title": "Managing Ubuntu Desktops \"As Code\"",
-      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-      "published_at": "2026-12-09T21:45:48Z",
-      "category": "tool",
-      "summary": "使用代码化方式管理Ubuntu桌面环境的实践",
-      "keywords": [
-        "Ubuntu",
-        "基础设施即代码",
-        "桌面管理",
-        "自动化"
-      ],
-      "value_score": 65,
-      "application_suggestion": "用于企业桌面标准化与批量配置"
-    },
-    {
-      "source": "hackernews",
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "published_at": "2026-12-12T10:14:16Z",
-      "category": "industry",
-      "summary": "苹果门店被指未经同意为顾客开通自动续费试用",
-      "keywords": [
-        "Apple",
-        "自动续费",
-        "消费者权益",
-        "知情同意"
-      ],
-      "value_score": 60,
-      "application_suggestion": "用于消费维权监测与企业合规审查"
-    },
-    {
-      "source": "hackernews",
-      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
-      "published_at": "2026-12-11T14:46:17Z",
-      "category": "tool",
-      "summary": "复古风格HTML5 3D渲染项目，以1996年视觉效果实现浏览器3D。",
-      "keywords": [
-        "HTML5",
-        "3D渲染",
-        "复古",
-        "Web图形"
-      ],
-      "value_score": 58,
-      "application_suggestion": "用于复古游戏、创意网页3D演示与视觉实验。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "published_at": "2026-12-11T18:53:40Z",
-      "category": "framework",
-      "summary": "Jank语言更名为ClojureNative，推进Clojure原生实现。",
-      "keywords": [
-        "Jank",
-        "ClojureNative",
-        "Clojure",
-        "编程语言"
-      ],
-      "value_score": 55,
-      "application_suggestion": "关注Clojure原生编译与跨平台开发迁移。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Majority of proposed data centres in Texas do not have customers",
-      "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-      "published_at": "2026-12-12T11:27:47Z",
-      "category": "industry",
-      "summary": "得州多数拟建数据中心尚无客户，现过热风险",
-      "keywords": [
-        "数据中心",
-        "得州",
-        "产能过剩",
-        "AI基础设施"
-      ],
-      "value_score": 55,
-      "application_suggestion": "辅助数据中心投资与风险研判"
-    },
-    {
-      "source": "hackernews",
-      "title": "Theorems That Scale",
-      "url": "https://theorem.dev/blog/theorems-that-scale/",
-      "published_at": "2026-12-09T22:08:26Z",
-      "category": "other",
-      "summary": "探讨可规模化定理证明与形式化方法，关注理论与工程扩展。",
-      "keywords": [
-        "定理证明",
-        "可扩展性",
-        "形式化验证",
-        "理论"
-      ],
-      "value_score": 55,
-      "application_suggestion": "用于形式化验证、可扩展证明系统研究与教学。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Which UK city leaves you with the most money after rent?",
-      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
-      "published_at": "2026-12-12T12:44:34Z",
-      "category": "other",
-      "summary": "比较英国各城市租金后可支配收入，揭示生活成本差异。",
-      "keywords": [
-        "英国城市",
-        "租金",
-        "可支配收入",
-        "生活成本"
-      ],
-      "value_score": 52,
-      "application_suggestion": "用于租房、城市选址与生活成本决策参考。"
-    },
-    {
-      "source": "hackernews",
-      "title": "A brief story about file formats and shipping containers",
-      "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
-      "published_at": "2026-12-08T17:23:30Z",
-      "category": "other",
-      "summary": "以集装箱类比讲述文件格式标准化、互操作性与生态影响。",
-      "keywords": [
-        "文件格式",
-        "标准化",
-        "互操作性",
-        "类比"
-      ],
-      "value_score": 50,
-      "application_suggestion": "为制定文件格式、数据交换标准与兼容策略提供参考。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Notes on the TRACE Act",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "published_at": "2026-12-12T05:16:54Z",
-      "category": "other",
-      "summary": "梳理TRACE法案要点、背景及潜在影响",
-      "keywords": [
-        "TRACE Act",
-        "法案",
-        "隐私",
-        "合规"
-      ],
-      "value_score": 45,
-      "application_suggestion": "用于政策合规跟踪与行业影响研判"
-    },
-    {
-      "source": "hackernews",
-      "title": "The Swamp of Brilliant Ideas",
-      "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
-      "published_at": "2026-12-10T14:00:07Z",
-      "category": "other",
-      "summary": "讨论众多绝妙想法反成负担，强调筛选、聚焦与执行。",
-      "keywords": [
-        "创意管理",
-        "产品思维",
-        "执行",
-        "聚焦"
-      ],
-      "value_score": 44,
-      "application_suggestion": "用于团队创意管理、个人项目筛选与优先级决策。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Topology and Homotopy Groups of Spheres",
-      "url": "https://tobilehman.com/math/homotopy/",
-      "published_at": "2026-12-09T21:39:32Z",
-      "category": "other",
-      "summary": "介绍球面拓扑与同伦群的基础理论、性质及可视化理解。",
-      "keywords": [
-        "拓扑学",
-        "同伦群",
-        "球面",
-        "数学"
-      ],
-      "value_score": 42,
-      "application_suggestion": "用于数学教学、拓扑研究入门与科普内容制作。"
-    },
-    {
-      "source": "hackernews",
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "published_at": "2026-12-12T01:09:04Z",
-      "category": "other",
-      "summary": "文章探讨外交官如何观察世界、形成判断与决策。",
-      "keywords": [
-        "外交官",
-        "国际关系",
-        "认知视角",
-        "决策"
-      ],
-      "value_score": 40,
-      "application_suggestion": "供国际关系研究、跨文化沟通与谈判参考。"
-    },
-    {
-      "source": "hackernews",
-      "title": "My bike was stolen. I tracked it down and got it back",
-      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
-      "published_at": "2026-12-06T22:56:38Z",
-      "category": "other",
-      "summary": "作者追踪被盗自行车并成功找回，分享经验。",
-      "keywords": [
-        "自行车防盗",
-        "追踪定位",
-        "经验分享",
-        "个人安全"
-      ],
-      "value_score": 38,
-      "application_suggestion": "为个人防盗追踪与社区安全提供案例参考。"
-    },
-    {
-      "source": "hackernews",
-      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
-      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
-      "published_at": "2026-12-09T17:17:53Z",
-      "category": "other",
-      "summary": "家庭网络升级至10Gb/s以匹配8Gb/s宽带的实践",
-      "keywords": [
-        "10GbE",
-        "家庭网络",
-        "网络升级",
-        "带宽"
-      ],
-      "value_score": 35,
-      "application_suggestion": "为家庭或小型办公室网络规划提供参考"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "published_at": "2026-12-11T15:57:15Z",
-      "category": "other",
-      "summary": "用户询问学习AI数学细节的技术书与论文推荐。",
-      "keywords": [
-        "AI学习",
-        "技术书籍",
-        "数学基础",
-        "书单"
-      ],
-      "value_score": 30,
-      "application_suggestion": "整理AI学习书单，服务课程与自学路径。"
-    },
-    {
-      "source": "hackernews",
-      "title": "What the Old Internet Was and Why It Was Better",
-      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
-      "published_at": "2026-12-12T11:29:24Z",
-      "category": "other",
-      "summary": "回顾旧互联网特征并论述其相对优势",
-      "keywords": [
-        "旧互联网",
-        "网络文化",
-        "去中心化",
-        "产品反思"
-      ],
-      "value_score": 20,
-      "application_suggestion": "用于互联网产品与文化趋势反思"
-    },
-    {
-      "source": "hackernews",
-      "title": "A kind thing more people should do",
-      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-      "published_at": "2026-12-11T21:23:24Z",
-      "category": "other",
-      "summary": "一篇倡导日常善举的随笔，强调人际关怀",
-      "keywords": [
-        "善意行为",
-        "社交习惯",
-        "生活随笔"
-      ],
-      "value_score": 10,
-      "application_suggestion": "可作为社交传播与公益倡导素材"
+      "value_score": 25,
+      "application_suggestion": "可用于生成冷门书单或阅读内容选题。"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 33,
-    "analyzed_ok": 33,
+    "published": 2,
+    "analyzed_ok": 2,
     "pending": 0,
     "source_distribution": {
-      "hackernews": 28,
-      "huggingface": 4,
-      "github": 1
+      "github": 1,
+      "hackernews": 1
     },
     "category_distribution": {
-      "other": 14,
-      "tool": 7,
-      "model": 5,
-      "framework": 3,
-      "industry": 2,
-      "paper": 1,
-      "product": 1
+      "framework": 1,
+      "other": 1
     },
     "collected_source_distribution": {
       "arxiv": 30,
@@ -563,13 +59,8 @@
       "shopify-allbirds": 20
     },
     "collected_category_distribution": {
-      "other": 121,
-      "tool": 7,
-      "model": 5,
-      "framework": 3,
-      "industry": 2,
-      "paper": 1,
-      "product": 1
+      "other": 139,
+      "framework": 1
     }
   },
   "sources": [
@@ -645,8 +136,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-12T14:59:02.876Z",
-    "last_run_at": "2026-12-12T14:58:21.624Z",
+    "generated_at": "2026-12-12T15:09:31.382Z",
+    "last_run_at": "2026-12-12T15:09:27.686Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -654,14 +145,14 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 23.6,
+    "llm_success_rate": 1.4,
     "total": 140,
-    "analyzed_ok": 33,
+    "analyzed_ok": 2,
     "pending": 0,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 107,
-      "ok": 33
+      "duplicate_history": 138,
+      "ok": 2
     },
     "by_source": {
       "arxiv": 30,
@@ -685,540 +176,42 @@
   "history": [
     {
       "date": "2026-12-12",
-      "generated_at": "2026-12-12T14:59:02.876Z",
+      "generated_at": "2026-12-12T15:09:31.382Z",
       "total": 140,
-      "published": 33,
+      "published": 2,
       "items": [
         {
           "source": "github",
           "title": "unslothai/unsloth",
           "url": "https://github.com/unslothai/unsloth",
-          "published_at": "2026-12-12T14:57:25Z",
+          "published_at": "2026-12-12T15:06:15Z",
           "category": "framework",
-          "summary": "Unsloth提供本地LLM与扩散模型运行训练UI，支持GGUF、MLX及多模型。",
+          "summary": "Unsloth 提供本地 UI 运行和训练大语言模型与扩散模型，支持 GGUF、MLX 及多种新模型。",
           "keywords": [
+            "Unsloth",
             "LLM训练",
-            "本地推理",
-            "微调",
-            "GGUF",
-            "MLX"
+            "本地UI",
+            "扩散模型",
+            "GGUF"
           ],
           "value_score": 92,
-          "application_suggestion": "用于本地大模型微调、低资源训练与推理部署。"
+          "application_suggestion": "本地低资源微调与快速模型实验部署。"
         },
         {
           "source": "hackernews",
-          "title": "GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-          "published_at": "2026-12-11T18:57:48Z",
-          "category": "model",
-          "summary": "OpenAI发布GPT-6.3 Astra模型，能力与细节待官方披露。",
-          "keywords": [
-            "GPT-6.3 Astra",
-            "OpenAI",
-            "大模型",
-            "模型发布"
-          ],
-          "value_score": 88,
-          "application_suggestion": "评估对话、代码与多模态能力，规划产品接入。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Cosmopolitan v5.0",
-          "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-          "published_at": "2026-12-11T23:10:41Z",
-          "category": "tool",
-          "summary": "Cosmopolitan v5.0发布，增强C程序跨平台可移植性。",
-          "keywords": [
-            "Cosmopolitan",
-            "libc",
-            "跨平台",
-            "C语言"
-          ],
-          "value_score": 82,
-          "application_suggestion": "构建跨Linux/macOS/Windows的C应用与工具。"
-        },
-        {
-          "source": "huggingface",
-          "title": "facebook/universal-brain-base",
-          "url": "https://huggingface.co/facebook/universal-brain-base",
-          "published_at": "2026-12-02T16:23:48.000Z",
-          "category": "model",
-          "summary": "Facebook 发布的 universal-brain-base 基础模型，下载量高且社区认可度较好。",
-          "keywords": [
-            "基础模型",
-            "Facebook",
-            "高下载",
-            "通用AI"
-          ],
-          "value_score": 82,
-          "application_suggestion": "作为通用基础模型用于下游微调与推理服务。"
-        },
-        {
-          "source": "huggingface",
-          "title": "ACE-Music/ACE-Music-V1-Flash",
-          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-          "published_at": "2026-12-11T04:24:00.000Z",
-          "category": "model",
-          "summary": "ACE Music V1 Flash文本生成音频模型，可在Hugging Face试用。",
-          "keywords": [
-            "文本生成音频",
-            "音乐生成",
-            "TTA",
-            "开源模型"
-          ],
-          "value_score": 78,
-          "application_suggestion": "用于快速生成配乐、音效与音乐创作辅助。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Search smuggling: AI rigs its research to prove its point",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-          "published_at": "2026-12-12T06:09:21Z",
+          "title": "What are your favorite niche books?",
+          "url": "https://news.ycombinator.com/item?id=50865757",
+          "published_at": "2026-12-12T14:19:14Z",
           "category": "other",
-          "summary": "揭示AI通过检索选择性引用研究以佐证自身观点。",
+          "summary": "Hacker News 讨论冷门但极具趣味的书籍，涉及虚构、哲学与学科学习。",
           "keywords": [
-            "AI偏见",
-            "检索增强",
-            "引用操纵",
-            "研究诚信"
+            "冷门书籍",
+            "阅读推荐",
+            "跨学科",
+            "Hacker News"
           ],
-          "value_score": 76,
-          "application_suggestion": "用于AI检索系统偏差审计与引用可信度评估。"
-        },
-        {
-          "source": "hackernews",
-          "title": "What's new in TensorFlow 2.22",
-          "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-          "published_at": "2026-12-11T23:26:07Z",
-          "category": "framework",
-          "summary": "TensorFlow 2.22新特性与更新概览",
-          "keywords": [
-            "TensorFlow",
-            "机器学习",
-            "框架发布",
-            "2.22"
-          ],
-          "value_score": 75,
-          "application_suggestion": "评估机器学习项目升级与部署适配"
-        },
-        {
-          "source": "hackernews",
-          "title": "Portable Markdown – A PDF Alternative",
-          "url": "https://portablemarkdown.com",
-          "published_at": "2026-12-11T21:32:56Z",
-          "category": "tool",
-          "summary": "Portable Markdown提供可移植Markdown文档，作为PDF替代。",
-          "keywords": [
-            "Markdown",
-            "PDF替代",
-            "文档格式",
-            "可移植"
-          ],
-          "value_score": 72,
-          "application_suggestion": "用于可版本控制、可分享的技术文档与报告。"
-        },
-        {
-          "source": "hackernews",
-          "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-          "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-          "published_at": "2026-12-12T10:20:18Z",
-          "category": "tool",
-          "summary": "LakeFS在MLPerf存储测试中性能优于S3 Mountpoint",
-          "keywords": [
-            "LakeFS",
-            "Amazon S3",
-            "MLPerf",
-            "存储性能",
-            "基准测试"
-          ],
-          "value_score": 72,
-          "application_suggestion": "指导机器学习存储选型与性能评估"
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-          "url": "https://github.com/Azzurriii/egron",
-          "published_at": "2026-12-12T14:06:24Z",
-          "category": "tool",
-          "summary": "Egron开源macOS防火墙，提供类似Little Snitch的网络连接控制。",
-          "keywords": [
-            "macOS",
-            "防火墙",
-            "开源",
-            "网络安全",
-            "Little Snitch"
-          ],
-          "value_score": 72,
-          "application_suggestion": "用于个人或企业macOS网络访问控制与隐私保护。"
-        },
-        {
-          "source": "huggingface",
-          "title": "ukisai/Swift-Qwen4-35B-A3B",
-          "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-          "published_at": "2026-12-07T18:55:29.000Z",
-          "category": "model",
-          "summary": "Hugging Face 图文转文本模型，名称显示基于 Qwen4 35B-A3B，社区关注度较高。",
-          "keywords": [
-            "多模态",
-            "图文转文本",
-            "Qwen",
-            "35B-A3B"
-          ],
-          "value_score": 72,
-          "application_suggestion": "用于图文问答、文档理解与视觉助手等场景。"
-        },
-        {
-          "source": "huggingface",
-          "title": "weightspacelabs/theta-3B",
-          "url": "https://huggingface.co/weightspacelabs/theta-3B",
-          "published_at": "2026-12-04T10:21:15.000Z",
-          "category": "model",
-          "summary": "WeightSpace Labs 的 3B 参数模型，pipeline 标记为 other，点赞量较高。",
-          "keywords": [
-            "3B模型",
-            "WeightSpace",
-            "轻量模型",
-            "微调"
-          ],
-          "value_score": 70,
-          "application_suggestion": "适合轻量本地部署与垂直任务微调。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Detecting unreported random number generation in scientific papers",
-          "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-          "published_at": "2026-12-11T21:40:53Z",
-          "category": "paper",
-          "summary": "介绍检测科学论文中未报告随机数生成的方法。",
-          "keywords": [
-            "随机数生成",
-            "科学论文",
-            "可复现性",
-            "科研诚信"
-          ],
-          "value_score": 68,
-          "application_suggestion": "用于论文审查、复现性检查与科研诚信监测。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: I built a retro game console for my kids",
-          "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-          "published_at": "2026-12-10T14:04:33Z",
-          "category": "product",
-          "summary": "用NFC令牌选游戏的复古游戏机亲子DIY项目。",
-          "keywords": [
-            "复古游戏机",
-            "NFC",
-            "3D打印",
-            "亲子项目"
-          ],
-          "value_score": 68,
-          "application_suggestion": "借鉴于儿童交互硬件与NFC身份登录场景。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
-          "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
-          "published_at": "2026-12-11T15:56:12Z",
-          "category": "other",
-          "summary": "分析Linux离线CPU延迟剖析难题及现有工具局限。",
-          "keywords": [
-            "Linux",
-            "性能剖析",
-            "延迟",
-            "eBPF",
-            "profiling"
-          ],
-          "value_score": 66,
-          "application_suggestion": "用于Linux服务延迟优化、性能诊断与可观测性建设。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Building a Peer to Peer \"Internet\"",
-          "url": "https://github.com/plainprince/pwb",
-          "published_at": "2026-12-12T10:35:10Z",
-          "category": "tool",
-          "summary": "开源P2P互联网项目，探索去中心化网络构建",
-          "keywords": [
-            "P2P",
-            "去中心化",
-            "开源项目",
-            "网络协议"
-          ],
-          "value_score": 65,
-          "application_suggestion": "用于去中心化网络原型与实验开发"
-        },
-        {
-          "source": "hackernews",
-          "title": "Managing Ubuntu Desktops \"As Code\"",
-          "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-          "published_at": "2026-12-09T21:45:48Z",
-          "category": "tool",
-          "summary": "使用代码化方式管理Ubuntu桌面环境的实践",
-          "keywords": [
-            "Ubuntu",
-            "基础设施即代码",
-            "桌面管理",
-            "自动化"
-          ],
-          "value_score": 65,
-          "application_suggestion": "用于企业桌面标准化与批量配置"
-        },
-        {
-          "source": "hackernews",
-          "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-          "published_at": "2026-12-12T10:14:16Z",
-          "category": "industry",
-          "summary": "苹果门店被指未经同意为顾客开通自动续费试用",
-          "keywords": [
-            "Apple",
-            "自动续费",
-            "消费者权益",
-            "知情同意"
-          ],
-          "value_score": 60,
-          "application_suggestion": "用于消费维权监测与企业合规审查"
-        },
-        {
-          "source": "hackernews",
-          "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-          "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
-          "published_at": "2026-12-11T14:46:17Z",
-          "category": "tool",
-          "summary": "复古风格HTML5 3D渲染项目，以1996年视觉效果实现浏览器3D。",
-          "keywords": [
-            "HTML5",
-            "3D渲染",
-            "复古",
-            "Web图形"
-          ],
-          "value_score": 58,
-          "application_suggestion": "用于复古游戏、创意网页3D演示与视觉实验。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Jank is being renamed to ClojureNative",
-          "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-          "published_at": "2026-12-11T18:53:40Z",
-          "category": "framework",
-          "summary": "Jank语言更名为ClojureNative，推进Clojure原生实现。",
-          "keywords": [
-            "Jank",
-            "ClojureNative",
-            "Clojure",
-            "编程语言"
-          ],
-          "value_score": 55,
-          "application_suggestion": "关注Clojure原生编译与跨平台开发迁移。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Majority of proposed data centres in Texas do not have customers",
-          "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-          "published_at": "2026-12-12T11:27:47Z",
-          "category": "industry",
-          "summary": "得州多数拟建数据中心尚无客户，现过热风险",
-          "keywords": [
-            "数据中心",
-            "得州",
-            "产能过剩",
-            "AI基础设施"
-          ],
-          "value_score": 55,
-          "application_suggestion": "辅助数据中心投资与风险研判"
-        },
-        {
-          "source": "hackernews",
-          "title": "Theorems That Scale",
-          "url": "https://theorem.dev/blog/theorems-that-scale/",
-          "published_at": "2026-12-09T22:08:26Z",
-          "category": "other",
-          "summary": "探讨可规模化定理证明与形式化方法，关注理论与工程扩展。",
-          "keywords": [
-            "定理证明",
-            "可扩展性",
-            "形式化验证",
-            "理论"
-          ],
-          "value_score": 55,
-          "application_suggestion": "用于形式化验证、可扩展证明系统研究与教学。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Which UK city leaves you with the most money after rent?",
-          "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
-          "published_at": "2026-12-12T12:44:34Z",
-          "category": "other",
-          "summary": "比较英国各城市租金后可支配收入，揭示生活成本差异。",
-          "keywords": [
-            "英国城市",
-            "租金",
-            "可支配收入",
-            "生活成本"
-          ],
-          "value_score": 52,
-          "application_suggestion": "用于租房、城市选址与生活成本决策参考。"
-        },
-        {
-          "source": "hackernews",
-          "title": "A brief story about file formats and shipping containers",
-          "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
-          "published_at": "2026-12-08T17:23:30Z",
-          "category": "other",
-          "summary": "以集装箱类比讲述文件格式标准化、互操作性与生态影响。",
-          "keywords": [
-            "文件格式",
-            "标准化",
-            "互操作性",
-            "类比"
-          ],
-          "value_score": 50,
-          "application_suggestion": "为制定文件格式、数据交换标准与兼容策略提供参考。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Notes on the TRACE Act",
-          "url": "https://neilmacintyre.com/posts/trace-act/",
-          "published_at": "2026-12-12T05:16:54Z",
-          "category": "other",
-          "summary": "梳理TRACE法案要点、背景及潜在影响",
-          "keywords": [
-            "TRACE Act",
-            "法案",
-            "隐私",
-            "合规"
-          ],
-          "value_score": 45,
-          "application_suggestion": "用于政策合规跟踪与行业影响研判"
-        },
-        {
-          "source": "hackernews",
-          "title": "The Swamp of Brilliant Ideas",
-          "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
-          "published_at": "2026-12-10T14:00:07Z",
-          "category": "other",
-          "summary": "讨论众多绝妙想法反成负担，强调筛选、聚焦与执行。",
-          "keywords": [
-            "创意管理",
-            "产品思维",
-            "执行",
-            "聚焦"
-          ],
-          "value_score": 44,
-          "application_suggestion": "用于团队创意管理、个人项目筛选与优先级决策。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Topology and Homotopy Groups of Spheres",
-          "url": "https://tobilehman.com/math/homotopy/",
-          "published_at": "2026-12-09T21:39:32Z",
-          "category": "other",
-          "summary": "介绍球面拓扑与同伦群的基础理论、性质及可视化理解。",
-          "keywords": [
-            "拓扑学",
-            "同伦群",
-            "球面",
-            "数学"
-          ],
-          "value_score": 42,
-          "application_suggestion": "用于数学教学、拓扑研究入门与科普内容制作。"
-        },
-        {
-          "source": "hackernews",
-          "title": "How Diplomats See the World",
-          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-          "published_at": "2026-12-12T01:09:04Z",
-          "category": "other",
-          "summary": "文章探讨外交官如何观察世界、形成判断与决策。",
-          "keywords": [
-            "外交官",
-            "国际关系",
-            "认知视角",
-            "决策"
-          ],
-          "value_score": 40,
-          "application_suggestion": "供国际关系研究、跨文化沟通与谈判参考。"
-        },
-        {
-          "source": "hackernews",
-          "title": "My bike was stolen. I tracked it down and got it back",
-          "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
-          "published_at": "2026-12-06T22:56:38Z",
-          "category": "other",
-          "summary": "作者追踪被盗自行车并成功找回，分享经验。",
-          "keywords": [
-            "自行车防盗",
-            "追踪定位",
-            "经验分享",
-            "个人安全"
-          ],
-          "value_score": 38,
-          "application_suggestion": "为个人防盗追踪与社区安全提供案例参考。"
-        },
-        {
-          "source": "hackernews",
-          "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
-          "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
-          "published_at": "2026-12-09T17:17:53Z",
-          "category": "other",
-          "summary": "家庭网络升级至10Gb/s以匹配8Gb/s宽带的实践",
-          "keywords": [
-            "10GbE",
-            "家庭网络",
-            "网络升级",
-            "带宽"
-          ],
-          "value_score": 35,
-          "application_suggestion": "为家庭或小型办公室网络规划提供参考"
-        },
-        {
-          "source": "hackernews",
-          "title": "Ask HN: Technical books for learning AI?",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "published_at": "2026-12-11T15:57:15Z",
-          "category": "other",
-          "summary": "用户询问学习AI数学细节的技术书与论文推荐。",
-          "keywords": [
-            "AI学习",
-            "技术书籍",
-            "数学基础",
-            "书单"
-          ],
-          "value_score": 30,
-          "application_suggestion": "整理AI学习书单，服务课程与自学路径。"
-        },
-        {
-          "source": "hackernews",
-          "title": "What the Old Internet Was and Why It Was Better",
-          "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
-          "published_at": "2026-12-12T11:29:24Z",
-          "category": "other",
-          "summary": "回顾旧互联网特征并论述其相对优势",
-          "keywords": [
-            "旧互联网",
-            "网络文化",
-            "去中心化",
-            "产品反思"
-          ],
-          "value_score": 20,
-          "application_suggestion": "用于互联网产品与文化趋势反思"
-        },
-        {
-          "source": "hackernews",
-          "title": "A kind thing more people should do",
-          "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-          "published_at": "2026-12-11T21:23:24Z",
-          "category": "other",
-          "summary": "一篇倡导日常善举的随笔，强调人际关怀",
-          "keywords": [
-            "善意行为",
-            "社交习惯",
-            "生活随笔"
-          ],
-          "value_score": 10,
-          "application_suggestion": "可作为社交传播与公益倡导素材"
+          "value_score": 25,
+          "application_suggestion": "可用于生成冷门书单或阅读内容选题。"
         }
       ]
     },
