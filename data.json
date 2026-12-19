@@ -1,221 +1,56 @@
 {
-  "generated_at": "2026-12-19T05:31:02.897Z",
+  "generated_at": "2026-12-19T05:47:59.622Z",
   "collected": 140,
-  "published": 12,
+  "published": 2,
   "items": [
     {
       "source": "github",
       "title": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "published_at": "2026-12-19T05:26:22Z",
+      "published_at": "2026-12-19T05:46:44Z",
       "category": "framework",
-      "summary": "本地高效训练与运行LLM及扩散模型的开源框架。",
+      "summary": "开源工具，支持本地运行与训练LLM及扩散模型，兼容GGUF、MLX、Qwen4、DeepSeek-V4.1等。",
       "keywords": [
-        "LLM训练",
-        "本地部署",
+        "本地训练",
+        "LLM",
+        "扩散模型",
         "GGUF",
-        "MLX",
-        "扩散模型"
+        "MLX"
       ],
-      "value_score": 88,
-      "application_suggestion": "用于低成本微调大模型与本地推理部署。"
-    },
-    {
-      "source": "huggingface",
-      "title": "Comfy-Org/Direct3D-v3",
-      "url": "https://huggingface.co/Comfy-Org/Direct3D-v3",
-      "published_at": "2026-12-03T16:38:36.000Z",
-      "category": "model",
-      "summary": "Comfy-Org 图像转3D模型，下载6.3万、点赞359，关注度高。",
-      "keywords": [
-        "图像转3D",
-        "Image-to-3D",
-        "3D生成",
-        "ComfyUI"
-      ],
-      "value_score": 86,
-      "application_suggestion": "用于电商商品3D建模、游戏资产或AR内容快速生成。"
+      "value_score": 90,
+      "application_suggestion": "本地私有化部署大模型微调、低成本实验与模型量化评测"
     },
     {
       "source": "hackernews",
-      "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
-      "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
-      "published_at": "2026-12-16T16:23:24Z",
-      "category": "paper",
-      "summary": "交互式论文展示从零生成Transformer层。",
-      "keywords": [
-        "Transformer",
-        "交互论文",
-        "模型构建",
-        "DAWG"
-      ],
-      "value_score": 78,
-      "application_suggestion": "用于Transformer教学与架构理解可视化。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Muse Video 2",
-      "url": "https://dev.meta.ai/models/muse-video",
-      "published_at": "2026-12-19T01:23:13Z",
-      "category": "model",
-      "summary": "Meta发布Muse Video 2视频生成模型。",
-      "keywords": [
-        "视频生成",
-        "Meta",
-        "Muse Video 2",
-        "多模态"
-      ],
-      "value_score": 75,
-      "application_suggestion": "用于视频创作、营销素材生成与内容生产。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "published_at": "2026-12-19T01:45:19Z",
-      "category": "industry",
-      "summary": "Anthropic宣布扩大AI研究安全防护措施。",
-      "keywords": [
-        "AI安全",
-        "Anthropic",
-        "研究监管",
-        "防护措施"
-      ],
-      "value_score": 70,
-      "application_suggestion": "用于AI安全合规评估与研究风险管控参考。"
-    },
-    {
-      "source": "huggingface",
-      "title": "naklecha/caramel-2",
-      "url": "https://huggingface.co/naklecha/caramel-2",
-      "published_at": "2026-12-16T01:37:18.000Z",
-      "category": "model",
-      "summary": "Hugging Face 文本转语音模型，下载3690、点赞278，热度较高。",
-      "keywords": [
-        "文本转语音",
-        "TTS",
-        "语音合成",
-        "Hugging Face"
-      ],
-      "value_score": 70,
-      "application_suggestion": "用于语音播报、有声内容生成或客服语音合成。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
-      "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
-      "published_at": "2026-12-16T06:12:51Z",
-      "category": "paper",
-      "summary": "对购物中心超声波设备进行实地调查分析。",
-      "keywords": [
-        "超声波",
-        "隐私",
-        "购物中心",
-        "音频追踪"
-      ],
-      "value_score": 65,
-      "application_suggestion": "用于线下空间音频信号与隐私风险检测。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "published_at": "2026-12-19T03:07:18Z",
-      "category": "other",
-      "summary": "讨论在Anthropic预训练研究限制下如何助力开源模型。",
-      "keywords": [
-        "开源模型",
-        "预训练",
-        "社区讨论",
-        "Anthropic"
-      ],
-      "value_score": 60,
-      "application_suggestion": "可作为开源AI社区参与路径的参考。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Paper Simulation for Robotics",
-      "url": "https://github.com/leanmcp/papersolver",
-      "published_at": "2026-12-16T01:26:33Z",
-      "category": "tool",
-      "summary": "面向机器人学的纸张模拟求解工具。",
-      "keywords": [
-        "机器人",
-        "仿真",
-        "纸张模拟",
-        "求解器"
-      ],
-      "value_score": 60,
-      "application_suggestion": "用于机器人操作纸张类物体仿真训练。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "published_at": "2026-12-19T01:31:44Z",
+      "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+      "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+      "published_at": "2026-12-16T18:57:19Z",
       "category": "product",
-      "summary": "Cyberpunk 2077在M5 Max MacBook Linux上达70fps。",
+      "summary": "欧洲推出微型廉价电动SUV Microverdi，对标Slate Truck，主打城市短途出行。",
       "keywords": [
-        "游戏性能",
-        "Linux",
-        "M5 Max",
-        "MacBook",
-        "Cyberpunk"
+        "微型电动车",
+        "Microverdi",
+        "Microlino",
+        "欧洲市场",
+        "低成本"
       ],
-      "value_score": 55,
-      "application_suggestion": "评估苹果芯片游戏性能与Linux兼容性。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Computing an inverse modulo a power of two",
-      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-      "published_at": "2026-12-15T21:20:18Z",
-      "category": "other",
-      "summary": "讲解模2的幂的逆元计算方法。",
-      "keywords": [
-        "模运算",
-        "逆元",
-        "算法",
-        "数论"
-      ],
-      "value_score": 50,
-      "application_suggestion": "用于密码学、哈希与底层算法实现参考。"
-    },
-    {
-      "source": "hackernews",
-      "title": "1970s Houseplants",
-      "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
-      "published_at": "2026-12-16T02:56:19Z",
-      "category": "other",
-      "summary": "回顾1970年代室内植物风潮。",
-      "keywords": [
-        "室内植物",
-        "1970年代",
-        "复古文化"
-      ],
-      "value_score": 15,
-      "application_suggestion": "仅作文化怀旧与设计灵感参考。"
+      "value_score": 28,
+      "application_suggestion": "可用于城市短途出行与低价电动车市场竞品分析"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 12,
-    "analyzed_ok": 12,
+    "published": 2,
+    "analyzed_ok": 2,
     "pending": 0,
     "source_distribution": {
-      "hackernews": 9,
-      "huggingface": 2,
-      "github": 1
+      "github": 1,
+      "hackernews": 1
     },
     "category_distribution": {
-      "model": 3,
-      "other": 3,
-      "paper": 2,
       "framework": 1,
-      "industry": 1,
-      "product": 1,
-      "tool": 1
+      "product": 1
     },
     "collected_source_distribution": {
       "arxiv": 30,
@@ -225,13 +60,9 @@
       "shopify-allbirds": 20
     },
     "collected_category_distribution": {
-      "other": 131,
-      "model": 3,
-      "paper": 2,
+      "other": 138,
       "framework": 1,
-      "industry": 1,
-      "product": 1,
-      "tool": 1
+      "product": 1
     }
   },
   "sources": [
@@ -307,8 +138,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-19T05:31:02.897Z",
-    "last_run_at": "2026-12-19T05:30:53.806Z",
+    "generated_at": "2026-12-19T05:47:59.622Z",
+    "last_run_at": "2026-12-19T05:47:55.957Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -316,14 +147,14 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 8.6,
+    "llm_success_rate": 1.4,
     "total": 140,
-    "analyzed_ok": 12,
+    "analyzed_ok": 2,
     "pending": 0,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 128,
-      "ok": 12
+      "duplicate_history": 138,
+      "ok": 2
     },
     "by_source": {
       "arxiv": 30,
@@ -347,202 +178,43 @@
   "history": [
     {
       "date": "2026-12-19",
-      "generated_at": "2026-12-19T05:31:02.897Z",
+      "generated_at": "2026-12-19T05:47:59.622Z",
       "total": 140,
-      "published": 12,
+      "published": 2,
       "items": [
         {
           "source": "github",
           "title": "unslothai/unsloth",
           "url": "https://github.com/unslothai/unsloth",
-          "published_at": "2026-12-19T05:26:22Z",
+          "published_at": "2026-12-19T05:46:44Z",
           "category": "framework",
-          "summary": "本地高效训练与运行LLM及扩散模型的开源框架。",
+          "summary": "开源工具，支持本地运行与训练LLM及扩散模型，兼容GGUF、MLX、Qwen4、DeepSeek-V4.1等。",
           "keywords": [
-            "LLM训练",
-            "本地部署",
+            "本地训练",
+            "LLM",
+            "扩散模型",
             "GGUF",
-            "MLX",
-            "扩散模型"
+            "MLX"
           ],
-          "value_score": 88,
-          "application_suggestion": "用于低成本微调大模型与本地推理部署。"
-        },
-        {
-          "source": "huggingface",
-          "title": "Comfy-Org/Direct3D-v3",
-          "url": "https://huggingface.co/Comfy-Org/Direct3D-v3",
-          "published_at": "2026-12-03T16:38:36.000Z",
-          "category": "model",
-          "summary": "Comfy-Org 图像转3D模型，下载6.3万、点赞359，关注度高。",
-          "keywords": [
-            "图像转3D",
-            "Image-to-3D",
-            "3D生成",
-            "ComfyUI"
-          ],
-          "value_score": 86,
-          "application_suggestion": "用于电商商品3D建模、游戏资产或AR内容快速生成。"
+          "value_score": 90,
+          "application_suggestion": "本地私有化部署大模型微调、低成本实验与模型量化评测"
         },
         {
           "source": "hackernews",
-          "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
-          "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
-          "published_at": "2026-12-16T16:23:24Z",
-          "category": "paper",
-          "summary": "交互式论文展示从零生成Transformer层。",
-          "keywords": [
-            "Transformer",
-            "交互论文",
-            "模型构建",
-            "DAWG"
-          ],
-          "value_score": 78,
-          "application_suggestion": "用于Transformer教学与架构理解可视化。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Muse Video 2",
-          "url": "https://dev.meta.ai/models/muse-video",
-          "published_at": "2026-12-19T01:23:13Z",
-          "category": "model",
-          "summary": "Meta发布Muse Video 2视频生成模型。",
-          "keywords": [
-            "视频生成",
-            "Meta",
-            "Muse Video 2",
-            "多模态"
-          ],
-          "value_score": 75,
-          "application_suggestion": "用于视频创作、营销素材生成与内容生产。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Expanding our safeguards on AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "published_at": "2026-12-19T01:45:19Z",
-          "category": "industry",
-          "summary": "Anthropic宣布扩大AI研究安全防护措施。",
-          "keywords": [
-            "AI安全",
-            "Anthropic",
-            "研究监管",
-            "防护措施"
-          ],
-          "value_score": 70,
-          "application_suggestion": "用于AI安全合规评估与研究风险管控参考。"
-        },
-        {
-          "source": "huggingface",
-          "title": "naklecha/caramel-2",
-          "url": "https://huggingface.co/naklecha/caramel-2",
-          "published_at": "2026-12-16T01:37:18.000Z",
-          "category": "model",
-          "summary": "Hugging Face 文本转语音模型，下载3690、点赞278，热度较高。",
-          "keywords": [
-            "文本转语音",
-            "TTS",
-            "语音合成",
-            "Hugging Face"
-          ],
-          "value_score": 70,
-          "application_suggestion": "用于语音播报、有声内容生成或客服语音合成。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Ultrasonic Investigations in Shopping Centres (2024)",
-          "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
-          "published_at": "2026-12-16T06:12:51Z",
-          "category": "paper",
-          "summary": "对购物中心超声波设备进行实地调查分析。",
-          "keywords": [
-            "超声波",
-            "隐私",
-            "购物中心",
-            "音频追踪"
-          ],
-          "value_score": 65,
-          "application_suggestion": "用于线下空间音频信号与隐私风险检测。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Ask HN: How can one help improve open models?",
-          "url": "https://news.ycombinator.com/item?id=50960937",
-          "published_at": "2026-12-19T03:07:18Z",
-          "category": "other",
-          "summary": "讨论在Anthropic预训练研究限制下如何助力开源模型。",
-          "keywords": [
-            "开源模型",
-            "预训练",
-            "社区讨论",
-            "Anthropic"
-          ],
-          "value_score": 60,
-          "application_suggestion": "可作为开源AI社区参与路径的参考。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Paper Simulation for Robotics",
-          "url": "https://github.com/leanmcp/papersolver",
-          "published_at": "2026-12-16T01:26:33Z",
-          "category": "tool",
-          "summary": "面向机器人学的纸张模拟求解工具。",
-          "keywords": [
-            "机器人",
-            "仿真",
-            "纸张模拟",
-            "求解器"
-          ],
-          "value_score": 60,
-          "application_suggestion": "用于机器人操作纸张类物体仿真训练。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-          "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-          "published_at": "2026-12-19T01:31:44Z",
+          "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+          "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+          "published_at": "2026-12-16T18:57:19Z",
           "category": "product",
-          "summary": "Cyberpunk 2077在M5 Max MacBook Linux上达70fps。",
+          "summary": "欧洲推出微型廉价电动SUV Microverdi，对标Slate Truck，主打城市短途出行。",
           "keywords": [
-            "游戏性能",
-            "Linux",
-            "M5 Max",
-            "MacBook",
-            "Cyberpunk"
+            "微型电动车",
+            "Microverdi",
+            "Microlino",
+            "欧洲市场",
+            "低成本"
           ],
-          "value_score": 55,
-          "application_suggestion": "评估苹果芯片游戏性能与Linux兼容性。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Computing an inverse modulo a power of two",
-          "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-          "published_at": "2026-12-15T21:20:18Z",
-          "category": "other",
-          "summary": "讲解模2的幂的逆元计算方法。",
-          "keywords": [
-            "模运算",
-            "逆元",
-            "算法",
-            "数论"
-          ],
-          "value_score": 50,
-          "application_suggestion": "用于密码学、哈希与底层算法实现参考。"
-        },
-        {
-          "source": "hackernews",
-          "title": "1970s Houseplants",
-          "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
-          "published_at": "2026-12-16T02:56:19Z",
-          "category": "other",
-          "summary": "回顾1970年代室内植物风潮。",
-          "keywords": [
-            "室内植物",
-            "1970年代",
-            "复古文化"
-          ],
-          "value_score": 15,
-          "application_suggestion": "仅作文化怀旧与设计灵感参考。"
+          "value_score": 28,
+          "application_suggestion": "可用于城市短途出行与低价电动车市场竞品分析"
         }
       ]
     },
