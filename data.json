@@ -1,55 +1,652 @@
 {
-  "generated_at": "2026-12-21T06:30:12.446Z",
+  "generated_at": "2026-12-22T00:25:08.467Z",
   "collected": 140,
-  "published": 2,
+  "published": 38,
   "items": [
     {
       "source": "github",
       "title": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "published_at": "2026-12-21T06:27:47Z",
+      "published_at": "2026-12-22T00:17:14Z",
       "category": "framework",
-      "summary": "Unsloth开源框架，支持本地训练与运行大模型及扩散模型，涵盖GGUF、MLX等格式。",
+      "summary": "支持本地训练与运行LLM及扩散模型，兼容GGUF、MLX等多格式，星标8.4万。",
       "keywords": [
         "Unsloth",
-        "LLM微调",
         "本地训练",
-        "GGUF",
-        "开源框架"
+        "LLM",
+        "扩散模型",
+        "GGUF"
       ],
-      "value_score": 88,
-      "application_suggestion": "用于本地低成本微调大模型，适合个人与企业搭建私有化训练环境。"
+      "value_score": 92,
+      "application_suggestion": "用于低成本微调与本地部署开源大模型，适合个人和团队实验。"
     },
     {
       "source": "hackernews",
-      "title": "It's already too late",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "published_at": "2026-12-20T16:41:00Z",
-      "category": "other",
-      "summary": "Geohot博客文章《为时已晚》，对AI发展现状发表评论观点。",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published_at": "2026-12-21T19:36:02Z",
+      "category": "model",
+      "summary": "Anthropic发布Opus 5.6与Sonnet 5.6两款新模型及系统卡。",
       "keywords": [
-        "Geohot",
-        "AI观点",
-        "博客",
-        "行业评论"
+        "Claude Opus",
+        "Sonnet",
+        "Anthropic",
+        "模型发布"
+      ],
+      "value_score": 88,
+      "application_suggestion": "评估新模型能力，用于编码、推理与Agent场景选型。"
+    },
+    {
+      "source": "hackernews",
+      "title": "GNM – Google's new open-source 3D digital human head engine",
+      "url": "https://google.github.io/GNM/",
+      "published_at": "2026-12-21T20:41:55Z",
+      "category": "model",
+      "summary": "谷歌开源 GNM 3D 数字人头引擎，支持高保真头部建模与生成。",
+      "keywords": [
+        "GNM",
+        "3D数字人",
+        "开源",
+        "Google",
+        "头部引擎"
+      ],
+      "value_score": 88,
+      "application_suggestion": "用于数字人、虚拟主播、VR/AR 与人机交互内容生成。"
+    },
+    {
+      "source": "hackernews",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "published_at": "2026-12-21T13:56:21Z",
+      "category": "model",
+      "summary": "OpenAI的GPT-Ada辅助物理学家推进数十年难题。",
+      "keywords": [
+        "GPT-Ada",
+        "物理学",
+        "科研AI",
+        "OpenAI"
+      ],
+      "value_score": 85,
+      "application_suggestion": "用于科研假设生成、数学推导与复杂问题求解辅助。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "published_at": "2026-12-21T21:46:34Z",
+      "category": "tool",
+      "summary": "Cursor、Antigravity、Positron 被曝打开文件夹即可触发零点击 RCE。",
+      "keywords": [
+        "AI IDE",
+        "零点击RCE",
+        "安全漏洞",
+        "Cursor",
+        "Antigravity"
+      ],
+      "value_score": 85,
+      "application_suggestion": "立即排查 AI IDE 版本，禁用自动打开不可信项目。"
+    },
+    {
+      "source": "hackernews",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "published_at": "2026-12-21T15:50:02Z",
+      "category": "industry",
+      "summary": "JFrog发现skills.sh上约4000个恶意Agent技能传播Windows窃密木马。",
+      "keywords": [
+        "Agent安全",
+        "恶意技能",
+        "信息窃取",
+        "skills.sh",
+        "供应链"
+      ],
+      "value_score": 82,
+      "application_suggestion": "对Agent技能市场开展安全审计、沙箱检测与权限管控。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Apple Container",
+      "url": "https://github.com/apple/container",
+      "published_at": "2026-12-21T23:42:42Z",
+      "category": "tool",
+      "summary": "苹果开源 Container 项目，提供 macOS 上的容器运行工具。",
+      "keywords": [
+        "Apple Container",
+        "容器",
+        "macOS",
+        "开源",
+        "虚拟化"
+      ],
+      "value_score": 75,
+      "application_suggestion": "用于 macOS 本地容器开发、CI 与轻量虚拟化。"
+    },
+    {
+      "source": "huggingface",
+      "title": "HuggingFaceSwarms/SmolSwarm-9B",
+      "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+      "published_at": "2026-12-15T11:02:48.000Z",
+      "category": "model",
+      "summary": "HuggingFaceSwarms发布的9B文本生成模型，下载1468、点赞317。",
+      "keywords": [
+        "SmolSwarm",
+        "9B",
+        "文本生成",
+        "开源模型",
+        "Swarm"
+      ],
+      "value_score": 75,
+      "application_suggestion": "评估其在多智能体协作、轻量文本生成和本地部署中的效果。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "published_at": "2026-12-21T17:48:14Z",
+      "category": "product",
+      "summary": "Google Antigravity推出Android与iOS移动端。",
+      "keywords": [
+        "Google Antigravity",
+        "移动端",
+        "AI开发",
+        "Agent"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于移动端AI编程与代理工具的使用和体验评估。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Vending-Bench 3",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "published_at": "2026-12-19T02:07:57Z",
+      "category": "paper",
+      "summary": "Andon Labs发布Vending-Bench 3，用AI智能体团队经营售货企业，评测长期一致性。",
+      "keywords": [
+        "AI Agent",
+        "基准测试",
+        "长期一致性",
+        "企业自动化"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于多智能体长周期业务任务的稳定性评测与模型选型。"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "published_at": "2026-12-21T13:58:01Z",
+      "category": "product",
+      "summary": "OpenAI发布Voyager相关项目，具体功能待进一步披露。",
+      "keywords": [
+        "OpenAI",
+        "Voyager",
+        "AI产品",
+        "Agent"
+      ],
+      "value_score": 70,
+      "application_suggestion": "关注其产品形态，评估教育或代理场景应用。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "published_at": "2026-12-21T12:54:46Z",
+      "category": "paper",
+      "summary": "剑桥研究发现大脑几乎即时适应机器人第三拇指。",
+      "keywords": [
+        "脑机接口",
+        "机器人",
+        "神经可塑性",
+        "第三拇指"
+      ],
+      "value_score": 70,
+      "application_suggestion": "为外骨骼、假肢与可穿戴机器人交互设计提供参考。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "published_at": "2026-12-21T22:00:36Z",
+      "category": "industry",
+      "summary": "诉讼称Meta通过Anna's Archive传播82TB盗版书籍，用于AI模型训练。",
+      "keywords": [
+        "版权",
+        "AI训练数据",
+        "盗版",
+        "法律诉讼"
+      ],
+      "value_score": 68,
+      "application_suggestion": "评估训练数据合规风险，指导数据来源审计与授权管理。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "published_at": "2026-12-21T19:52:37Z",
+      "category": "tool",
+      "summary": "Common Traces征集上传Agent日志，加速开源LLM研究。",
+      "keywords": [
+        "Agent日志",
+        "开源数据集",
+        "LLM研究",
+        "Common Traces"
+      ],
+      "value_score": 65,
+      "application_suggestion": "上传和分析代理日志，用于模型训练与评测改进。"
+    },
+    {
+      "source": "hackernews",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "published_at": "2026-12-21T22:56:11Z",
+      "category": "industry",
+      "summary": "IACR 理事会就 AI 与开放密码学研究未来发表声明。",
+      "keywords": [
+        "IACR",
+        "AI",
+        "密码学",
+        "开放研究",
+        "政策"
+      ],
+      "value_score": 65,
+      "application_suggestion": "跟踪密码学研究治理与 AI 安全政策影响。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "published_at": "2026-12-21T09:47:28Z",
+      "category": "framework",
+      "summary": "Igalia分享Servo浏览器引擎开发进展与Web平台改进。",
+      "keywords": [
+        "Servo",
+        "浏览器引擎",
+        "Igalia",
+        "Rust",
+        "Web平台"
+      ],
+      "value_score": 60,
+      "application_suggestion": "关注Servo进展，评估嵌入式Web渲染与替代引擎方案。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "url": "https://www.cgd.pt/",
+      "published_at": "2026-12-21T20:57:27Z",
+      "category": "industry",
+      "summary": "葡萄牙最大银行遭网络攻击后关闭网站与手机应用，凸显金融系统安全风险。",
+      "keywords": [
+        "网络安全",
+        "金融",
+        "网络攻击",
+        "银行"
+      ],
+      "value_score": 60,
+      "application_suggestion": "用于金融行业安全应急预案、威胁情报与风控预警参考。"
+    },
+    {
+      "source": "hackernews",
+      "title": "The unreasonable effectiveness of affine transformations",
+      "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+      "published_at": "2026-12-21T22:14:26Z",
+      "category": "other",
+      "summary": "文章讨论仿射变换在数学与机器学习中的意外有效性。",
+      "keywords": [
+        "仿射变换",
+        "数学",
+        "机器学习",
+        "几何"
+      ],
+      "value_score": 60,
+      "application_suggestion": "启发图像配准、数据增强与模型几何解释。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "published_at": "2026-12-21T20:45:25Z",
+      "category": "other",
+      "summary": "文章建议开源AI交互轨迹而非取消订阅，推动透明研究。",
+      "keywords": [
+        "traces",
+        "开源",
+        "AI订阅",
+        "透明性"
+      ],
+      "value_score": 55,
+      "application_suggestion": "可借鉴构建开放轨迹数据集，支持模型评测研究。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Opus 5.6 can't write a tokenizer",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "published_at": "2026-12-21T23:34:20Z",
+      "category": "model",
+      "summary": "用户展示Opus 5.6无法正确实现分词器，反映模型在精细算法任务上的能力边界。",
+      "keywords": [
+        "Claude",
+        "Tokenizer",
+        "能力评测",
+        "大模型"
+      ],
+      "value_score": 55,
+      "application_suggestion": "用于模型能力边界评估与编码类任务的模型选型参考。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "url": "https://abixb.github.io/hindsight/",
+      "published_at": "2026-12-21T00:43:56Z",
+      "category": "tool",
+      "summary": "HTML 工具 Hindsight 可解析并展示 HN 用户评论历史。",
+      "keywords": [
+        "Hacker News",
+        "评论分析",
+        "HTML工具",
+        "Hindsight",
+        "开源"
+      ],
+      "value_score": 55,
+      "application_suggestion": "分析 HN 用户观点、历史发言与社区画像。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "published_at": "2026-12-21T19:10:16Z",
+      "category": "industry",
+      "summary": "Nvidia与SpaceXSI加入前沿模型论坛，参与前沿AI安全与治理协作。",
+      "keywords": [
+        "AI治理",
+        "前沿模型论坛",
+        "安全",
+        "Nvidia"
+      ],
+      "value_score": 50,
+      "application_suggestion": "跟踪AI治理联盟动态，评估合规要求与产业合作关系。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "published_at": "2026-12-21T17:05:56Z",
+      "category": "product",
+      "summary": "Pi推出Roam相关产品，具体功能与形态信息有限。",
+      "keywords": [
+        "Pi",
+        "Roam",
+        "AI助手",
+        "产品发布"
       ],
       "value_score": 45,
-      "application_suggestion": "可作为AI行业趋势讨论与观点素材，供研究参考。"
+      "application_suggestion": "关注个人AI助手的新交互形态与移动场景。"
+    },
+    {
+      "source": "hackernews",
+      "title": "A protein-folding expert would like a word with mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "published_at": "2026-12-21T14:31:34Z",
+      "category": "other",
+      "summary": "Quanta报道称蛋白质折叠专家呼吁数学家参与，探讨数学与结构生物学的交叉难题。",
+      "keywords": [
+        "蛋白质折叠",
+        "数学",
+        "交叉学科",
+        "AI4Science"
+      ],
+      "value_score": 45,
+      "application_suggestion": "可为AI4Science跨学科研究与算法设计提供理论启发。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Starship Flight 16",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "published_at": "2026-12-21T21:10:34Z",
+      "category": "industry",
+      "summary": "SpaceX星舰第16次飞行试验相关信息发布，商业航天持续推进。",
+      "keywords": [
+        "SpaceX",
+        "星舰",
+        "航天",
+        "试飞"
+      ],
+      "value_score": 35,
+      "application_suggestion": "跟踪商业航天进展，评估发射服务与卫星产业链机会。"
+    },
+    {
+      "source": "hackernews",
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "url": "https://support.apple.com/en-us/150285",
+      "published_at": "2026-12-21T20:56:46Z",
+      "category": "product",
+      "summary": "苹果发布 macOS Golden Gate 27.3.1 系统更新。",
+      "keywords": [
+        "macOS",
+        "Golden Gate",
+        "系统更新",
+        "Apple"
+      ],
+      "value_score": 35,
+      "application_suggestion": "关注安全修复与兼容性，评估企业终端升级。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "published_at": "2026-12-21T18:24:44Z",
+      "category": "tool",
+      "summary": "Git发布2.98版本，带来性能优化与新功能更新，并附官方亮点解读。",
+      "keywords": [
+        "Git",
+        "版本控制",
+        "开源",
+        "版本更新"
+      ],
+      "value_score": 30,
+      "application_suggestion": "研发团队可评估升级，提升代码仓库性能与协作效率。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Old Intel Datasheets Are a Mess",
+      "url": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
+      "published_at": "2026-12-19T20:42:17Z",
+      "category": "other",
+      "summary": "文章回顾旧英特尔数据手册混乱问题，分析技术文档可读性。",
+      "keywords": [
+        "Intel",
+        "数据手册",
+        "技术文档",
+        "历史"
+      ],
+      "value_score": 30,
+      "application_suggestion": "为硬件文档整理、归档与可读性改进提供参考。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Darktable 5.8",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "published_at": "2026-12-21T14:25:54Z",
+      "category": "tool",
+      "summary": "开源RAW图像处理软件Darktable发布5.8版本，带来新功能与性能改进。",
+      "keywords": [
+        "Darktable",
+        "开源软件",
+        "图像处理",
+        "RAW"
+      ],
+      "value_score": 28,
+      "application_suggestion": "可用于替代商业修图软件，搭建开源影像处理流程。"
+    },
+    {
+      "source": "hackernews",
+      "title": "An Update from the GameMaker Team",
+      "url": "https://gamemaker.io/en/blog/gamemaker-team-update",
+      "published_at": "2026-12-21T23:26:51Z",
+      "category": "product",
+      "summary": "GameMaker 团队发布产品与团队动态更新公告。",
+      "keywords": [
+        "GameMaker",
+        "游戏引擎",
+        "团队更新",
+        "公告"
+      ],
+      "value_score": 25,
+      "application_suggestion": "跟踪游戏引擎生态变化，评估项目迁移或升级。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "published_at": "2026-12-21T18:23:27Z",
+      "category": "other",
+      "summary": "牛津发现失传的约翰·勒卡雷中篇小说，含乔治·斯迈利这一经典角色。",
+      "keywords": [
+        "文学",
+        "出版",
+        "档案发现",
+        "勒卡雷"
+      ],
+      "value_score": 14,
+      "application_suggestion": "出版与文化遗产领域的选题参考，实用价值有限。"
+    },
+    {
+      "source": "hackernews",
+      "title": "A cheating scandal at the world stone skimming championship",
+      "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+      "published_at": "2026-12-16T13:05:58Z",
+      "category": "other",
+      "summary": "世界打水漂锦标赛曝作弊丑闻，引发赛事公平讨论。",
+      "keywords": [
+        "打水漂",
+        "作弊",
+        "体育",
+        "赛事"
+      ],
+      "value_score": 10,
+      "application_suggestion": "作为赛事反作弊与规则设计案例参考。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1",
+      "url": "https://www.allbirds.com/products/womens-wool-runner-mizzles-light-grey-natural-white",
+      "published_at": "2026-12-21T09:01:07-08:00",
+      "category": "product",
+      "summary": "Allbirds女款羊毛跑鞋Mizzles，浅灰配色，售价62美元，限量款。",
+      "keywords": [
+        "Allbirds",
+        "羊毛跑鞋",
+        "女款",
+        "电商商品",
+        "限量"
+      ],
+      "value_score": 6,
+      "application_suggestion": "用于商品信息抽取与电商价格监控测试。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Men's Strider - Medium Grey (Blizzard Sole)",
+      "url": "https://www.allbirds.com/products/mens-strider-medium-grey",
+      "published_at": "2026-12-21T08:56:28-08:00",
+      "category": "product",
+      "summary": "Allbirds男款Strider中灰鞋，售价130美元，树纤维材质，可退货。",
+      "keywords": [
+        "Allbirds",
+        "Strider",
+        "男款",
+        "树纤维",
+        "电商商品"
+      ],
+      "value_score": 5,
+      "application_suggestion": "用于电商商品目录整理与材质属性识别。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Women's Wool Cruiser Slip On - Natural White (Natural White Sole)",
+      "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-natural-white",
+      "published_at": "2026-12-21T08:56:16-08:00",
+      "category": "product",
+      "summary": "Allbirds女款羊毛一脚蹬，自然白，售价80美元，经典款。",
+      "keywords": [
+        "Allbirds",
+        "羊毛鞋",
+        "女款",
+        "一脚蹬",
+        "电商商品"
+      ],
+      "value_score": 5,
+      "application_suggestion": "用于商品标题规范化和库存状态监控。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole)",
+      "url": "https://www.allbirds.com/products/mens-wool-cruiser-slip-on-medium-grey",
+      "published_at": "2026-12-21T08:56:07-08:00",
+      "category": "product",
+      "summary": "Allbirds男款羊毛一脚蹬，中灰，售价100美元，经典款。",
+      "keywords": [
+        "Allbirds",
+        "羊毛鞋",
+        "男款",
+        "一脚蹬",
+        "电商商品"
+      ],
+      "value_score": 5,
+      "application_suggestion": "用于电商商品分类与价格区间分析。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Men's Cruiser - Rugged Beige (Rugged Beige Sole)",
+      "url": "https://www.allbirds.com/products/mens-cruiser-rugged-beige",
+      "published_at": "2026-12-21T08:55:54-08:00",
+      "category": "product",
+      "summary": "Allbirds男款Cruiser rugged beige，树材质，售价84美元，限量。",
+      "keywords": [
+        "Allbirds",
+        "Cruiser",
+        "男款",
+        "树材质",
+        "限量"
+      ],
+      "value_score": 5,
+      "application_suggestion": "用于商品标签解析与促销状态识别。"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Women's Tree Topper - Rustic Brown (Stony Cream Sole)",
+      "url": "https://www.allbirds.com/products/womens-tree-toppers-rustic-brown",
+      "published_at": "2026-12-21T08:55:36-08:00",
+      "category": "product",
+      "summary": "Allbirds女款Tree Topper，棕褐配色，树材质，售价115美元，限量。",
+      "keywords": [
+        "Allbirds",
+        "Tree Topper",
+        "女款",
+        "树材质",
+        "限量"
+      ],
+      "value_score": 5,
+      "application_suggestion": "用于电商商品属性抽取与限量款追踪。"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 2,
-    "analyzed_ok": 2,
+    "published": 38,
+    "analyzed_ok": 38,
     "pending": 0,
     "source_distribution": {
+      "hackernews": 30,
+      "shopify-allbirds": 6,
       "github": 1,
-      "hackernews": 1
+      "huggingface": 1
     },
     "category_distribution": {
-      "framework": 1,
-      "other": 1
+      "product": 11,
+      "industry": 6,
+      "other": 6,
+      "tool": 6,
+      "model": 5,
+      "framework": 2,
+      "paper": 2
     },
     "collected_source_distribution": {
       "arxiv": 30,
@@ -59,8 +656,13 @@
       "shopify-allbirds": 21
     },
     "collected_category_distribution": {
-      "other": 139,
-      "framework": 1
+      "other": 108,
+      "product": 11,
+      "industry": 6,
+      "tool": 6,
+      "model": 5,
+      "framework": 2,
+      "paper": 2
     }
   },
   "sources": [
@@ -136,8 +738,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-21T06:30:12.446Z",
-    "last_run_at": "2026-12-21T06:30:09.604Z",
+    "generated_at": "2026-12-22T00:25:08.467Z",
+    "last_run_at": "2026-12-22T00:24:35.981Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -145,14 +747,14 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 1.4,
+    "llm_success_rate": 27.1,
     "total": 140,
-    "analyzed_ok": 2,
+    "analyzed_ok": 38,
     "pending": 0,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 138,
-      "ok": 2
+      "duplicate_history": 102,
+      "ok": 38
     },
     "by_source": {
       "arxiv": 30,
@@ -174,6 +776,637 @@
     "cost_note": "公开数据不包含账单明细；实际 Token 与实际费用仅在私有运行状态提供时展示，估算值会明确标注。"
   },
   "history": [
+    {
+      "date": "2026-12-22",
+      "generated_at": "2026-12-22T00:25:08.467Z",
+      "total": 140,
+      "published": 38,
+      "items": [
+        {
+          "source": "github",
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "published_at": "2026-12-22T00:17:14Z",
+          "category": "framework",
+          "summary": "支持本地训练与运行LLM及扩散模型，兼容GGUF、MLX等多格式，星标8.4万。",
+          "keywords": [
+            "Unsloth",
+            "本地训练",
+            "LLM",
+            "扩散模型",
+            "GGUF"
+          ],
+          "value_score": 92,
+          "application_suggestion": "用于低成本微调与本地部署开源大模型，适合个人和团队实验。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "published_at": "2026-12-21T19:36:02Z",
+          "category": "model",
+          "summary": "Anthropic发布Opus 5.6与Sonnet 5.6两款新模型及系统卡。",
+          "keywords": [
+            "Claude Opus",
+            "Sonnet",
+            "Anthropic",
+            "模型发布"
+          ],
+          "value_score": 88,
+          "application_suggestion": "评估新模型能力，用于编码、推理与Agent场景选型。"
+        },
+        {
+          "source": "hackernews",
+          "title": "GNM – Google's new open-source 3D digital human head engine",
+          "url": "https://google.github.io/GNM/",
+          "published_at": "2026-12-21T20:41:55Z",
+          "category": "model",
+          "summary": "谷歌开源 GNM 3D 数字人头引擎，支持高保真头部建模与生成。",
+          "keywords": [
+            "GNM",
+            "3D数字人",
+            "开源",
+            "Google",
+            "头部引擎"
+          ],
+          "value_score": 88,
+          "application_suggestion": "用于数字人、虚拟主播、VR/AR 与人机交互内容生成。"
+        },
+        {
+          "source": "hackernews",
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics/",
+          "published_at": "2026-12-21T13:56:21Z",
+          "category": "model",
+          "summary": "OpenAI的GPT-Ada辅助物理学家推进数十年难题。",
+          "keywords": [
+            "GPT-Ada",
+            "物理学",
+            "科研AI",
+            "OpenAI"
+          ],
+          "value_score": 85,
+          "application_suggestion": "用于科研假设生成、数学推导与复杂问题求解辅助。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+          "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+          "published_at": "2026-12-21T21:46:34Z",
+          "category": "tool",
+          "summary": "Cursor、Antigravity、Positron 被曝打开文件夹即可触发零点击 RCE。",
+          "keywords": [
+            "AI IDE",
+            "零点击RCE",
+            "安全漏洞",
+            "Cursor",
+            "Antigravity"
+          ],
+          "value_score": 85,
+          "application_suggestion": "立即排查 AI IDE 版本，禁用自动打开不可信项目。"
+        },
+        {
+          "source": "hackernews",
+          "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "published_at": "2026-12-21T15:50:02Z",
+          "category": "industry",
+          "summary": "JFrog发现skills.sh上约4000个恶意Agent技能传播Windows窃密木马。",
+          "keywords": [
+            "Agent安全",
+            "恶意技能",
+            "信息窃取",
+            "skills.sh",
+            "供应链"
+          ],
+          "value_score": 82,
+          "application_suggestion": "对Agent技能市场开展安全审计、沙箱检测与权限管控。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Apple Container",
+          "url": "https://github.com/apple/container",
+          "published_at": "2026-12-21T23:42:42Z",
+          "category": "tool",
+          "summary": "苹果开源 Container 项目，提供 macOS 上的容器运行工具。",
+          "keywords": [
+            "Apple Container",
+            "容器",
+            "macOS",
+            "开源",
+            "虚拟化"
+          ],
+          "value_score": 75,
+          "application_suggestion": "用于 macOS 本地容器开发、CI 与轻量虚拟化。"
+        },
+        {
+          "source": "huggingface",
+          "title": "HuggingFaceSwarms/SmolSwarm-9B",
+          "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+          "published_at": "2026-12-15T11:02:48.000Z",
+          "category": "model",
+          "summary": "HuggingFaceSwarms发布的9B文本生成模型，下载1468、点赞317。",
+          "keywords": [
+            "SmolSwarm",
+            "9B",
+            "文本生成",
+            "开源模型",
+            "Swarm"
+          ],
+          "value_score": 75,
+          "application_suggestion": "评估其在多智能体协作、轻量文本生成和本地部署中的效果。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Google Antigravity on Android and iOS",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "published_at": "2026-12-21T17:48:14Z",
+          "category": "product",
+          "summary": "Google Antigravity推出Android与iOS移动端。",
+          "keywords": [
+            "Google Antigravity",
+            "移动端",
+            "AI开发",
+            "Agent"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于移动端AI编程与代理工具的使用和体验评估。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Vending-Bench 3",
+          "url": "https://andonlabs.com/evals/vending-bench-3",
+          "published_at": "2026-12-19T02:07:57Z",
+          "category": "paper",
+          "summary": "Andon Labs发布Vending-Bench 3，用AI智能体团队经营售货企业，评测长期一致性。",
+          "keywords": [
+            "AI Agent",
+            "基准测试",
+            "长期一致性",
+            "企业自动化"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于多智能体长周期业务任务的稳定性评测与模型选型。"
+        },
+        {
+          "source": "hackernews",
+          "title": "OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/",
+          "published_at": "2026-12-21T13:58:01Z",
+          "category": "product",
+          "summary": "OpenAI发布Voyager相关项目，具体功能待进一步披露。",
+          "keywords": [
+            "OpenAI",
+            "Voyager",
+            "AI产品",
+            "Agent"
+          ],
+          "value_score": 70,
+          "application_suggestion": "关注其产品形态，评估教育或代理场景应用。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+          "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+          "published_at": "2026-12-21T12:54:46Z",
+          "category": "paper",
+          "summary": "剑桥研究发现大脑几乎即时适应机器人第三拇指。",
+          "keywords": [
+            "脑机接口",
+            "机器人",
+            "神经可塑性",
+            "第三拇指"
+          ],
+          "value_score": 70,
+          "application_suggestion": "为外骨骼、假肢与可穿戴机器人交互设计提供参考。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+          "published_at": "2026-12-21T22:00:36Z",
+          "category": "industry",
+          "summary": "诉讼称Meta通过Anna's Archive传播82TB盗版书籍，用于AI模型训练。",
+          "keywords": [
+            "版权",
+            "AI训练数据",
+            "盗版",
+            "法律诉讼"
+          ],
+          "value_score": 68,
+          "application_suggestion": "评估训练数据合规风险，指导数据来源审计与授权管理。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org/",
+          "published_at": "2026-12-21T19:52:37Z",
+          "category": "tool",
+          "summary": "Common Traces征集上传Agent日志，加速开源LLM研究。",
+          "keywords": [
+            "Agent日志",
+            "开源数据集",
+            "LLM研究",
+            "Common Traces"
+          ],
+          "value_score": 65,
+          "application_suggestion": "上传和分析代理日志，用于模型训练与评测改进。"
+        },
+        {
+          "source": "hackernews",
+          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "published_at": "2026-12-21T22:56:11Z",
+          "category": "industry",
+          "summary": "IACR 理事会就 AI 与开放密码学研究未来发表声明。",
+          "keywords": [
+            "IACR",
+            "AI",
+            "密码学",
+            "开放研究",
+            "政策"
+          ],
+          "value_score": 65,
+          "application_suggestion": "跟踪密码学研究治理与 AI 安全政策影响。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Working on Servo and improving the web platform for everyone",
+          "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+          "published_at": "2026-12-21T09:47:28Z",
+          "category": "framework",
+          "summary": "Igalia分享Servo浏览器引擎开发进展与Web平台改进。",
+          "keywords": [
+            "Servo",
+            "浏览器引擎",
+            "Igalia",
+            "Rust",
+            "Web平台"
+          ],
+          "value_score": 60,
+          "application_suggestion": "关注Servo进展，评估嵌入式Web渲染与替代引擎方案。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Portugal's largest bank shuts website and app after cyberattack",
+          "url": "https://www.cgd.pt/",
+          "published_at": "2026-12-21T20:57:27Z",
+          "category": "industry",
+          "summary": "葡萄牙最大银行遭网络攻击后关闭网站与手机应用，凸显金融系统安全风险。",
+          "keywords": [
+            "网络安全",
+            "金融",
+            "网络攻击",
+            "银行"
+          ],
+          "value_score": 60,
+          "application_suggestion": "用于金融行业安全应急预案、威胁情报与风控预警参考。"
+        },
+        {
+          "source": "hackernews",
+          "title": "The unreasonable effectiveness of affine transformations",
+          "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+          "published_at": "2026-12-21T22:14:26Z",
+          "category": "other",
+          "summary": "文章讨论仿射变换在数学与机器学习中的意外有效性。",
+          "keywords": [
+            "仿射变换",
+            "数学",
+            "机器学习",
+            "几何"
+          ],
+          "value_score": 60,
+          "application_suggestion": "启发图像配准、数据增强与模型几何解释。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Don't cancel your subscriptions, open-source your traces",
+          "url": "https://www.jonat.li/writing/share-your-traces",
+          "published_at": "2026-12-21T20:45:25Z",
+          "category": "other",
+          "summary": "文章建议开源AI交互轨迹而非取消订阅，推动透明研究。",
+          "keywords": [
+            "traces",
+            "开源",
+            "AI订阅",
+            "透明性"
+          ],
+          "value_score": 55,
+          "application_suggestion": "可借鉴构建开放轨迹数据集，支持模型评测研究。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Opus 5.6 can't write a tokenizer",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "published_at": "2026-12-21T23:34:20Z",
+          "category": "model",
+          "summary": "用户展示Opus 5.6无法正确实现分词器，反映模型在精细算法任务上的能力边界。",
+          "keywords": [
+            "Claude",
+            "Tokenizer",
+            "能力评测",
+            "大模型"
+          ],
+          "value_score": 55,
+          "application_suggestion": "用于模型能力边界评估与编码类任务的模型选型参考。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: I built an HTML tool that decodes HN comment history",
+          "url": "https://abixb.github.io/hindsight/",
+          "published_at": "2026-12-21T00:43:56Z",
+          "category": "tool",
+          "summary": "HTML 工具 Hindsight 可解析并展示 HN 用户评论历史。",
+          "keywords": [
+            "Hacker News",
+            "评论分析",
+            "HTML工具",
+            "Hindsight",
+            "开源"
+          ],
+          "value_score": 55,
+          "application_suggestion": "分析 HN 用户观点、历史发言与社区画像。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+          "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+          "published_at": "2026-12-21T19:10:16Z",
+          "category": "industry",
+          "summary": "Nvidia与SpaceXSI加入前沿模型论坛，参与前沿AI安全与治理协作。",
+          "keywords": [
+            "AI治理",
+            "前沿模型论坛",
+            "安全",
+            "Nvidia"
+          ],
+          "value_score": 50,
+          "application_suggestion": "跟踪AI治理联盟动态，评估合规要求与产业合作关系。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Pi Roam",
+          "url": "https://pi.dev/roam",
+          "published_at": "2026-12-21T17:05:56Z",
+          "category": "product",
+          "summary": "Pi推出Roam相关产品，具体功能与形态信息有限。",
+          "keywords": [
+            "Pi",
+            "Roam",
+            "AI助手",
+            "产品发布"
+          ],
+          "value_score": 45,
+          "application_suggestion": "关注个人AI助手的新交互形态与移动场景。"
+        },
+        {
+          "source": "hackernews",
+          "title": "A protein-folding expert would like a word with mathematicians",
+          "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+          "published_at": "2026-12-21T14:31:34Z",
+          "category": "other",
+          "summary": "Quanta报道称蛋白质折叠专家呼吁数学家参与，探讨数学与结构生物学的交叉难题。",
+          "keywords": [
+            "蛋白质折叠",
+            "数学",
+            "交叉学科",
+            "AI4Science"
+          ],
+          "value_score": 45,
+          "application_suggestion": "可为AI4Science跨学科研究与算法设计提供理论启发。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16",
+          "published_at": "2026-12-21T21:10:34Z",
+          "category": "industry",
+          "summary": "SpaceX星舰第16次飞行试验相关信息发布，商业航天持续推进。",
+          "keywords": [
+            "SpaceX",
+            "星舰",
+            "航天",
+            "试飞"
+          ],
+          "value_score": 35,
+          "application_suggestion": "跟踪商业航天进展，评估发射服务与卫星产业链机会。"
+        },
+        {
+          "source": "hackernews",
+          "title": "macOS Golden Gate 27.3.1 Released",
+          "url": "https://support.apple.com/en-us/150285",
+          "published_at": "2026-12-21T20:56:46Z",
+          "category": "product",
+          "summary": "苹果发布 macOS Golden Gate 27.3.1 系统更新。",
+          "keywords": [
+            "macOS",
+            "Golden Gate",
+            "系统更新",
+            "Apple"
+          ],
+          "value_score": 35,
+          "application_suggestion": "关注安全修复与兼容性，评估企业终端升级。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Git 2.98",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "published_at": "2026-12-21T18:24:44Z",
+          "category": "tool",
+          "summary": "Git发布2.98版本，带来性能优化与新功能更新，并附官方亮点解读。",
+          "keywords": [
+            "Git",
+            "版本控制",
+            "开源",
+            "版本更新"
+          ],
+          "value_score": 30,
+          "application_suggestion": "研发团队可评估升级，提升代码仓库性能与协作效率。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Old Intel Datasheets Are a Mess",
+          "url": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
+          "published_at": "2026-12-19T20:42:17Z",
+          "category": "other",
+          "summary": "文章回顾旧英特尔数据手册混乱问题，分析技术文档可读性。",
+          "keywords": [
+            "Intel",
+            "数据手册",
+            "技术文档",
+            "历史"
+          ],
+          "value_score": 30,
+          "application_suggestion": "为硬件文档整理、归档与可读性改进提供参考。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Darktable 5.8",
+          "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+          "published_at": "2026-12-21T14:25:54Z",
+          "category": "tool",
+          "summary": "开源RAW图像处理软件Darktable发布5.8版本，带来新功能与性能改进。",
+          "keywords": [
+            "Darktable",
+            "开源软件",
+            "图像处理",
+            "RAW"
+          ],
+          "value_score": 28,
+          "application_suggestion": "可用于替代商业修图软件，搭建开源影像处理流程。"
+        },
+        {
+          "source": "hackernews",
+          "title": "An Update from the GameMaker Team",
+          "url": "https://gamemaker.io/en/blog/gamemaker-team-update",
+          "published_at": "2026-12-21T23:26:51Z",
+          "category": "product",
+          "summary": "GameMaker 团队发布产品与团队动态更新公告。",
+          "keywords": [
+            "GameMaker",
+            "游戏引擎",
+            "团队更新",
+            "公告"
+          ],
+          "value_score": 25,
+          "application_suggestion": "跟踪游戏引擎生态变化，评估项目迁移或升级。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+          "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+          "published_at": "2026-12-21T18:23:27Z",
+          "category": "other",
+          "summary": "牛津发现失传的约翰·勒卡雷中篇小说，含乔治·斯迈利这一经典角色。",
+          "keywords": [
+            "文学",
+            "出版",
+            "档案发现",
+            "勒卡雷"
+          ],
+          "value_score": 14,
+          "application_suggestion": "出版与文化遗产领域的选题参考，实用价值有限。"
+        },
+        {
+          "source": "hackernews",
+          "title": "A cheating scandal at the world stone skimming championship",
+          "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+          "published_at": "2026-12-16T13:05:58Z",
+          "category": "other",
+          "summary": "世界打水漂锦标赛曝作弊丑闻，引发赛事公平讨论。",
+          "keywords": [
+            "打水漂",
+            "作弊",
+            "体育",
+            "赛事"
+          ],
+          "value_score": 10,
+          "application_suggestion": "作为赛事反作弊与规则设计案例参考。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1",
+          "url": "https://www.allbirds.com/products/womens-wool-runner-mizzles-light-grey-natural-white",
+          "published_at": "2026-12-21T09:01:07-08:00",
+          "category": "product",
+          "summary": "Allbirds女款羊毛跑鞋Mizzles，浅灰配色，售价62美元，限量款。",
+          "keywords": [
+            "Allbirds",
+            "羊毛跑鞋",
+            "女款",
+            "电商商品",
+            "限量"
+          ],
+          "value_score": 6,
+          "application_suggestion": "用于商品信息抽取与电商价格监控测试。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Men's Strider - Medium Grey (Blizzard Sole)",
+          "url": "https://www.allbirds.com/products/mens-strider-medium-grey",
+          "published_at": "2026-12-21T08:56:28-08:00",
+          "category": "product",
+          "summary": "Allbirds男款Strider中灰鞋，售价130美元，树纤维材质，可退货。",
+          "keywords": [
+            "Allbirds",
+            "Strider",
+            "男款",
+            "树纤维",
+            "电商商品"
+          ],
+          "value_score": 5,
+          "application_suggestion": "用于电商商品目录整理与材质属性识别。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Women's Wool Cruiser Slip On - Natural White (Natural White Sole)",
+          "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-natural-white",
+          "published_at": "2026-12-21T08:56:16-08:00",
+          "category": "product",
+          "summary": "Allbirds女款羊毛一脚蹬，自然白，售价80美元，经典款。",
+          "keywords": [
+            "Allbirds",
+            "羊毛鞋",
+            "女款",
+            "一脚蹬",
+            "电商商品"
+          ],
+          "value_score": 5,
+          "application_suggestion": "用于商品标题规范化和库存状态监控。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole)",
+          "url": "https://www.allbirds.com/products/mens-wool-cruiser-slip-on-medium-grey",
+          "published_at": "2026-12-21T08:56:07-08:00",
+          "category": "product",
+          "summary": "Allbirds男款羊毛一脚蹬，中灰，售价100美元，经典款。",
+          "keywords": [
+            "Allbirds",
+            "羊毛鞋",
+            "男款",
+            "一脚蹬",
+            "电商商品"
+          ],
+          "value_score": 5,
+          "application_suggestion": "用于电商商品分类与价格区间分析。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Men's Cruiser - Rugged Beige (Rugged Beige Sole)",
+          "url": "https://www.allbirds.com/products/mens-cruiser-rugged-beige",
+          "published_at": "2026-12-21T08:55:54-08:00",
+          "category": "product",
+          "summary": "Allbirds男款Cruiser rugged beige，树材质，售价84美元，限量。",
+          "keywords": [
+            "Allbirds",
+            "Cruiser",
+            "男款",
+            "树材质",
+            "限量"
+          ],
+          "value_score": 5,
+          "application_suggestion": "用于商品标签解析与促销状态识别。"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Women's Tree Topper - Rustic Brown (Stony Cream Sole)",
+          "url": "https://www.allbirds.com/products/womens-tree-toppers-rustic-brown",
+          "published_at": "2026-12-21T08:55:36-08:00",
+          "category": "product",
+          "summary": "Allbirds女款Tree Topper，棕褐配色，树材质，售价115美元，限量。",
+          "keywords": [
+            "Allbirds",
+            "Tree Topper",
+            "女款",
+            "树材质",
+            "限量"
+          ],
+          "value_score": 5,
+          "application_suggestion": "用于电商商品属性抽取与限量款追踪。"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "generated_at": "2026-12-21T06:30:12.446Z",
@@ -1918,95 +3151,6 @@
           ],
           "value_score": 92,
           "application_suggestion": "低成本微调、本地部署大模型与扩散模型，适合个人和团队实验。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "generated_at": "2026-12-08T11:22:44.968Z",
-      "total": 140,
-      "published": 5,
-      "items": [
-        {
-          "source": "github",
-          "title": "unslothai/unsloth",
-          "url": "https://github.com/unslothai/unsloth",
-          "published_at": "2026-12-08T11:21:54Z",
-          "category": "framework",
-          "summary": "本地运行和训练LLM与扩散模型的UI，支持GGUF、MLX及多模型。",
-          "keywords": [
-            "Unsloth",
-            "LLM微调",
-            "本地UI",
-            "GGUF",
-            "扩散模型"
-          ],
-          "value_score": 86,
-          "application_suggestion": "本地低资源微调与部署大模型及扩散模型"
-        },
-        {
-          "source": "hackernews",
-          "title": "Asked coding agents to record the problems while working, they recorded nothing",
-          "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-          "published_at": "2026-12-08T07:52:09Z",
-          "category": "framework",
-          "summary": "总结编码智能体的9种工程模式，提升AI辅助开发的可靠性。",
-          "keywords": [
-            "coding agents",
-            "harness engineering",
-            "可靠性",
-            "AI辅助开发"
-          ],
-          "value_score": 80,
-          "application_suggestion": "用于设计编码智能体工作流与可靠性评估"
-        },
-        {
-          "source": "huggingface",
-          "title": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
-          "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
-          "published_at": "2026-12-04T23:25:21.000Z",
-          "category": "model",
-          "summary": "基于Qwen4-35B-A3B的多语言修复LoRA模型，支持图文转文本。",
-          "keywords": [
-            "Qwen4",
-            "LoRA",
-            "多语言",
-            "image-text-to-text"
-          ],
-          "value_score": 70,
-          "application_suggestion": "多语言图文理解与模型修复微调实验"
-        },
-        {
-          "source": "hackernews",
-          "title": "So all software is free as in money now?",
-          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-          "published_at": "2026-12-07T08:43:46Z",
-          "category": "industry",
-          "summary": "探讨AI时代软件是否趋于免费，并分析其对商业模式的影响。",
-          "keywords": [
-            "软件定价",
-            "AI",
-            "商业模式",
-            "开源"
-          ],
-          "value_score": 58,
-          "application_suggestion": "评估AI时代软件定价策略与商业模式变化"
-        },
-        {
-          "source": "hackernews",
-          "title": "Nokia Composer in 512 Bytes",
-          "url": "https://zserge.com/posts/nokia/",
-          "published_at": "2026-12-06T11:42:08Z",
-          "category": "other",
-          "summary": "用512字节实现诺基亚作曲器，展示极致代码压缩技巧。",
-          "keywords": [
-            "Nokia Composer",
-            "512 bytes",
-            "demoscene",
-            "code golf"
-          ],
-          "value_score": 42,
-          "application_suggestion": "用于学习代码压缩与极限编程示例"
         }
       ]
     }
