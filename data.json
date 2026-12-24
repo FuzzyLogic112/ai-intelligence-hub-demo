@@ -1,103 +1,644 @@
 {
-  "generated_at": "2026-12-23T06:39:30.033Z",
+  "generated_at": "2026-12-24T00:24:49.967Z",
   "collected": 140,
-  "published": 4,
+  "published": 37,
   "items": [
     {
       "source": "github",
       "title": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "published_at": "2026-12-23T06:38:37Z",
+      "published_at": "2026-12-24T00:23:35Z",
       "category": "framework",
-      "summary": "开源框架，支持本地运行与训练LLM及扩散模型，兼容GGUF、MLX及多款主流模型，星标极高。",
+      "summary": "开源框架，支持GGUF/MLX格式本地训练与运行LLM及扩散模型，GitHub获8.5万星。",
       "keywords": [
         "LLM微调",
         "本地训练",
         "GGUF",
-        "开源框架",
-        "扩散模型"
+        "MLX",
+        "开源框架"
       ],
-      "value_score": 93,
-      "application_suggestion": "用于低成本微调开源大模型、本地部署与显存优化训练"
+      "value_score": 88,
+      "application_suggestion": "个人或小团队本地低成本微调与部署大模型实验"
     },
     {
       "source": "hackernews",
-      "title": "JP Morgan AI Tracker report [pdf]",
-      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-      "published_at": "2026-12-23T05:03:17Z",
-      "category": "industry",
-      "summary": "摩根大通AI追踪报告，梳理AI行业投资、商业化与市场趋势，具行业研究参考价值。",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "published_at": "2026-12-23T13:43:24Z",
+      "category": "tool",
+      "summary": "Inferrax 是基于 Rust 与 Metal 4.1 的 LLM 推理引擎，可在 23 GiB 显存内运行 95B MoE 模型。",
       "keywords": [
-        "JP Morgan",
-        "AI报告",
-        "行业趋势",
-        "投资",
-        "市场"
+        "Inferrax",
+        "Rust",
+        "Metal",
+        "MoE",
+        "推理引擎"
+      ],
+      "value_score": 85,
+      "application_suggestion": "在 Apple Silicon 本地部署大 MoE 模型进行私有推理"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ironies of Automation [pdf]",
+      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+      "published_at": "2026-12-23T21:53:41Z",
+      "category": "paper",
+      "summary": "经典论文《自动化的讽刺》讨论自动化依赖、人工监控与技能退化等系统性问题。",
+      "keywords": [
+        "自动化",
+        "人因工程",
+        "技能退化",
+        "监控",
+        "经典论文"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于自动化系统设计、人机协作与告警监控培训。"
+    },
+    {
+      "source": "huggingface",
+      "title": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "published_at": "2026-12-01T12:44:53.000Z",
+      "category": "model",
+      "summary": "智谱zai-org发布的GLM-5.4文本生成模型，HuggingFace获533个点赞。",
+      "keywords": [
+        "GLM-5.4",
+        "文本生成",
+        "大模型",
+        "智谱"
+      ],
+      "value_score": 82,
+      "application_suggestion": "接入中文对话、内容生成与Agent类应用"
+    },
+    {
+      "source": "hackernews",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "published_at": "2026-12-23T19:56:25Z",
+      "category": "tool",
+      "summary": "比较Firecracker与GVisor在AI Agent沙箱中的隔离、性能与适用场景。",
+      "keywords": [
+        "Firecracker",
+        "GVisor",
+        "AI Agent",
+        "沙箱",
+        "隔离"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于选择AI Agent代码执行沙箱，评估隔离与性能。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "published_at": "2026-12-23T20:45:35Z",
+      "category": "paper",
+      "summary": "论文证明整数分解可归约到寻找纳什均衡，连接密码学与博弈论计算复杂性。",
+      "keywords": [
+        "整数分解",
+        "纳什均衡",
+        "计算复杂性",
+        "密码学",
+        "博弈论"
       ],
       "value_score": 78,
-      "application_suggestion": "用于企业AI战略规划、投资趋势研判与行业调研"
+      "application_suggestion": "用于密码学安全性、博弈论算法与复杂性理论研究。"
     },
     {
       "source": "hackernews",
-      "title": "Finding Shakespeare in a Haystack",
-      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
-      "published_at": "2026-12-16T14:11:47Z",
-      "category": "other",
-      "summary": "一篇探讨在庞大海量文本中检索与定位莎士比亚作品的技术/数据文章，涉及语料库检索与数字人文方法。",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "published_at": "2026-12-23T16:29:20Z",
+      "category": "tool",
+      "summary": "Vectorware 展示用普通 Rust 编写代码击败优化 CUDA 的方案，证明 Rust 在 GPU 计算上的潜力。",
       "keywords": [
-        "文本检索",
-        "语料库",
-        "数字人文",
-        "Shakespeare",
-        "信息挖掘"
+        "Rust",
+        "CUDA",
+        "GPU",
+        "性能优化"
       ],
-      "value_score": 52,
-      "application_suggestion": "可用于大规模语料库检索、文本溯源与数字人文分析场景参考"
+      "value_score": 76,
+      "application_suggestion": "可参考其方法构建高性能 Rust GPU 算子"
     },
     {
       "source": "hackernews",
-      "title": "Osaka Castle spent 266 years without a keep",
-      "url": "https://jivx.com/castles",
-      "published_at": "2026-12-22T11:33:43Z",
-      "category": "other",
-      "summary": "介绍大阪城曾266年无天守阁的历史建筑趣闻，与AI技术无关，属历史文化内容。",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "published_at": "2026-12-23T06:27:34Z",
+      "category": "model",
+      "summary": "月之暗面 Moonshot 发布 Kimi 3.2 Flash 快速版模型，提供更快的推理速度，适合高频低延迟场景。",
       "keywords": [
-        "历史",
-        "建筑",
-        "大阪城",
-        "文化"
+        "Kimi",
+        "Moonshot",
+        "Flash",
+        "LLM",
+        "快速推理"
       ],
-      "value_score": 5,
-      "application_suggestion": "可作内容生成或知识库的历史文化素材"
+      "value_score": 72,
+      "application_suggestion": "接入在线客服、实时问答等低延迟场景"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "url": "https://github.com/manurueda/dardo",
+      "published_at": "2026-12-22T18:44:32Z",
+      "category": "tool",
+      "summary": "开源 Mac 语音控制代理 Dardo，本地语音识别并接入 Claude/ChatGPT 或自建模型，Rust 实现。",
+      "keywords": [
+        "Dardo",
+        "语音代理",
+        "Rust",
+        "本地语音识别",
+        "Mac"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于 Mac 本地语音助手、免手操作与个人自动化工作流。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Inference engineering for decision models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "published_at": "2026-12-23T17:15:15Z",
+      "category": "other",
+      "summary": "探讨决策模型推理工程，关注延迟、吞吐和部署优化。",
+      "keywords": [
+        "推理工程",
+        "决策模型",
+        "模型部署",
+        "性能优化"
+      ],
+      "value_score": 70,
+      "application_suggestion": "可指导决策模型生产部署的推理性能优化。"
+    },
+    {
+      "source": "hackernews",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "published_at": "2026-12-23T21:18:15Z",
+      "category": "industry",
+      "summary": "DEA新规永久允许通过远程医疗开具管制药物，影响医疗合规。",
+      "keywords": [
+        "DEA",
+        "远程医疗",
+        "管制药物",
+        "医疗政策"
+      ],
+      "value_score": 70,
+      "application_suggestion": "远程医疗平台需更新处方合规流程与身份核验。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "published_at": "2026-12-23T23:51:07Z",
+      "category": "industry",
+      "summary": "Devin 团队实测 Neon 与 Opus，指出基准测试无法反映真实工程任务表现。",
+      "keywords": [
+        "Neon",
+        "Opus",
+        "基准测试",
+        "AI编程",
+        "Devin"
+      ],
+      "value_score": 70,
+      "application_suggestion": "用于 AI 编程模型选型与真实任务评测方案设计。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "published_at": "2026-12-23T17:46:50Z",
+      "category": "tool",
+      "summary": "一个追踪 Hacker News 对各大 AI 实验室及其模型情感倾向的展示工具，可视化舆情走势。",
+      "keywords": [
+        "HN",
+        "情感分析",
+        "AI实验室",
+        "舆情追踪"
+      ],
+      "value_score": 68,
+      "application_suggestion": "用于 AI 行业竞争情报与舆情监测看板"
+    },
+    {
+      "source": "hackernews",
+      "title": "OLED ink jet printing: introduction and market status (2025)",
+      "url": "https://www.oled-info.com/oled-inkjet-printing",
+      "published_at": "2026-12-23T00:50:00Z",
+      "category": "industry",
+      "summary": "介绍 OLED 喷墨打印技术原理、产业化进展与 2025 市场现状。",
+      "keywords": [
+        "OLED",
+        "喷墨打印",
+        "显示面板",
+        "市场",
+        "产业化"
+      ],
+      "value_score": 66,
+      "application_suggestion": "用于显示面板制造技术路线与 OLED 设备市场分析。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Perplexity for Engineering",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "published_at": "2026-12-23T20:41:53Z",
+      "category": "product",
+      "summary": "Perplexity 推出面向工程领域的 AI 搜索/助手产品，辅助技术检索与开发问题求解。",
+      "keywords": [
+        "Perplexity",
+        "工程",
+        "AI搜索",
+        "技术助手"
+      ],
+      "value_score": 65,
+      "application_suggestion": "用于工程团队技术资料检索、代码与方案调研。"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Tragedy of WebRTC",
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "published_at": "2026-12-23T22:12:22Z",
+      "category": "industry",
+      "summary": "Pion 博客剖析 WebRTC 生态困境：标准复杂、实现碎片化与互操作成本高。",
+      "keywords": [
+        "WebRTC",
+        "实时通信",
+        "互操作性",
+        "标准",
+        "Pion"
+      ],
+      "value_score": 62,
+      "application_suggestion": "用于实时音视频架构选型与 WebRTC 互操作风险评估。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "published_at": "2026-12-23T20:02:11Z",
+      "category": "other",
+      "summary": "逆向解析1980年代微型芯片如何播放圣诞曲，展示芯片逆向工程。",
+      "keywords": [
+        "芯片逆向",
+        "1980s",
+        "音乐芯片",
+        "硬件分析"
+      ],
+      "value_score": 60,
+      "application_suggestion": "可用于硬件逆向教学和复古芯片研究案例。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Is technological stagnation behind construction's poor productivity?",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "published_at": "2026-12-23T14:52:28Z",
+      "category": "industry",
+      "summary": "分析建筑业生产率低下是否源于技术停滞，讨论行业创新瓶颈。",
+      "keywords": [
+        "建筑业",
+        "生产率",
+        "技术停滞",
+        "创新"
+      ],
+      "value_score": 60,
+      "application_suggestion": "可用于建筑科技创业方向与行业数字化政策分析。"
+    },
+    {
+      "source": "hackernews",
+      "title": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "published_at": "2026-12-23T23:10:10Z",
+      "category": "industry",
+      "summary": "LithoWar 文章声援 ASML，讨论半导体光刻设备与地缘政治/产业竞争。",
+      "keywords": [
+        "ASML",
+        "光刻机",
+        "半导体",
+        "地缘政治",
+        "产业竞争"
+      ],
+      "value_score": 60,
+      "application_suggestion": "用于半导体供应链与出口管制风险研判。"
+    },
+    {
+      "source": "hackernews",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "published_at": "2026-12-22T00:22:44Z",
+      "category": "industry",
+      "summary": "文章讨论 AI 编程能力提升带来的“软件奇点”，认为软件开发范式将发生根本性变化。",
+      "keywords": [
+        "软件奇点",
+        "AI编程",
+        "软件工程",
+        "趋势"
+      ],
+      "value_score": 58,
+      "application_suggestion": "可作为技术战略规划与行业趋势研判参考"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "published_at": "2026-12-23T19:26:21Z",
+      "category": "industry",
+      "summary": "用户反映 OpenAI 模型同样被削弱，即使开启 Daybreak 访问权限，也无法完成简单的 XOR 加密 CTF 挑战。",
+      "keywords": [
+        "OpenAI",
+        "模型限制",
+        "安全对齐",
+        "CTF"
+      ],
+      "value_score": 55,
+      "application_suggestion": "可作为评估模型能力退化与安全策略的参考案例"
+    },
+    {
+      "source": "huggingface",
+      "title": "sabicap/sabi-noema-1.5",
+      "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
+      "published_at": "2026-11-20T20:38:41.000Z",
+      "category": "model",
+      "summary": "sabi-noema-1.5文本生成模型，下载2245次、点赞376，属中低热度开源模型。",
+      "keywords": [
+        "文本生成",
+        "开源模型",
+        "sabi-noema"
+      ],
+      "value_score": 55,
+      "application_suggestion": "轻量文本生成任务与垂类领域微调试验"
+    },
+    {
+      "source": "hackernews",
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "published_at": "2026-12-23T20:57:30Z",
+      "category": "other",
+      "summary": "Paged Out第10期技术杂志，涵盖编程、逆向、安全等短文。",
+      "keywords": [
+        "技术杂志",
+        "Paged Out",
+        "编程",
+        "逆向工程"
+      ],
+      "value_score": 50,
+      "application_suggestion": "筛选文章用于技术阅读与团队分享。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "published_at": "2026-12-23T21:04:41Z",
+      "category": "paper",
+      "summary": "研究称运动不会导致男性心房颤动，挑战运动与房颤风险关联的常见认知。",
+      "keywords": [
+        "运动",
+        "心房颤动",
+        "男性健康",
+        "心血管"
+      ],
+      "value_score": 48,
+      "application_suggestion": "可作为运动健康科普与心血管风险沟通参考。"
+    },
+    {
+      "source": "hackernews",
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "published_at": "2026-12-23T12:33:51Z",
+      "category": "other",
+      "summary": "英国图书馆介绍UK Web Archive幕后持续工作，涉及网页归档保存。",
+      "keywords": [
+        "网页归档",
+        "数字保存",
+        "英国图书馆",
+        "文化遗产"
+      ],
+      "value_score": 45,
+      "application_suggestion": "参考其归档流程，用于网站内容长期保存。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "url": "https://news.ycombinator.com/item?id=51028704",
+      "published_at": "2026-12-23T20:49:18Z",
+      "category": "other",
+      "summary": "HN征询“一页浓缩多年所学”的书籍，涵盖技术与非技术领域。",
+      "keywords": [
+        "书籍推荐",
+        "知识浓缩",
+        "学习",
+        "Hacker News"
+      ],
+      "value_score": 40,
+      "application_suggestion": "整理高密度书籍清单，用于个人学习与知识管理。"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Technobenedictine Way",
+      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+      "published_at": "2026-12-23T19:21:30Z",
+      "category": "other",
+      "summary": "探讨技术本笃会式数字修道主义，反思技术生活与专注。",
+      "keywords": [
+        "数字修道",
+        "技术哲学",
+        "专注",
+        "Long Now"
+      ],
+      "value_score": 40,
+      "application_suggestion": "可用于数字健康与专注力产品理念讨论。"
+    },
+    {
+      "source": "hackernews",
+      "title": "What happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "published_at": "2026-12-23T17:58:39Z",
+      "category": "other",
+      "summary": "探究SkyMall域名/IP地址现状，涉及域名和网络资产变迁。",
+      "keywords": [
+        "SkyMall",
+        "IP地址",
+        "域名",
+        "网络历史"
+      ],
+      "value_score": 35,
+      "application_suggestion": "可作域名资产追踪与网络考古案例。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ono-Sendai Model 7",
+      "url": "https://runbeyondreality.com/",
+      "published_at": "2026-12-23T23:06:06Z",
+      "category": "product",
+      "summary": "Ono-Sendai Model 7 相关产品/项目页面，信息有限，需进一步核实。",
+      "keywords": [
+        "Ono-Sendai",
+        "Model 7",
+        "产品",
+        "硬件"
+      ],
+      "value_score": 35,
+      "application_suggestion": "待核实后评估是否用于硬件或终端产品调研。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "published_at": "2026-12-23T17:13:48Z",
+      "category": "other",
+      "summary": "Shellvetica 是一个趣味性互动项目，将 Shell 命令行与 Helvetica 字体概念结合，以游戏或视觉化方式呈现命令行操作。",
+      "keywords": [
+        "Shellvetica",
+        "Shell",
+        "交互项目",
+        "字体"
+      ],
+      "value_score": 25,
+      "application_suggestion": "可用于命令行教学或趣味演示的创意素材"
+    },
+    {
+      "source": "hackernews",
+      "title": "C Appreciation: Curl",
+      "url": "https://aartaka.me/curl.html",
+      "published_at": "2026-12-22T03:05:33Z",
+      "category": "other",
+      "summary": "一篇赞扬 C 语言及 curl 工具的随笔，讨论 curl 的代码风格与工程长久生命力。",
+      "keywords": [
+        "C语言",
+        "curl",
+        "工程实践"
+      ],
+      "value_score": 22,
+      "application_suggestion": "可作为 C 语言与开源工程文化学习材料"
+    },
+    {
+      "source": "hackernews",
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "published_at": "2026-12-23T07:10:24Z",
+      "category": "other",
+      "summary": "Filfre.net 发布的《博德之门 II》游戏史回顾文章，讲述这款经典 RPG 的开发与影响。",
+      "keywords": [
+        "Baldur's Gate",
+        "游戏史",
+        "RPG"
+      ],
+      "value_score": 15,
+      "application_suggestion": "可用于游戏史研究或复古游戏内容运营"
+    },
+    {
+      "source": "hackernews",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "published_at": "2026-12-23T14:00:19Z",
+      "category": "other",
+      "summary": "芬兰空军击落疑似侵犯其领空的无人机，反映北欧空域安全与反无人机态势。",
+      "keywords": [
+        "芬兰",
+        "无人机",
+        "领空安全"
+      ],
+      "value_score": 12,
+      "application_suggestion": "可作为地缘安全与反无人机领域的情报参考"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole)",
+      "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole",
+      "published_at": "2026-12-23T07:00:45-08:00",
+      "category": "other",
+      "summary": "Allbirds女款羊毛Cruiser一脚蹬，Shadow Blue配色，售价110美元。",
+      "keywords": [
+        "Allbirds",
+        "女鞋",
+        "羊毛鞋",
+        "电商"
+      ],
+      "value_score": 3,
+      "application_suggestion": "电商选品与竞品价格监测，非AI情报"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Men's Cruiser Slip On - Deep Navy (Natural White Sole)",
+      "url": "https://www.allbirds.com/products/mens-cruiser-slip-on",
+      "published_at": "2026-12-23T07:00:40-08:00",
+      "category": "other",
+      "summary": "Allbirds男款Cruiser一脚蹬，深海军蓝配色，售价70美元，有限时促销标签。",
+      "keywords": [
+        "Allbirds",
+        "男鞋",
+        "促销",
+        "电商"
+      ],
+      "value_score": 3,
+      "application_suggestion": "电商库存与折扣策略分析，非AI情报"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Men's Tree Runner - Wheat (Beige Sole)",
+      "url": "https://www.allbirds.com/products/mens-tree-runners-wheat-dark-beige",
+      "published_at": "2026-12-23T07:00:37-08:00",
+      "category": "other",
+      "summary": "Allbirds男款Tree Runner，小麦色限量版，售价100美元，含碳足迹评分。",
+      "keywords": [
+        "Allbirds",
+        "Tree Runner",
+        "限量版",
+        "跑鞋"
+      ],
+      "value_score": 3,
+      "application_suggestion": "商品SKU与标签体系分析，非AI情报"
+    },
+    {
+      "source": "shopify-allbirds",
+      "title": "Men's Wool Runner - Natural Grey (Light Grey Sole)",
+      "url": "https://www.allbirds.com/products/mens-wool-runners",
+      "published_at": "2026-12-23T07:00:35-08:00",
+      "category": "other",
+      "summary": "Allbirds男款羊毛Runner，自然灰配色，售价110美元，碳足迹评分7.07。",
+      "keywords": [
+        "Allbirds",
+        "羊毛跑鞋",
+        "碳足迹",
+        "电商"
+      ],
+      "value_score": 3,
+      "application_suggestion": "可持续商品与碳标签数据参考，非AI情报"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 4,
-    "analyzed_ok": 5,
+    "published": 37,
+    "analyzed_ok": 38,
     "pending": 0,
     "source_distribution": {
-      "hackernews": 3,
+      "hackernews": 30,
+      "shopify-allbirds": 4,
+      "huggingface": 2,
       "github": 1
     },
     "category_distribution": {
-      "other": 2,
-      "framework": 1,
-      "industry": 1
+      "other": 15,
+      "industry": 8,
+      "tool": 5,
+      "model": 3,
+      "paper": 3,
+      "product": 2,
+      "framework": 1
     },
     "collected_source_distribution": {
       "arxiv": 30,
       "github": 30,
       "hackernews": 30,
-      "huggingface": 29,
-      "shopify-allbirds": 21
+      "huggingface": 28,
+      "shopify-allbirds": 22
     },
     "collected_category_distribution": {
-      "other": 137,
-      "framework": 1,
-      "industry": 1,
-      "model": 1
+      "other": 117,
+      "industry": 8,
+      "tool": 5,
+      "model": 4,
+      "paper": 3,
+      "product": 2,
+      "framework": 1
     }
   },
   "sources": [
@@ -129,7 +670,7 @@
       "enabled": true,
       "endpoint_host": "huggingface.co",
       "limit": 30,
-      "collected_count": 29
+      "collected_count": 28
     },
     {
       "id": "arxiv",
@@ -169,12 +710,12 @@
       "enabled": true,
       "endpoint_host": "www.allbirds.com",
       "limit": 30,
-      "collected_count": 21
+      "collected_count": 22
     }
   ],
   "status": {
-    "generated_at": "2026-12-23T06:39:30.033Z",
-    "last_run_at": "2026-12-23T06:39:18.960Z",
+    "generated_at": "2026-12-24T00:24:49.967Z",
+    "last_run_at": "2026-12-24T00:24:19.156Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -182,21 +723,21 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 3.6,
+    "llm_success_rate": 27.1,
     "total": 140,
-    "analyzed_ok": 5,
+    "analyzed_ok": 38,
     "pending": 0,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 135,
-      "ok": 5
+      "duplicate_history": 102,
+      "ok": 38
     },
     "by_source": {
       "arxiv": 30,
       "github": 30,
       "hackernews": 30,
-      "huggingface": 29,
-      "shopify-allbirds": 21
+      "huggingface": 28,
+      "shopify-allbirds": 22
     },
     "provider": "",
     "model": "",
@@ -211,6 +752,613 @@
     "cost_note": "公开数据不包含账单明细；实际 Token 与实际费用仅在私有运行状态提供时展示，估算值会明确标注。"
   },
   "history": [
+    {
+      "date": "2026-12-24",
+      "generated_at": "2026-12-24T00:24:49.967Z",
+      "total": 140,
+      "published": 37,
+      "items": [
+        {
+          "source": "github",
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "published_at": "2026-12-24T00:23:35Z",
+          "category": "framework",
+          "summary": "开源框架，支持GGUF/MLX格式本地训练与运行LLM及扩散模型，GitHub获8.5万星。",
+          "keywords": [
+            "LLM微调",
+            "本地训练",
+            "GGUF",
+            "MLX",
+            "开源框架"
+          ],
+          "value_score": 88,
+          "application_suggestion": "个人或小团队本地低成本微调与部署大模型实验"
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
+          "published_at": "2026-12-23T13:43:24Z",
+          "category": "tool",
+          "summary": "Inferrax 是基于 Rust 与 Metal 4.1 的 LLM 推理引擎，可在 23 GiB 显存内运行 95B MoE 模型。",
+          "keywords": [
+            "Inferrax",
+            "Rust",
+            "Metal",
+            "MoE",
+            "推理引擎"
+          ],
+          "value_score": 85,
+          "application_suggestion": "在 Apple Silicon 本地部署大 MoE 模型进行私有推理"
+        },
+        {
+          "source": "hackernews",
+          "title": "Ironies of Automation [pdf]",
+          "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+          "published_at": "2026-12-23T21:53:41Z",
+          "category": "paper",
+          "summary": "经典论文《自动化的讽刺》讨论自动化依赖、人工监控与技能退化等系统性问题。",
+          "keywords": [
+            "自动化",
+            "人因工程",
+            "技能退化",
+            "监控",
+            "经典论文"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于自动化系统设计、人机协作与告警监控培训。"
+        },
+        {
+          "source": "huggingface",
+          "title": "zai-org/GLM-5.4",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "published_at": "2026-12-01T12:44:53.000Z",
+          "category": "model",
+          "summary": "智谱zai-org发布的GLM-5.4文本生成模型，HuggingFace获533个点赞。",
+          "keywords": [
+            "GLM-5.4",
+            "文本生成",
+            "大模型",
+            "智谱"
+          ],
+          "value_score": 82,
+          "application_suggestion": "接入中文对话、内容生成与Agent类应用"
+        },
+        {
+          "source": "hackernews",
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "published_at": "2026-12-23T19:56:25Z",
+          "category": "tool",
+          "summary": "比较Firecracker与GVisor在AI Agent沙箱中的隔离、性能与适用场景。",
+          "keywords": [
+            "Firecracker",
+            "GVisor",
+            "AI Agent",
+            "沙箱",
+            "隔离"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于选择AI Agent代码执行沙箱，评估隔离与性能。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+          "url": "https://hexagonmath.org/2612.06298v1",
+          "published_at": "2026-12-23T20:45:35Z",
+          "category": "paper",
+          "summary": "论文证明整数分解可归约到寻找纳什均衡，连接密码学与博弈论计算复杂性。",
+          "keywords": [
+            "整数分解",
+            "纳什均衡",
+            "计算复杂性",
+            "密码学",
+            "博弈论"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于密码学安全性、博弈论算法与复杂性理论研究。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Beating optimized CUDA with ordinary Rust",
+          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+          "published_at": "2026-12-23T16:29:20Z",
+          "category": "tool",
+          "summary": "Vectorware 展示用普通 Rust 编写代码击败优化 CUDA 的方案，证明 Rust 在 GPU 计算上的潜力。",
+          "keywords": [
+            "Rust",
+            "CUDA",
+            "GPU",
+            "性能优化"
+          ],
+          "value_score": 76,
+          "application_suggestion": "可参考其方法构建高性能 Rust GPU 算子"
+        },
+        {
+          "source": "hackernews",
+          "title": "Moonshot Kimi 3.2 Flash",
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "published_at": "2026-12-23T06:27:34Z",
+          "category": "model",
+          "summary": "月之暗面 Moonshot 发布 Kimi 3.2 Flash 快速版模型，提供更快的推理速度，适合高频低延迟场景。",
+          "keywords": [
+            "Kimi",
+            "Moonshot",
+            "Flash",
+            "LLM",
+            "快速推理"
+          ],
+          "value_score": 72,
+          "application_suggestion": "接入在线客服、实时问答等低延迟场景"
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+          "url": "https://github.com/manurueda/dardo",
+          "published_at": "2026-12-22T18:44:32Z",
+          "category": "tool",
+          "summary": "开源 Mac 语音控制代理 Dardo，本地语音识别并接入 Claude/ChatGPT 或自建模型，Rust 实现。",
+          "keywords": [
+            "Dardo",
+            "语音代理",
+            "Rust",
+            "本地语音识别",
+            "Mac"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于 Mac 本地语音助手、免手操作与个人自动化工作流。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Inference engineering for decision models",
+          "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+          "published_at": "2026-12-23T17:15:15Z",
+          "category": "other",
+          "summary": "探讨决策模型推理工程，关注延迟、吞吐和部署优化。",
+          "keywords": [
+            "推理工程",
+            "决策模型",
+            "模型部署",
+            "性能优化"
+          ],
+          "value_score": 70,
+          "application_suggestion": "可指导决策模型生产部署的推理性能优化。"
+        },
+        {
+          "source": "hackernews",
+          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+          "published_at": "2026-12-23T21:18:15Z",
+          "category": "industry",
+          "summary": "DEA新规永久允许通过远程医疗开具管制药物，影响医疗合规。",
+          "keywords": [
+            "DEA",
+            "远程医疗",
+            "管制药物",
+            "医疗政策"
+          ],
+          "value_score": 70,
+          "application_suggestion": "远程医疗平台需更新处方合规流程与身份核验。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "published_at": "2026-12-23T23:51:07Z",
+          "category": "industry",
+          "summary": "Devin 团队实测 Neon 与 Opus，指出基准测试无法反映真实工程任务表现。",
+          "keywords": [
+            "Neon",
+            "Opus",
+            "基准测试",
+            "AI编程",
+            "Devin"
+          ],
+          "value_score": 70,
+          "application_suggestion": "用于 AI 编程模型选型与真实任务评测方案设计。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "published_at": "2026-12-23T17:46:50Z",
+          "category": "tool",
+          "summary": "一个追踪 Hacker News 对各大 AI 实验室及其模型情感倾向的展示工具，可视化舆情走势。",
+          "keywords": [
+            "HN",
+            "情感分析",
+            "AI实验室",
+            "舆情追踪"
+          ],
+          "value_score": 68,
+          "application_suggestion": "用于 AI 行业竞争情报与舆情监测看板"
+        },
+        {
+          "source": "hackernews",
+          "title": "OLED ink jet printing: introduction and market status (2025)",
+          "url": "https://www.oled-info.com/oled-inkjet-printing",
+          "published_at": "2026-12-23T00:50:00Z",
+          "category": "industry",
+          "summary": "介绍 OLED 喷墨打印技术原理、产业化进展与 2025 市场现状。",
+          "keywords": [
+            "OLED",
+            "喷墨打印",
+            "显示面板",
+            "市场",
+            "产业化"
+          ],
+          "value_score": 66,
+          "application_suggestion": "用于显示面板制造技术路线与 OLED 设备市场分析。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Perplexity for Engineering",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+          "published_at": "2026-12-23T20:41:53Z",
+          "category": "product",
+          "summary": "Perplexity 推出面向工程领域的 AI 搜索/助手产品，辅助技术检索与开发问题求解。",
+          "keywords": [
+            "Perplexity",
+            "工程",
+            "AI搜索",
+            "技术助手"
+          ],
+          "value_score": 65,
+          "application_suggestion": "用于工程团队技术资料检索、代码与方案调研。"
+        },
+        {
+          "source": "hackernews",
+          "title": "The Tragedy of WebRTC",
+          "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+          "published_at": "2026-12-23T22:12:22Z",
+          "category": "industry",
+          "summary": "Pion 博客剖析 WebRTC 生态困境：标准复杂、实现碎片化与互操作成本高。",
+          "keywords": [
+            "WebRTC",
+            "实时通信",
+            "互操作性",
+            "标准",
+            "Pion"
+          ],
+          "value_score": 62,
+          "application_suggestion": "用于实时音视频架构选型与 WebRTC 互操作风险评估。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+          "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+          "published_at": "2026-12-23T20:02:11Z",
+          "category": "other",
+          "summary": "逆向解析1980年代微型芯片如何播放圣诞曲，展示芯片逆向工程。",
+          "keywords": [
+            "芯片逆向",
+            "1980s",
+            "音乐芯片",
+            "硬件分析"
+          ],
+          "value_score": 60,
+          "application_suggestion": "可用于硬件逆向教学和复古芯片研究案例。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Is technological stagnation behind construction's poor productivity?",
+          "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+          "published_at": "2026-12-23T14:52:28Z",
+          "category": "industry",
+          "summary": "分析建筑业生产率低下是否源于技术停滞，讨论行业创新瓶颈。",
+          "keywords": [
+            "建筑业",
+            "生产率",
+            "技术停滞",
+            "创新"
+          ],
+          "value_score": 60,
+          "application_suggestion": "可用于建筑科技创业方向与行业数字化政策分析。"
+        },
+        {
+          "source": "hackernews",
+          "title": "I Stand with ASML",
+          "url": "https://lithowar.com/stand-with-asml/",
+          "published_at": "2026-12-23T23:10:10Z",
+          "category": "industry",
+          "summary": "LithoWar 文章声援 ASML，讨论半导体光刻设备与地缘政治/产业竞争。",
+          "keywords": [
+            "ASML",
+            "光刻机",
+            "半导体",
+            "地缘政治",
+            "产业竞争"
+          ],
+          "value_score": 60,
+          "application_suggestion": "用于半导体供应链与出口管制风险研判。"
+        },
+        {
+          "source": "hackernews",
+          "title": "We are entering the software singularity",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "published_at": "2026-12-22T00:22:44Z",
+          "category": "industry",
+          "summary": "文章讨论 AI 编程能力提升带来的“软件奇点”，认为软件开发范式将发生根本性变化。",
+          "keywords": [
+            "软件奇点",
+            "AI编程",
+            "软件工程",
+            "趋势"
+          ],
+          "value_score": 58,
+          "application_suggestion": "可作为技术战略规划与行业趋势研判参考"
+        },
+        {
+          "source": "hackernews",
+          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "url": "https://news.ycombinator.com/item?id=51027707",
+          "published_at": "2026-12-23T19:26:21Z",
+          "category": "industry",
+          "summary": "用户反映 OpenAI 模型同样被削弱，即使开启 Daybreak 访问权限，也无法完成简单的 XOR 加密 CTF 挑战。",
+          "keywords": [
+            "OpenAI",
+            "模型限制",
+            "安全对齐",
+            "CTF"
+          ],
+          "value_score": 55,
+          "application_suggestion": "可作为评估模型能力退化与安全策略的参考案例"
+        },
+        {
+          "source": "huggingface",
+          "title": "sabicap/sabi-noema-1.5",
+          "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
+          "published_at": "2026-11-20T20:38:41.000Z",
+          "category": "model",
+          "summary": "sabi-noema-1.5文本生成模型，下载2245次、点赞376，属中低热度开源模型。",
+          "keywords": [
+            "文本生成",
+            "开源模型",
+            "sabi-noema"
+          ],
+          "value_score": 55,
+          "application_suggestion": "轻量文本生成任务与垂类领域微调试验"
+        },
+        {
+          "source": "hackernews",
+          "title": "Paged Out Issue #10 [pdf]",
+          "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+          "published_at": "2026-12-23T20:57:30Z",
+          "category": "other",
+          "summary": "Paged Out第10期技术杂志，涵盖编程、逆向、安全等短文。",
+          "keywords": [
+            "技术杂志",
+            "Paged Out",
+            "编程",
+            "逆向工程"
+          ],
+          "value_score": 50,
+          "application_suggestion": "筛选文章用于技术阅读与团队分享。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Exercise does not cause Atrial Fibrillation in men",
+          "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+          "published_at": "2026-12-23T21:04:41Z",
+          "category": "paper",
+          "summary": "研究称运动不会导致男性心房颤动，挑战运动与房颤风险关联的常见认知。",
+          "keywords": [
+            "运动",
+            "心房颤动",
+            "男性健康",
+            "心血管"
+          ],
+          "value_score": 48,
+          "application_suggestion": "可作为运动健康科普与心血管风险沟通参考。"
+        },
+        {
+          "source": "hackernews",
+          "title": "The UK Web Archive: continuing our work behind the scenes",
+          "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+          "published_at": "2026-12-23T12:33:51Z",
+          "category": "other",
+          "summary": "英国图书馆介绍UK Web Archive幕后持续工作，涉及网页归档保存。",
+          "keywords": [
+            "网页归档",
+            "数字保存",
+            "英国图书馆",
+            "文化遗产"
+          ],
+          "value_score": 45,
+          "application_suggestion": "参考其归档流程，用于网站内容长期保存。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Ask HN: Books where one page holds what took you years to learn?",
+          "url": "https://news.ycombinator.com/item?id=51028704",
+          "published_at": "2026-12-23T20:49:18Z",
+          "category": "other",
+          "summary": "HN征询“一页浓缩多年所学”的书籍，涵盖技术与非技术领域。",
+          "keywords": [
+            "书籍推荐",
+            "知识浓缩",
+            "学习",
+            "Hacker News"
+          ],
+          "value_score": 40,
+          "application_suggestion": "整理高密度书籍清单，用于个人学习与知识管理。"
+        },
+        {
+          "source": "hackernews",
+          "title": "The Technobenedictine Way",
+          "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+          "published_at": "2026-12-23T19:21:30Z",
+          "category": "other",
+          "summary": "探讨技术本笃会式数字修道主义，反思技术生活与专注。",
+          "keywords": [
+            "数字修道",
+            "技术哲学",
+            "专注",
+            "Long Now"
+          ],
+          "value_score": 40,
+          "application_suggestion": "可用于数字健康与专注力产品理念讨论。"
+        },
+        {
+          "source": "hackernews",
+          "title": "What happened to SkyMall's IP addresses?",
+          "url": "https://quin.fyi/posts/skymall.html",
+          "published_at": "2026-12-23T17:58:39Z",
+          "category": "other",
+          "summary": "探究SkyMall域名/IP地址现状，涉及域名和网络资产变迁。",
+          "keywords": [
+            "SkyMall",
+            "IP地址",
+            "域名",
+            "网络历史"
+          ],
+          "value_score": 35,
+          "application_suggestion": "可作域名资产追踪与网络考古案例。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Ono-Sendai Model 7",
+          "url": "https://runbeyondreality.com/",
+          "published_at": "2026-12-23T23:06:06Z",
+          "category": "product",
+          "summary": "Ono-Sendai Model 7 相关产品/项目页面，信息有限，需进一步核实。",
+          "keywords": [
+            "Ono-Sendai",
+            "Model 7",
+            "产品",
+            "硬件"
+          ],
+          "value_score": 35,
+          "application_suggestion": "待核实后评估是否用于硬件或终端产品调研。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Shellvetica",
+          "url": "https://eieio.games/shellvetica/",
+          "published_at": "2026-12-23T17:13:48Z",
+          "category": "other",
+          "summary": "Shellvetica 是一个趣味性互动项目，将 Shell 命令行与 Helvetica 字体概念结合，以游戏或视觉化方式呈现命令行操作。",
+          "keywords": [
+            "Shellvetica",
+            "Shell",
+            "交互项目",
+            "字体"
+          ],
+          "value_score": 25,
+          "application_suggestion": "可用于命令行教学或趣味演示的创意素材"
+        },
+        {
+          "source": "hackernews",
+          "title": "C Appreciation: Curl",
+          "url": "https://aartaka.me/curl.html",
+          "published_at": "2026-12-22T03:05:33Z",
+          "category": "other",
+          "summary": "一篇赞扬 C 语言及 curl 工具的随笔，讨论 curl 的代码风格与工程长久生命力。",
+          "keywords": [
+            "C语言",
+            "curl",
+            "工程实践"
+          ],
+          "value_score": 22,
+          "application_suggestion": "可作为 C 语言与开源工程文化学习材料"
+        },
+        {
+          "source": "hackernews",
+          "title": "Baldur's Gate II",
+          "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+          "published_at": "2026-12-23T07:10:24Z",
+          "category": "other",
+          "summary": "Filfre.net 发布的《博德之门 II》游戏史回顾文章，讲述这款经典 RPG 的开发与影响。",
+          "keywords": [
+            "Baldur's Gate",
+            "游戏史",
+            "RPG"
+          ],
+          "value_score": 15,
+          "application_suggestion": "可用于游戏史研究或复古游戏内容运营"
+        },
+        {
+          "source": "hackernews",
+          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+          "url": "https://yle.fi/a/74-20263893",
+          "published_at": "2026-12-23T14:00:19Z",
+          "category": "other",
+          "summary": "芬兰空军击落疑似侵犯其领空的无人机，反映北欧空域安全与反无人机态势。",
+          "keywords": [
+            "芬兰",
+            "无人机",
+            "领空安全"
+          ],
+          "value_score": 12,
+          "application_suggestion": "可作为地缘安全与反无人机领域的情报参考"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole)",
+          "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole",
+          "published_at": "2026-12-23T07:00:45-08:00",
+          "category": "other",
+          "summary": "Allbirds女款羊毛Cruiser一脚蹬，Shadow Blue配色，售价110美元。",
+          "keywords": [
+            "Allbirds",
+            "女鞋",
+            "羊毛鞋",
+            "电商"
+          ],
+          "value_score": 3,
+          "application_suggestion": "电商选品与竞品价格监测，非AI情报"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Men's Cruiser Slip On - Deep Navy (Natural White Sole)",
+          "url": "https://www.allbirds.com/products/mens-cruiser-slip-on",
+          "published_at": "2026-12-23T07:00:40-08:00",
+          "category": "other",
+          "summary": "Allbirds男款Cruiser一脚蹬，深海军蓝配色，售价70美元，有限时促销标签。",
+          "keywords": [
+            "Allbirds",
+            "男鞋",
+            "促销",
+            "电商"
+          ],
+          "value_score": 3,
+          "application_suggestion": "电商库存与折扣策略分析，非AI情报"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Men's Tree Runner - Wheat (Beige Sole)",
+          "url": "https://www.allbirds.com/products/mens-tree-runners-wheat-dark-beige",
+          "published_at": "2026-12-23T07:00:37-08:00",
+          "category": "other",
+          "summary": "Allbirds男款Tree Runner，小麦色限量版，售价100美元，含碳足迹评分。",
+          "keywords": [
+            "Allbirds",
+            "Tree Runner",
+            "限量版",
+            "跑鞋"
+          ],
+          "value_score": 3,
+          "application_suggestion": "商品SKU与标签体系分析，非AI情报"
+        },
+        {
+          "source": "shopify-allbirds",
+          "title": "Men's Wool Runner - Natural Grey (Light Grey Sole)",
+          "url": "https://www.allbirds.com/products/mens-wool-runners",
+          "published_at": "2026-12-23T07:00:35-08:00",
+          "category": "other",
+          "summary": "Allbirds男款羊毛Runner，自然灰配色，售价110美元，碳足迹评分7.07。",
+          "keywords": [
+            "Allbirds",
+            "羊毛跑鞋",
+            "碳足迹",
+            "电商"
+          ],
+          "value_score": 3,
+          "application_suggestion": "可持续商品与碳标签数据参考，非AI情报"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "generated_at": "2026-12-23T06:39:30.033Z",
@@ -2022,31 +3170,6 @@
           ],
           "value_score": 50,
           "application_suggestion": "跟踪声明原文，评估对密码学与AI安全政策的影响"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "generated_at": "2026-12-10T14:54:23.072Z",
-      "total": 140,
-      "published": 1,
-      "items": [
-        {
-          "source": "github",
-          "title": "unslothai/unsloth",
-          "url": "https://github.com/unslothai/unsloth",
-          "published_at": "2026-12-10T14:53:40Z",
-          "category": "framework",
-          "summary": "本地运行与训练大模型及扩散模型的UI工具，支持GGUF、MLX及多种新模型。",
-          "keywords": [
-            "Unsloth",
-            "本地UI",
-            "LLM训练",
-            "扩散模型",
-            "GGUF"
-          ],
-          "value_score": 88,
-          "application_suggestion": "用于本地快速微调与推理测试，适合个人开发者搭建低成本实验环境。"
         }
       ]
     }
