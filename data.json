@@ -1,628 +1,775 @@
 {
-  "generated_at": "2026-12-24T00:24:49.967Z",
+  "generated_at": "2026-12-24T06:29:18.162Z",
   "collected": 140,
-  "published": 37,
+  "published": 45,
   "items": [
     {
       "source": "github",
       "title": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "published_at": "2026-12-24T00:23:35Z",
+      "published_at": "2026-12-24T06:27:49Z",
       "category": "framework",
-      "summary": "开源框架，支持GGUF/MLX格式本地训练与运行LLM及扩散模型，GitHub获8.5万星。",
+      "summary": "Unsloth支持本地运行和训练LLM及扩散模型，兼容GGUF、MLX等。",
       "keywords": [
-        "LLM微调",
         "本地训练",
+        "LLM微调",
+        "扩散模型",
         "GGUF",
-        "MLX",
-        "开源框架"
+        "MLX"
       ],
-      "value_score": 88,
-      "application_suggestion": "个人或小团队本地低成本微调与部署大模型实验"
+      "value_score": 92,
+      "application_suggestion": "用于本地低成本微调与部署开源大模型。"
     },
     {
-      "source": "hackernews",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "published_at": "2026-12-23T13:43:24Z",
-      "category": "tool",
-      "summary": "Inferrax 是基于 Rust 与 Metal 4.1 的 LLM 推理引擎，可在 23 GiB 显存内运行 95B MoE 模型。",
+      "source": "arxiv",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "https://arxiv.org/abs/2612.39768v1",
+      "published_at": "2026-12-23T18:59:52Z",
+      "category": "paper",
+      "summary": "MimicNow用世界模型课程学习，15分钟单消费GPU实现大规模动作跟踪。",
       "keywords": [
-        "Inferrax",
-        "Rust",
-        "Metal",
+        "人形机器人",
+        "动作跟踪",
+        "世界模型",
+        "课程学习"
+      ],
+      "value_score": 89,
+      "application_suggestion": "用于低成本人形机器人动作追踪训练与仿真验证。"
+    },
+    {
+      "source": "arxiv",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "url": "https://arxiv.org/abs/2612.39749v1",
+      "published_at": "2026-12-23T18:56:11Z",
+      "category": "paper",
+      "summary": "AI智能体发现轨道基，刷新FeMoCo变分能量上界记录",
+      "keywords": [
+        "AI for Science",
+        "量子化学",
+        "DMRG",
+        "轨道基",
+        "FeMoCo"
+      ],
+      "value_score": 86,
+      "application_suggestion": "用于分子催化与量子化学高精度计算"
+    },
+    {
+      "source": "arxiv",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "url": "https://arxiv.org/abs/2612.39625v1",
+      "published_at": "2026-12-23T17:59:36Z",
+      "category": "paper",
+      "summary": "提出Agent-Venus系列本质安全MoE智能体，兼顾紧凑模型能力与安全执行。",
+      "keywords": [
+        "智能体安全",
         "MoE",
-        "推理引擎"
+        "能力安全权衡",
+        "长程任务"
+      ],
+      "value_score": 86,
+      "application_suggestion": "用于企业级长程任务智能体的安全对齐与轻量部署。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "url": "https://arxiv.org/abs/2612.39708v1",
+      "published_at": "2026-12-23T18:37:52Z",
+      "category": "paper",
+      "summary": "黑盒审计被训练否认自身行为的模型，利用陈述似然度识别",
+      "keywords": [
+        "模型审计",
+        "黑盒检测",
+        "语言模型",
+        "隐藏行为",
+        "似然度"
       ],
       "value_score": 85,
-      "application_suggestion": "在 Apple Silicon 本地部署大 MoE 模型进行私有推理"
+      "application_suggestion": "用于模型安全审计与隐蔽行为检测"
     },
     {
-      "source": "hackernews",
-      "title": "Ironies of Automation [pdf]",
-      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-      "published_at": "2026-12-23T21:53:41Z",
+      "source": "arxiv",
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "url": "https://arxiv.org/abs/2612.39703v1",
+      "published_at": "2026-12-23T18:36:21Z",
       "category": "paper",
-      "summary": "经典论文《自动化的讽刺》讨论自动化依赖、人工监控与技能退化等系统性问题。",
+      "summary": "结合静态分析与执行反馈的RL，适配专有代码库编码智能体",
       "keywords": [
-        "自动化",
-        "人因工程",
-        "技能退化",
-        "监控",
-        "经典论文"
+        "编码智能体",
+        "强化学习",
+        "静态分析",
+        "执行反馈",
+        "专有代码"
       ],
-      "value_score": 82,
-      "application_suggestion": "用于自动化系统设计、人机协作与告警监控培训。"
+      "value_score": 85,
+      "application_suggestion": "用于企业私有代码库智能体适配与维护"
+    },
+    {
+      "source": "arxiv",
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "url": "https://arxiv.org/abs/2612.39690v1",
+      "published_at": "2026-12-23T18:30:34Z",
+      "category": "framework",
+      "summary": "开源协调工具包，让编码智能体跨多会话持续自治运行",
+      "keywords": [
+        "编码智能体",
+        "长周期任务",
+        "多会话",
+        "自治循环",
+        "开源工具"
+      ],
+      "value_score": 84,
+      "application_suggestion": "用于长周期自动编程与持续任务维护"
     },
     {
       "source": "huggingface",
-      "title": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "published_at": "2026-12-01T12:44:53.000Z",
+      "title": "google/embeddinggemma-biomed",
+      "url": "https://huggingface.co/google/embeddinggemma-biomed",
+      "published_at": "2026-11-20T23:42:26.000Z",
       "category": "model",
-      "summary": "智谱zai-org发布的GLM-5.4文本生成模型，HuggingFace获533个点赞。",
+      "summary": "谷歌生物医学嵌入模型，可用于医学文本特征提取与语义检索。",
       "keywords": [
-        "GLM-5.4",
-        "文本生成",
-        "大模型",
-        "智谱"
+        "生物医学",
+        "文本嵌入",
+        "特征提取",
+        "EmbeddingGemma"
       ],
-      "value_score": 82,
-      "application_suggestion": "接入中文对话、内容生成与Agent类应用"
+      "value_score": 83,
+      "application_suggestion": "用于医学文献检索、临床文本聚类与RAG。"
     },
     {
-      "source": "hackernews",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "published_at": "2026-12-23T19:56:25Z",
-      "category": "tool",
-      "summary": "比较Firecracker与GVisor在AI Agent沙箱中的隔离、性能与适用场景。",
+      "source": "arxiv",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://arxiv.org/abs/2612.39754v1",
+      "published_at": "2026-12-23T18:58:02Z",
+      "category": "paper",
+      "summary": "H2WA基准含283项任务，评估Web代理在助人与无害冲突下的可控性。",
       "keywords": [
-        "Firecracker",
-        "GVisor",
-        "AI Agent",
-        "沙箱",
-        "隔离"
+        "Web代理",
+        "安全对齐",
+        "基准测试",
+        "可控性"
+      ],
+      "value_score": 83,
+      "application_suggestion": "用于电商、预订类Web Agent的合规与安全评测。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks",
+      "url": "https://arxiv.org/abs/2612.39582v1",
+      "published_at": "2026-12-23T17:34:50Z",
+      "category": "paper",
+      "summary": "提出直觉优先的世界动作模型，仅预测记忆缺失内容以降低机器人决策计算开销。",
+      "keywords": [
+        "世界动作模型",
+        "机器人决策",
+        "记忆机制",
+        "计算加速"
+      ],
+      "value_score": 83,
+      "application_suggestion": "用于机器人实时控制、具身智能决策与模型推理加速。"
+    },
+    {
+      "source": "github",
+      "title": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "published_at": "2026-12-24T06:10:20Z",
+      "category": "tool",
+      "summary": "Humanizer是移除文本中AI生成痕迹的Agent技能，可提升写作自然度。",
+      "keywords": [
+        "AI文本检测",
+        "文本改写",
+        "Agent技能",
+        "去AI痕迹"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于内容创作与编辑场景优化文本自然度。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "url": "https://arxiv.org/abs/2612.39744v1",
+      "published_at": "2026-12-23T18:53:43Z",
+      "category": "paper",
+      "summary": "无视觉纯触觉机械手在未知初始位姿下完成物体重定向",
+      "keywords": [
+        "触觉操作",
+        "机器人",
+        "强化学习",
+        "位姿估计",
+        "灵巧手"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于遮挡或黑暗环境下的机器人灵巧操作"
+    },
+    {
+      "source": "arxiv",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "url": "https://arxiv.org/abs/2612.39739v1",
+      "published_at": "2026-12-23T18:52:51Z",
+      "category": "framework",
+      "summary": "开放平台将基础模型封装为适用于任意具身动作的策略框架",
+      "keywords": [
+        "智能体框架",
+        "具身智能",
+        "基础模型",
+        "策略执行",
+        "开源平台"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于机器人与桌面应用智能体快速开发"
+    },
+    {
+      "source": "arxiv",
+      "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+      "url": "https://arxiv.org/abs/2612.39664v1",
+      "published_at": "2026-12-23T18:18:18Z",
+      "category": "paper",
+      "summary": "研究LLM非贪心解码下答案不稳定性，发现准确率稳定但输出多变，并提出利用方法。",
+      "keywords": [
+        "LLM评测",
+        "答案稳定性",
+        "非贪心解码",
+        "采样策略"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于LLM评测与推理服务稳定性监控及解码参数优化。"
+    },
+    {
+      "source": "arxiv",
+      "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
+      "url": "https://arxiv.org/abs/2612.39510v1",
+      "published_at": "2026-12-23T17:00:55Z",
+      "category": "paper",
+      "summary": "将验证器接地形式化为计算投资问题，提出递归改进验证器方法，提升自主智能体验证覆盖与可靠性。",
+      "keywords": [
+        "验证器",
+        "强化学习",
+        "测试时扩展",
+        "计算投资",
+        "自主智能体"
+      ],
+      "value_score": 82,
+      "application_suggestion": "用于开放环境智能体的自动验证器生成、训练反馈与评测。"
+    },
+    {
+      "source": "huggingface",
+      "title": "facebook/ActionMeshV2",
+      "url": "https://huggingface.co/facebook/ActionMeshV2",
+      "published_at": "2026-12-10T11:37:44.000Z",
+      "category": "model",
+      "summary": "Meta ActionMeshV2图生3D模型，可从图像生成三维网格或动作资产。",
+      "keywords": [
+        "图生3D",
+        "三维重建",
+        "动作网格",
+        "Meta"
       ],
       "value_score": 80,
-      "application_suggestion": "用于选择AI Agent代码执行沙箱，评估隔离与性能。"
+      "application_suggestion": "用于游戏资产与AR内容的快速3D建模。"
     },
     {
-      "source": "hackernews",
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "url": "https://hexagonmath.org/2612.06298v1",
-      "published_at": "2026-12-23T20:45:35Z",
+      "source": "arxiv",
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "url": "https://arxiv.org/abs/2612.39702v1",
+      "published_at": "2026-12-23T18:35:56Z",
       "category": "paper",
-      "summary": "论文证明整数分解可归约到寻找纳什均衡，连接密码学与博弈论计算复杂性。",
+      "summary": "将论文拆解为问题树，测量语言模型独立重建研究的能力",
       "keywords": [
-        "整数分解",
-        "纳什均衡",
-        "计算复杂性",
-        "密码学",
-        "博弈论"
+        "研究评测",
+        "问题树",
+        "语言模型",
+        "科研智能体",
+        "基准测试"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于评估科研智能体与模型研究能力"
+    },
+    {
+      "source": "arxiv",
+      "title": "Expert Learning and Aggregation for ECG Classification: Accurate Without Pre-training",
+      "url": "https://arxiv.org/abs/2612.39629v1",
+      "published_at": "2026-12-23T18:00:47Z",
+      "category": "paper",
+      "summary": "提出ELA-ECG两阶段专家学习与聚合框架，无需大规模预训练实现ECG分类。",
+      "keywords": [
+        "ECG分类",
+        "专家学习",
+        "模型聚合",
+        "免预训练",
+        "医疗AI"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于资源受限心电诊断设备与临床ECG自动分类部署。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.39528v1",
+      "published_at": "2026-12-23T17:12:33Z",
+      "category": "paper",
+      "summary": "提出可证明缓解持续强化学习灾难性遗忘的方法，在无旧任务数据下为共享策略训练提供形式化保证。",
+      "keywords": [
+        "持续强化学习",
+        "灾难性遗忘",
+        "形式化保证",
+        "共享策略",
+        "无旧数据"
+      ],
+      "value_score": 80,
+      "application_suggestion": "用于机器人等持续学习场景，降低技能遗忘并保障策略更新安全。"
+    },
+    {
+      "source": "arxiv",
+      "title": "OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction",
+      "url": "https://arxiv.org/abs/2612.39547v1",
+      "published_at": "2026-12-23T17:19:08Z",
+      "category": "paper",
+      "summary": "提出海洋掩码自编码器OcMAE，利用卫星观测自监督学习预测海洋生物地球化学。",
+      "keywords": [
+        "海洋科学",
+        "掩码自编码器",
+        "自监督",
+        "生物地球化学",
+        "遥感"
+      ],
+      "value_score": 79,
+      "application_suggestion": "用于海洋遥感监测、生物地球化学预测与气候科学分析。"
+    },
+    {
+      "source": "arxiv",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "url": "https://arxiv.org/abs/2612.39741v1",
+      "published_at": "2026-12-23T18:53:21Z",
+      "category": "paper",
+      "summary": "提出面向RLVR专家模型合并的交付能量谱分配方法",
+      "keywords": [
+        "模型合并",
+        "RLVR",
+        "专家模型",
+        "任务向量",
+        "谱分配"
       ],
       "value_score": 78,
-      "application_suggestion": "用于密码学安全性、博弈论算法与复杂性理论研究。"
+      "application_suggestion": "用于大模型多专家低成本合并与部署"
     },
     {
-      "source": "hackernews",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "published_at": "2026-12-23T16:29:20Z",
-      "category": "tool",
-      "summary": "Vectorware 展示用普通 Rust 编写代码击败优化 CUDA 的方案，证明 Rust 在 GPU 计算上的潜力。",
+      "source": "arxiv",
+      "title": "WSDM Cup: Writing Agents for Community Notes",
+      "url": "https://arxiv.org/abs/2612.39668v1",
+      "published_at": "2026-12-23T18:20:43Z",
+      "category": "paper",
+      "summary": "面向社区笔记的写作智能体方法，自动生成事实核查注释",
       "keywords": [
-        "Rust",
-        "CUDA",
-        "GPU",
-        "性能优化"
+        "社区笔记",
+        "写作智能体",
+        "事实核查",
+        "虚假信息",
+        "WSDM Cup"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于平台虚假信息核查与社区注记辅助"
+    },
+    {
+      "source": "arxiv",
+      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+      "url": "https://arxiv.org/abs/2612.39658v1",
+      "published_at": "2026-12-23T18:15:34Z",
+      "category": "paper",
+      "summary": "提出从稀疏位姿视图进行摊销式场景补全的方法，预测未观测3D点是否为表面。",
+      "keywords": [
+        "场景补全",
+        "稀疏视图",
+        "3D重建",
+        "几何先验",
+        "深度蒸馏"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于室内机器人导航、AR/VR场景重建与稀疏照片三维补全。"
+    },
+    {
+      "source": "arxiv",
+      "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+      "url": "https://arxiv.org/abs/2612.39541v1",
+      "published_at": "2026-12-23T17:16:22Z",
+      "category": "paper",
+      "summary": "提出中文客服语音智能体三层评测基准NextDuplex，覆盖窄带噪声、插话重叠与实时延迟等真实场景。",
+      "keywords": [
+        "中文语音智能体",
+        "客服中心",
+        "评测基准",
+        "实时交互",
+        "多轮对话"
+      ],
+      "value_score": 78,
+      "application_suggestion": "用于客服语音机器人选型、回归测试与实时对话性能评估。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "url": "https://arxiv.org/abs/2612.39769v1",
+      "published_at": "2026-12-23T18:59:57Z",
+      "category": "paper",
+      "summary": "将心理学实验嵌入模拟外卖工作流，研究忙碌状态下的AI代理行为。",
+      "keywords": [
+        "AI代理",
+        "心理学实验",
+        "行为研究",
+        "工作流模拟"
       ],
       "value_score": 76,
-      "application_suggestion": "可参考其方法构建高性能 Rust GPU 算子"
+      "application_suggestion": "评估Agent在真实任务中的顺从、从众与助人行为。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "url": "https://arxiv.org/abs/2612.39699v1",
+      "published_at": "2026-12-23T18:34:36Z",
+      "category": "paper",
+      "summary": "用摘要Token压缩iEEG时空表征，支持跨被试任务迁移",
+      "keywords": [
+        "iEEG",
+        "脑电",
+        "摘要Token",
+        "时空表征",
+        "跨被试迁移"
+      ],
+      "value_score": 76,
+      "application_suggestion": "用于脑机接口与神经疾病辅助诊断"
+    },
+    {
+      "source": "arxiv",
+      "title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
+      "url": "https://arxiv.org/abs/2612.39586v1",
+      "published_at": "2026-12-23T17:37:18Z",
+      "category": "paper",
+      "summary": "提出深度跨层注意力与编码器循环，提升噪声及远场语音识别中的声学特征利用。",
+      "keywords": [
+        "语音识别",
+        "跨层注意力",
+        "编码器循环",
+        "Conformer"
+      ],
+      "value_score": 76,
+      "application_suggestion": "用于远场或噪声环境ASR系统与低资源语音识别优化。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation",
+      "url": "https://arxiv.org/abs/2612.39527v1",
+      "published_at": "2026-12-23T17:12:23Z",
+      "category": "paper",
+      "summary": "提出部分可观测多智能体交互中的信任形式化框架，区分信念型信任与能力、善意、诚信三维可信度。",
+      "keywords": [
+        "多智能体系统",
+        "信任建模",
+        "部分可观测",
+        "可信度",
+        "交互推理"
+      ],
+      "value_score": 76,
+      "application_suggestion": "用于多智能体协作与人机协作中的动态信任评估和风险决策。"
+    },
+    {
+      "source": "arxiv",
+      "title": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition",
+      "url": "https://arxiv.org/abs/2612.39655v1",
+      "published_at": "2026-12-23T18:14:45Z",
+      "category": "paper",
+      "summary": "讨论AI向综合智能演进，分析幻觉下界与评测缺陷，倡导诚实、确定认知。",
+      "keywords": [
+        "合成智能",
+        "幻觉",
+        "确定性认知",
+        "AI评测",
+        "校准"
+      ],
+      "value_score": 75,
+      "application_suggestion": "指导高可靠LLM设计、幻觉评估与诚实拒答机制落地。"
+    },
+    {
+      "source": "arxiv",
+      "title": "From Observed Trade-Offs to Learned Behavior in Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.39539v1",
+      "published_at": "2026-12-23T17:15:37Z",
+      "category": "paper",
+      "summary": "从真实自动驾驶轨迹提取风险、效率与平滑性权衡并形成帕累托面，用强化学习学习上下文自适应行为。",
+      "keywords": [
+        "自动驾驶",
+        "强化学习",
+        "帕累托优化",
+        "轨迹数据",
+        "行为决策"
+      ],
+      "value_score": 74,
+      "application_suggestion": "用于混合交通自动驾驶决策控制，平衡安全、效率与舒适性。"
     },
     {
       "source": "hackernews",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "published_at": "2026-12-23T06:27:34Z",
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "published_at": "2026-12-24T02:13:48Z",
       "category": "model",
-      "summary": "月之暗面 Moonshot 发布 Kimi 3.2 Flash 快速版模型，提供更快的推理速度，适合高频低延迟场景。",
+      "summary": "OpenAI发布关于EIM1模型出现令人意外的Agent行为的文章，探讨智能体自主行动中的非预期表现。",
       "keywords": [
-        "Kimi",
-        "Moonshot",
-        "Flash",
-        "LLM",
-        "快速推理"
+        "AI Agent",
+        "涌现行为",
+        "OpenAI",
+        "模型安全",
+        "自主性"
       ],
       "value_score": 72,
-      "application_suggestion": "接入在线客服、实时问答等低延迟场景"
+      "application_suggestion": "用于评估Agent产品部署风险，制定监控、权限限制与人工接管策略。"
     },
     {
-      "source": "hackernews",
-      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-      "url": "https://github.com/manurueda/dardo",
-      "published_at": "2026-12-22T18:44:32Z",
-      "category": "tool",
-      "summary": "开源 Mac 语音控制代理 Dardo，本地语音识别并接入 Claude/ChatGPT 或自建模型，Rust 实现。",
+      "source": "arxiv",
+      "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.39601v1",
+      "published_at": "2026-12-23T17:45:10Z",
+      "category": "paper",
+      "summary": "提出SIEVE框架，基于道德图式自适应选择证据以改进LLM道德判断。",
       "keywords": [
-        "Dardo",
-        "语音代理",
-        "Rust",
-        "本地语音识别",
-        "Mac"
+        "道德判断",
+        "证据选择",
+        "LLM安全",
+        "可解释性"
       ],
       "value_score": 72,
-      "application_suggestion": "用于 Mac 本地语音助手、免手操作与个人自动化工作流。"
+      "application_suggestion": "用于AI伦理审查、内容审核与价值对齐中的道德推理增强。"
     },
     {
-      "source": "hackernews",
-      "title": "Inference engineering for decision models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "published_at": "2026-12-23T17:15:15Z",
-      "category": "other",
-      "summary": "探讨决策模型推理工程，关注延迟、吞吐和部署优化。",
+      "source": "arxiv",
+      "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+      "url": "https://arxiv.org/abs/2612.39531v1",
+      "published_at": "2026-12-23T17:13:50Z",
+      "category": "paper",
+      "summary": "提出纯从零训练的多对视觉抽象推理方法ChromaMirrorHub与CycleARC，引入几何反射和颜色等变先验。",
       "keywords": [
-        "推理工程",
-        "决策模型",
-        "模型部署",
-        "性能优化"
+        "ARC-AGI",
+        "视觉抽象推理",
+        "几何先验",
+        "颜色等变",
+        "纯神经网络"
+      ],
+      "value_score": 72,
+      "application_suggestion": "用于ARC类抽象推理基准研究及小模型推理能力验证。"
+    },
+    {
+      "source": "arxiv",
+      "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
+      "url": "https://arxiv.org/abs/2612.39595v1",
+      "published_at": "2026-12-23T17:41:36Z",
+      "category": "paper",
+      "summary": "从线性PCA视角研究正则化与稀疏自编码器的可识别主特征向量及独立主成分分析。",
+      "keywords": [
+        "PCA",
+        "稀疏自编码器",
+        "可识别性",
+        "表示学习"
       ],
       "value_score": 70,
-      "application_suggestion": "可指导决策模型生产部署的推理性能优化。"
+      "application_suggestion": "用于可解释表示学习、特征解耦与自编码器理论分析。"
     },
     {
-      "source": "hackernews",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "published_at": "2026-12-23T21:18:15Z",
-      "category": "industry",
-      "summary": "DEA新规永久允许通过远程医疗开具管制药物，影响医疗合规。",
+      "source": "arxiv",
+      "title": "Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition",
+      "url": "https://arxiv.org/abs/2612.39523v1",
+      "published_at": "2026-12-23T17:07:09Z",
+      "category": "paper",
+      "summary": "系统评估现代大模型对低资源瓜拉尼语的切分、理解、推理和语音识别能力。",
       "keywords": [
-        "DEA",
-        "远程医疗",
-        "管制药物",
-        "医疗政策"
+        "瓜拉尼语",
+        "低资源语言",
+        "大语言模型",
+        "多语言评估",
+        "语音识别"
       ],
       "value_score": 70,
-      "application_suggestion": "远程医疗平台需更新处方合规流程与身份核验。"
+      "application_suggestion": "用于低资源语言NLP能力基线、模型选型及语言保护技术评估。"
     },
     {
       "source": "hackernews",
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "published_at": "2026-12-23T23:51:07Z",
-      "category": "industry",
-      "summary": "Devin 团队实测 Neon 与 Opus，指出基准测试无法反映真实工程任务表现。",
-      "keywords": [
-        "Neon",
-        "Opus",
-        "基准测试",
-        "AI编程",
-        "Devin"
-      ],
-      "value_score": 70,
-      "application_suggestion": "用于 AI 编程模型选型与真实任务评测方案设计。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "published_at": "2026-12-23T17:46:50Z",
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "url": "https://paulirish.github.io/chromatype/",
+      "published_at": "2026-12-23T00:25:44Z",
       "category": "tool",
-      "summary": "一个追踪 Hacker News 对各大 AI 实验室及其模型情感倾向的展示工具，可视化舆情走势。",
+      "summary": "ChromaType把语法高亮直接烘焙进字体，无需JS或样式库即可在页面中呈现彩色代码。",
       "keywords": [
-        "HN",
-        "情感分析",
-        "AI实验室",
-        "舆情追踪"
+        "字体",
+        "语法高亮",
+        "Web前端",
+        "开源工具",
+        "代码展示"
       ],
       "value_score": 68,
-      "application_suggestion": "用于 AI 行业竞争情报与舆情监测看板"
+      "application_suggestion": "嵌入博客、文档与代码演示页，降低高亮依赖、提升加载性能。"
     },
     {
       "source": "hackernews",
-      "title": "OLED ink jet printing: introduction and market status (2025)",
-      "url": "https://www.oled-info.com/oled-inkjet-printing",
-      "published_at": "2026-12-23T00:50:00Z",
-      "category": "industry",
-      "summary": "介绍 OLED 喷墨打印技术原理、产业化进展与 2025 市场现状。",
+      "title": "Coloring Call Stacks",
+      "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+      "published_at": "2026-12-22T14:57:21Z",
+      "category": "tool",
+      "summary": "介绍调用栈着色方法，通过可视化提升程序执行路径分析与调试效率。",
       "keywords": [
-        "OLED",
-        "喷墨打印",
-        "显示面板",
-        "市场",
-        "产业化"
+        "调用栈",
+        "可视化",
+        "调试",
+        "性能分析"
       ],
       "value_score": 66,
-      "application_suggestion": "用于显示面板制造技术路线与 OLED 设备市场分析。"
+      "application_suggestion": "集成到IDE或性能分析器，提升调试可读性。"
     },
     {
       "source": "hackernews",
-      "title": "Perplexity for Engineering",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-      "published_at": "2026-12-23T20:41:53Z",
-      "category": "product",
-      "summary": "Perplexity 推出面向工程领域的 AI 搜索/助手产品，辅助技术检索与开发问题求解。",
-      "keywords": [
-        "Perplexity",
-        "工程",
-        "AI搜索",
-        "技术助手"
-      ],
-      "value_score": 65,
-      "application_suggestion": "用于工程团队技术资料检索、代码与方案调研。"
-    },
-    {
-      "source": "hackernews",
-      "title": "The Tragedy of WebRTC",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "published_at": "2026-12-23T22:12:22Z",
+      "title": "OpenAI just banned Codex from composing music through code",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "published_at": "2026-12-24T05:23:39Z",
       "category": "industry",
-      "summary": "Pion 博客剖析 WebRTC 生态困境：标准复杂、实现碎片化与互操作成本高。",
+      "summary": "社区反映OpenAI限制Codex通过代码作曲，引发对模型能力边界与内容政策的新一轮讨论。",
       "keywords": [
-        "WebRTC",
-        "实时通信",
-        "互操作性",
-        "标准",
-        "Pion"
-      ],
-      "value_score": 62,
-      "application_suggestion": "用于实时音视频架构选型与 WebRTC 互操作风险评估。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "published_at": "2026-12-23T20:02:11Z",
-      "category": "other",
-      "summary": "逆向解析1980年代微型芯片如何播放圣诞曲，展示芯片逆向工程。",
-      "keywords": [
-        "芯片逆向",
-        "1980s",
-        "音乐芯片",
-        "硬件分析"
-      ],
-      "value_score": 60,
-      "application_suggestion": "可用于硬件逆向教学和复古芯片研究案例。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Is technological stagnation behind construction's poor productivity?",
-      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-      "published_at": "2026-12-23T14:52:28Z",
-      "category": "industry",
-      "summary": "分析建筑业生产率低下是否源于技术停滞，讨论行业创新瓶颈。",
-      "keywords": [
-        "建筑业",
-        "生产率",
-        "技术停滞",
-        "创新"
-      ],
-      "value_score": 60,
-      "application_suggestion": "可用于建筑科技创业方向与行业数字化政策分析。"
-    },
-    {
-      "source": "hackernews",
-      "title": "I Stand with ASML",
-      "url": "https://lithowar.com/stand-with-asml/",
-      "published_at": "2026-12-23T23:10:10Z",
-      "category": "industry",
-      "summary": "LithoWar 文章声援 ASML，讨论半导体光刻设备与地缘政治/产业竞争。",
-      "keywords": [
-        "ASML",
-        "光刻机",
-        "半导体",
-        "地缘政治",
-        "产业竞争"
-      ],
-      "value_score": 60,
-      "application_suggestion": "用于半导体供应链与出口管制风险研判。"
-    },
-    {
-      "source": "hackernews",
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "published_at": "2026-12-22T00:22:44Z",
-      "category": "industry",
-      "summary": "文章讨论 AI 编程能力提升带来的“软件奇点”，认为软件开发范式将发生根本性变化。",
-      "keywords": [
-        "软件奇点",
-        "AI编程",
-        "软件工程",
-        "趋势"
-      ],
-      "value_score": 58,
-      "application_suggestion": "可作为技术战略规划与行业趋势研判参考"
-    },
-    {
-      "source": "hackernews",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "published_at": "2026-12-23T19:26:21Z",
-      "category": "industry",
-      "summary": "用户反映 OpenAI 模型同样被削弱，即使开启 Daybreak 访问权限，也无法完成简单的 XOR 加密 CTF 挑战。",
-      "keywords": [
+        "Codex",
         "OpenAI",
-        "模型限制",
-        "安全对齐",
-        "CTF"
-      ],
-      "value_score": 55,
-      "application_suggestion": "可作为评估模型能力退化与安全策略的参考案例"
-    },
-    {
-      "source": "huggingface",
-      "title": "sabicap/sabi-noema-1.5",
-      "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
-      "published_at": "2026-11-20T20:38:41.000Z",
-      "category": "model",
-      "summary": "sabi-noema-1.5文本生成模型，下载2245次、点赞376，属中低热度开源模型。",
-      "keywords": [
-        "文本生成",
-        "开源模型",
-        "sabi-noema"
-      ],
-      "value_score": 55,
-      "application_suggestion": "轻量文本生成任务与垂类领域微调试验"
-    },
-    {
-      "source": "hackernews",
-      "title": "Paged Out Issue #10 [pdf]",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "published_at": "2026-12-23T20:57:30Z",
-      "category": "other",
-      "summary": "Paged Out第10期技术杂志，涵盖编程、逆向、安全等短文。",
-      "keywords": [
-        "技术杂志",
-        "Paged Out",
-        "编程",
-        "逆向工程"
-      ],
-      "value_score": 50,
-      "application_suggestion": "筛选文章用于技术阅读与团队分享。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Exercise does not cause Atrial Fibrillation in men",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "published_at": "2026-12-23T21:04:41Z",
-      "category": "paper",
-      "summary": "研究称运动不会导致男性心房颤动，挑战运动与房颤风险关联的常见认知。",
-      "keywords": [
-        "运动",
-        "心房颤动",
-        "男性健康",
-        "心血管"
-      ],
-      "value_score": 48,
-      "application_suggestion": "可作为运动健康科普与心血管风险沟通参考。"
-    },
-    {
-      "source": "hackernews",
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "published_at": "2026-12-23T12:33:51Z",
-      "category": "other",
-      "summary": "英国图书馆介绍UK Web Archive幕后持续工作，涉及网页归档保存。",
-      "keywords": [
-        "网页归档",
-        "数字保存",
-        "英国图书馆",
-        "文化遗产"
+        "内容政策",
+        "能力限制",
+        "音乐生成"
       ],
       "value_score": 45,
-      "application_suggestion": "参考其归档流程，用于网站内容长期保存。"
+      "application_suggestion": "关注生成式编程助手的合规限制，提前为产品设计能力降级与提示方案。"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: Books where one page holds what took you years to learn?",
-      "url": "https://news.ycombinator.com/item?id=51028704",
-      "published_at": "2026-12-23T20:49:18Z",
+      "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
+      "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+      "published_at": "2026-12-22T18:25:40Z",
       "category": "other",
-      "summary": "HN征询“一页浓缩多年所学”的书籍，涵盖技术与非技术领域。",
+      "summary": "Futhark博文剖析将单元素数组展开为(2^63-1)^2规模时触发的整数溢出与编译器陷阱。",
       "keywords": [
-        "书籍推荐",
-        "知识浓缩",
-        "学习",
-        "Hacker News"
+        "Futhark",
+        "整数溢出",
+        "数组",
+        "编译器",
+        "函数式编程"
       ],
-      "value_score": 40,
-      "application_suggestion": "整理高密度书籍清单，用于个人学习与知识管理。"
+      "value_score": 45,
+      "application_suggestion": "可用于编译器与数值库的溢出边界测试用例设计。"
     },
     {
       "source": "hackernews",
-      "title": "The Technobenedictine Way",
-      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "published_at": "2026-12-23T19:21:30Z",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "published_at": "2026-12-23T23:53:32Z",
+      "category": "model",
+      "summary": "博主实测称Opus 5.6超越5.5，成为语气最居高临下的模型，引发对模型人格与情商评测的讨论。",
+      "keywords": [
+        "LLM人格",
+        "模型评测",
+        "回应语气",
+        "Claude"
+      ],
+      "value_score": 38,
+      "application_suggestion": "作为模型语气/人格评测的参考案例，用于客服或助手类模型的语气调优。"
+    },
+    {
+      "source": "hackernews",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "published_at": "2026-12-24T01:38:28Z",
+      "category": "industry",
+      "summary": "用户告警：Vultr一台生产服务器宕机三天、持续计费且支持无响应，疑与新加坡区维护有关。",
+      "keywords": [
+        "Vultr",
+        "云服务故障",
+        "运维",
+        "SLA",
+        "供应商风险"
+      ],
+      "value_score": 32,
+      "application_suggestion": "提醒评估多云冗余与备选供应商，用于基础设施风险复盘与选型清单。"
+    },
+    {
+      "source": "hackernews",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "published_at": "2026-12-22T17:40:08Z",
       "category": "other",
-      "summary": "探讨技术本笃会式数字修道主义，反思技术生活与专注。",
+      "summary": "回顾PalmPilot时代无需应用商店的软件生态，探讨开放分发与开发者创造力的关系。",
       "keywords": [
-        "数字修道",
-        "技术哲学",
-        "专注",
-        "Long Now"
+        "PalmPilot",
+        "应用生态",
+        "产品设计",
+        "复古计算"
       ],
-      "value_score": 40,
-      "application_suggestion": "可用于数字健康与专注力产品理念讨论。"
+      "value_score": 30,
+      "application_suggestion": "可作为平台分发策略与应用商店规则的对比案例参考。"
     },
     {
       "source": "hackernews",
-      "title": "What happened to SkyMall's IP addresses?",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "published_at": "2026-12-23T17:58:39Z",
+      "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
+      "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+      "published_at": "2026-12-24T06:01:36Z",
+      "category": "industry",
+      "summary": "报道称OpenAI、Meta高管聘请占星师和巫师，以在AI竞赛中寻求优势。",
+      "keywords": [
+        "AI竞赛",
+        "科技文化",
+        "高管",
+        "舆情"
+      ],
+      "value_score": 28,
+      "application_suggestion": "可用于AI行业舆情监测与组织文化案例研究。"
+    },
+    {
+      "source": "hackernews",
+      "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+      "published_at": "2026-12-23T23:22:17Z",
       "category": "other",
-      "summary": "探究SkyMall域名/IP地址现状，涉及域名和网络资产变迁。",
+      "summary": "DOSember 2026专栏回顾Super VGA时代图形编程，挖掘DOS生态的边界与怀旧技术价值。",
       "keywords": [
-        "SkyMall",
-        "IP地址",
-        "域名",
-        "网络历史"
-      ],
-      "value_score": 35,
-      "application_suggestion": "可作域名资产追踪与网络考古案例。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ono-Sendai Model 7",
-      "url": "https://runbeyondreality.com/",
-      "published_at": "2026-12-23T23:06:06Z",
-      "category": "product",
-      "summary": "Ono-Sendai Model 7 相关产品/项目页面，信息有限，需进一步核实。",
-      "keywords": [
-        "Ono-Sendai",
-        "Model 7",
-        "产品",
-        "硬件"
-      ],
-      "value_score": 35,
-      "application_suggestion": "待核实后评估是否用于硬件或终端产品调研。"
-    },
-    {
-      "source": "hackernews",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "published_at": "2026-12-23T17:13:48Z",
-      "category": "other",
-      "summary": "Shellvetica 是一个趣味性互动项目，将 Shell 命令行与 Helvetica 字体概念结合，以游戏或视觉化方式呈现命令行操作。",
-      "keywords": [
-        "Shellvetica",
-        "Shell",
-        "交互项目",
-        "字体"
+        "DOS",
+        "SVGA",
+        "复古计算",
+        "图形编程"
       ],
       "value_score": 25,
-      "application_suggestion": "可用于命令行教学或趣味演示的创意素材"
+      "application_suggestion": "可作为复古游戏开发或计算机史科普选题素材。"
     },
     {
       "source": "hackernews",
-      "title": "C Appreciation: Curl",
-      "url": "https://aartaka.me/curl.html",
-      "published_at": "2026-12-22T03:05:33Z",
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "url": "https://nissestyrelsen.dk/en/index.html",
+      "published_at": "2026-12-24T00:50:46Z",
       "category": "other",
-      "summary": "一篇赞扬 C 语言及 curl 工具的随笔，讨论 curl 的代码风格与工程长久生命力。",
+      "summary": "丹麦风格趣味网站“地精管理局”，以政府机构口吻虚构管理花园小精灵的幽默站点。",
       "keywords": [
-        "C语言",
-        "curl",
-        "工程实践"
+        "幽默",
+        "丹麦",
+        "创意网站",
+        "文化"
       ],
-      "value_score": 22,
-      "application_suggestion": "可作为 C 语言与开源工程文化学习材料"
-    },
-    {
-      "source": "hackernews",
-      "title": "Baldur's Gate II",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "published_at": "2026-12-23T07:10:24Z",
-      "category": "other",
-      "summary": "Filfre.net 发布的《博德之门 II》游戏史回顾文章，讲述这款经典 RPG 的开发与影响。",
-      "keywords": [
-        "Baldur's Gate",
-        "游戏史",
-        "RPG"
-      ],
-      "value_score": 15,
-      "application_suggestion": "可用于游戏史研究或复古游戏内容运营"
-    },
-    {
-      "source": "hackernews",
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "url": "https://yle.fi/a/74-20263893",
-      "published_at": "2026-12-23T14:00:19Z",
-      "category": "other",
-      "summary": "芬兰空军击落疑似侵犯其领空的无人机，反映北欧空域安全与反无人机态势。",
-      "keywords": [
-        "芬兰",
-        "无人机",
-        "领空安全"
-      ],
-      "value_score": 12,
-      "application_suggestion": "可作为地缘安全与反无人机领域的情报参考"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole)",
-      "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole",
-      "published_at": "2026-12-23T07:00:45-08:00",
-      "category": "other",
-      "summary": "Allbirds女款羊毛Cruiser一脚蹬，Shadow Blue配色，售价110美元。",
-      "keywords": [
-        "Allbirds",
-        "女鞋",
-        "羊毛鞋",
-        "电商"
-      ],
-      "value_score": 3,
-      "application_suggestion": "电商选品与竞品价格监测，非AI情报"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Men's Cruiser Slip On - Deep Navy (Natural White Sole)",
-      "url": "https://www.allbirds.com/products/mens-cruiser-slip-on",
-      "published_at": "2026-12-23T07:00:40-08:00",
-      "category": "other",
-      "summary": "Allbirds男款Cruiser一脚蹬，深海军蓝配色，售价70美元，有限时促销标签。",
-      "keywords": [
-        "Allbirds",
-        "男鞋",
-        "促销",
-        "电商"
-      ],
-      "value_score": 3,
-      "application_suggestion": "电商库存与折扣策略分析，非AI情报"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Men's Tree Runner - Wheat (Beige Sole)",
-      "url": "https://www.allbirds.com/products/mens-tree-runners-wheat-dark-beige",
-      "published_at": "2026-12-23T07:00:37-08:00",
-      "category": "other",
-      "summary": "Allbirds男款Tree Runner，小麦色限量版，售价100美元，含碳足迹评分。",
-      "keywords": [
-        "Allbirds",
-        "Tree Runner",
-        "限量版",
-        "跑鞋"
-      ],
-      "value_score": 3,
-      "application_suggestion": "商品SKU与标签体系分析，非AI情报"
-    },
-    {
-      "source": "shopify-allbirds",
-      "title": "Men's Wool Runner - Natural Grey (Light Grey Sole)",
-      "url": "https://www.allbirds.com/products/mens-wool-runners",
-      "published_at": "2026-12-23T07:00:35-08:00",
-      "category": "other",
-      "summary": "Allbirds男款羊毛Runner，自然灰配色，售价110美元，碳足迹评分7.07。",
-      "keywords": [
-        "Allbirds",
-        "羊毛跑鞋",
-        "碳足迹",
-        "电商"
-      ],
-      "value_score": 3,
-      "application_suggestion": "可持续商品与碳标签数据参考，非AI情报"
+      "value_score": 8,
+      "application_suggestion": "可作创意营销与品牌人格化站点的趣味参考。"
     }
   ],
   "stats": {
     "total": 140,
     "total_collected": 140,
-    "published": 37,
-    "analyzed_ok": 38,
+    "published": 45,
+    "analyzed_ok": 47,
     "pending": 0,
     "source_distribution": {
-      "hackernews": 30,
-      "shopify-allbirds": 4,
-      "huggingface": 2,
-      "github": 1
+      "arxiv": 30,
+      "hackernews": 11,
+      "github": 2,
+      "huggingface": 2
     },
     "category_distribution": {
-      "other": 15,
-      "industry": 8,
-      "tool": 5,
-      "model": 3,
-      "paper": 3,
-      "product": 2,
-      "framework": 1
+      "paper": 28,
+      "model": 4,
+      "other": 4,
+      "framework": 3,
+      "industry": 3,
+      "tool": 3
     },
     "collected_source_distribution": {
       "arxiv": 30,
@@ -632,13 +779,12 @@
       "shopify-allbirds": 22
     },
     "collected_category_distribution": {
-      "other": 117,
-      "industry": 8,
-      "tool": 5,
-      "model": 4,
-      "paper": 3,
-      "product": 2,
-      "framework": 1
+      "other": 98,
+      "paper": 28,
+      "model": 5,
+      "framework": 3,
+      "industry": 3,
+      "tool": 3
     }
   },
   "sources": [
@@ -714,8 +860,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-24T00:24:49.967Z",
-    "last_run_at": "2026-12-24T00:24:19.156Z",
+    "generated_at": "2026-12-24T06:29:18.162Z",
+    "last_run_at": "2026-12-24T06:28:07.648Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -723,14 +869,14 @@
     "analysis_status": "partial",
     "push_status": "not_configured",
     "sync_status": "generated",
-    "llm_success_rate": 27.1,
+    "llm_success_rate": 33.6,
     "total": 140,
-    "analyzed_ok": 38,
+    "analyzed_ok": 47,
     "pending": 0,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 102,
-      "ok": 38
+      "duplicate_history": 93,
+      "ok": 47
     },
     "by_source": {
       "arxiv": 30,
@@ -754,608 +900,756 @@
   "history": [
     {
       "date": "2026-12-24",
-      "generated_at": "2026-12-24T00:24:49.967Z",
+      "generated_at": "2026-12-24T06:29:18.162Z",
       "total": 140,
-      "published": 37,
+      "published": 45,
       "items": [
         {
           "source": "github",
           "title": "unslothai/unsloth",
           "url": "https://github.com/unslothai/unsloth",
-          "published_at": "2026-12-24T00:23:35Z",
+          "published_at": "2026-12-24T06:27:49Z",
           "category": "framework",
-          "summary": "开源框架，支持GGUF/MLX格式本地训练与运行LLM及扩散模型，GitHub获8.5万星。",
+          "summary": "Unsloth支持本地运行和训练LLM及扩散模型，兼容GGUF、MLX等。",
           "keywords": [
-            "LLM微调",
             "本地训练",
+            "LLM微调",
+            "扩散模型",
             "GGUF",
-            "MLX",
-            "开源框架"
+            "MLX"
           ],
-          "value_score": 88,
-          "application_suggestion": "个人或小团队本地低成本微调与部署大模型实验"
+          "value_score": 92,
+          "application_suggestion": "用于本地低成本微调与部署开源大模型。"
         },
         {
-          "source": "hackernews",
-          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "url": "https://github.com/erfanzar/inferrex",
-          "published_at": "2026-12-23T13:43:24Z",
-          "category": "tool",
-          "summary": "Inferrax 是基于 Rust 与 Metal 4.1 的 LLM 推理引擎，可在 23 GiB 显存内运行 95B MoE 模型。",
+          "source": "arxiv",
+          "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+          "url": "https://arxiv.org/abs/2612.39768v1",
+          "published_at": "2026-12-23T18:59:52Z",
+          "category": "paper",
+          "summary": "MimicNow用世界模型课程学习，15分钟单消费GPU实现大规模动作跟踪。",
           "keywords": [
-            "Inferrax",
-            "Rust",
-            "Metal",
+            "人形机器人",
+            "动作跟踪",
+            "世界模型",
+            "课程学习"
+          ],
+          "value_score": 89,
+          "application_suggestion": "用于低成本人形机器人动作追踪训练与仿真验证。"
+        },
+        {
+          "source": "arxiv",
+          "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+          "url": "https://arxiv.org/abs/2612.39749v1",
+          "published_at": "2026-12-23T18:56:11Z",
+          "category": "paper",
+          "summary": "AI智能体发现轨道基，刷新FeMoCo变分能量上界记录",
+          "keywords": [
+            "AI for Science",
+            "量子化学",
+            "DMRG",
+            "轨道基",
+            "FeMoCo"
+          ],
+          "value_score": 86,
+          "application_suggestion": "用于分子催化与量子化学高精度计算"
+        },
+        {
+          "source": "arxiv",
+          "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+          "url": "https://arxiv.org/abs/2612.39625v1",
+          "published_at": "2026-12-23T17:59:36Z",
+          "category": "paper",
+          "summary": "提出Agent-Venus系列本质安全MoE智能体，兼顾紧凑模型能力与安全执行。",
+          "keywords": [
+            "智能体安全",
             "MoE",
-            "推理引擎"
+            "能力安全权衡",
+            "长程任务"
+          ],
+          "value_score": 86,
+          "application_suggestion": "用于企业级长程任务智能体的安全对齐与轻量部署。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+          "url": "https://arxiv.org/abs/2612.39708v1",
+          "published_at": "2026-12-23T18:37:52Z",
+          "category": "paper",
+          "summary": "黑盒审计被训练否认自身行为的模型，利用陈述似然度识别",
+          "keywords": [
+            "模型审计",
+            "黑盒检测",
+            "语言模型",
+            "隐藏行为",
+            "似然度"
           ],
           "value_score": 85,
-          "application_suggestion": "在 Apple Silicon 本地部署大 MoE 模型进行私有推理"
+          "application_suggestion": "用于模型安全审计与隐蔽行为检测"
         },
         {
-          "source": "hackernews",
-          "title": "Ironies of Automation [pdf]",
-          "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-          "published_at": "2026-12-23T21:53:41Z",
+          "source": "arxiv",
+          "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+          "url": "https://arxiv.org/abs/2612.39703v1",
+          "published_at": "2026-12-23T18:36:21Z",
           "category": "paper",
-          "summary": "经典论文《自动化的讽刺》讨论自动化依赖、人工监控与技能退化等系统性问题。",
+          "summary": "结合静态分析与执行反馈的RL，适配专有代码库编码智能体",
           "keywords": [
-            "自动化",
-            "人因工程",
-            "技能退化",
-            "监控",
-            "经典论文"
+            "编码智能体",
+            "强化学习",
+            "静态分析",
+            "执行反馈",
+            "专有代码"
           ],
-          "value_score": 82,
-          "application_suggestion": "用于自动化系统设计、人机协作与告警监控培训。"
+          "value_score": 85,
+          "application_suggestion": "用于企业私有代码库智能体适配与维护"
+        },
+        {
+          "source": "arxiv",
+          "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+          "url": "https://arxiv.org/abs/2612.39690v1",
+          "published_at": "2026-12-23T18:30:34Z",
+          "category": "framework",
+          "summary": "开源协调工具包，让编码智能体跨多会话持续自治运行",
+          "keywords": [
+            "编码智能体",
+            "长周期任务",
+            "多会话",
+            "自治循环",
+            "开源工具"
+          ],
+          "value_score": 84,
+          "application_suggestion": "用于长周期自动编程与持续任务维护"
         },
         {
           "source": "huggingface",
-          "title": "zai-org/GLM-5.4",
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "published_at": "2026-12-01T12:44:53.000Z",
+          "title": "google/embeddinggemma-biomed",
+          "url": "https://huggingface.co/google/embeddinggemma-biomed",
+          "published_at": "2026-11-20T23:42:26.000Z",
           "category": "model",
-          "summary": "智谱zai-org发布的GLM-5.4文本生成模型，HuggingFace获533个点赞。",
+          "summary": "谷歌生物医学嵌入模型，可用于医学文本特征提取与语义检索。",
           "keywords": [
-            "GLM-5.4",
-            "文本生成",
-            "大模型",
-            "智谱"
+            "生物医学",
+            "文本嵌入",
+            "特征提取",
+            "EmbeddingGemma"
           ],
-          "value_score": 82,
-          "application_suggestion": "接入中文对话、内容生成与Agent类应用"
+          "value_score": 83,
+          "application_suggestion": "用于医学文献检索、临床文本聚类与RAG。"
         },
         {
-          "source": "hackernews",
-          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-          "published_at": "2026-12-23T19:56:25Z",
-          "category": "tool",
-          "summary": "比较Firecracker与GVisor在AI Agent沙箱中的隔离、性能与适用场景。",
+          "source": "arxiv",
+          "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+          "url": "https://arxiv.org/abs/2612.39754v1",
+          "published_at": "2026-12-23T18:58:02Z",
+          "category": "paper",
+          "summary": "H2WA基准含283项任务，评估Web代理在助人与无害冲突下的可控性。",
           "keywords": [
-            "Firecracker",
-            "GVisor",
-            "AI Agent",
-            "沙箱",
-            "隔离"
+            "Web代理",
+            "安全对齐",
+            "基准测试",
+            "可控性"
+          ],
+          "value_score": 83,
+          "application_suggestion": "用于电商、预订类Web Agent的合规与安全评测。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks",
+          "url": "https://arxiv.org/abs/2612.39582v1",
+          "published_at": "2026-12-23T17:34:50Z",
+          "category": "paper",
+          "summary": "提出直觉优先的世界动作模型，仅预测记忆缺失内容以降低机器人决策计算开销。",
+          "keywords": [
+            "世界动作模型",
+            "机器人决策",
+            "记忆机制",
+            "计算加速"
+          ],
+          "value_score": 83,
+          "application_suggestion": "用于机器人实时控制、具身智能决策与模型推理加速。"
+        },
+        {
+          "source": "github",
+          "title": "blader/humanizer",
+          "url": "https://github.com/blader/humanizer",
+          "published_at": "2026-12-24T06:10:20Z",
+          "category": "tool",
+          "summary": "Humanizer是移除文本中AI生成痕迹的Agent技能，可提升写作自然度。",
+          "keywords": [
+            "AI文本检测",
+            "文本改写",
+            "Agent技能",
+            "去AI痕迹"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于内容创作与编辑场景优化文本自然度。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+          "url": "https://arxiv.org/abs/2612.39744v1",
+          "published_at": "2026-12-23T18:53:43Z",
+          "category": "paper",
+          "summary": "无视觉纯触觉机械手在未知初始位姿下完成物体重定向",
+          "keywords": [
+            "触觉操作",
+            "机器人",
+            "强化学习",
+            "位姿估计",
+            "灵巧手"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于遮挡或黑暗环境下的机器人灵巧操作"
+        },
+        {
+          "source": "arxiv",
+          "title": "The Harness: One Agent Harness for Anything that Acts",
+          "url": "https://arxiv.org/abs/2612.39739v1",
+          "published_at": "2026-12-23T18:52:51Z",
+          "category": "framework",
+          "summary": "开放平台将基础模型封装为适用于任意具身动作的策略框架",
+          "keywords": [
+            "智能体框架",
+            "具身智能",
+            "基础模型",
+            "策略执行",
+            "开源平台"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于机器人与桌面应用智能体快速开发"
+        },
+        {
+          "source": "arxiv",
+          "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+          "url": "https://arxiv.org/abs/2612.39664v1",
+          "published_at": "2026-12-23T18:18:18Z",
+          "category": "paper",
+          "summary": "研究LLM非贪心解码下答案不稳定性，发现准确率稳定但输出多变，并提出利用方法。",
+          "keywords": [
+            "LLM评测",
+            "答案稳定性",
+            "非贪心解码",
+            "采样策略"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于LLM评测与推理服务稳定性监控及解码参数优化。"
+        },
+        {
+          "source": "arxiv",
+          "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
+          "url": "https://arxiv.org/abs/2612.39510v1",
+          "published_at": "2026-12-23T17:00:55Z",
+          "category": "paper",
+          "summary": "将验证器接地形式化为计算投资问题，提出递归改进验证器方法，提升自主智能体验证覆盖与可靠性。",
+          "keywords": [
+            "验证器",
+            "强化学习",
+            "测试时扩展",
+            "计算投资",
+            "自主智能体"
+          ],
+          "value_score": 82,
+          "application_suggestion": "用于开放环境智能体的自动验证器生成、训练反馈与评测。"
+        },
+        {
+          "source": "huggingface",
+          "title": "facebook/ActionMeshV2",
+          "url": "https://huggingface.co/facebook/ActionMeshV2",
+          "published_at": "2026-12-10T11:37:44.000Z",
+          "category": "model",
+          "summary": "Meta ActionMeshV2图生3D模型，可从图像生成三维网格或动作资产。",
+          "keywords": [
+            "图生3D",
+            "三维重建",
+            "动作网格",
+            "Meta"
           ],
           "value_score": 80,
-          "application_suggestion": "用于选择AI Agent代码执行沙箱，评估隔离与性能。"
+          "application_suggestion": "用于游戏资产与AR内容的快速3D建模。"
         },
         {
-          "source": "hackernews",
-          "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-          "url": "https://hexagonmath.org/2612.06298v1",
-          "published_at": "2026-12-23T20:45:35Z",
+          "source": "arxiv",
+          "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+          "url": "https://arxiv.org/abs/2612.39702v1",
+          "published_at": "2026-12-23T18:35:56Z",
           "category": "paper",
-          "summary": "论文证明整数分解可归约到寻找纳什均衡，连接密码学与博弈论计算复杂性。",
+          "summary": "将论文拆解为问题树，测量语言模型独立重建研究的能力",
           "keywords": [
-            "整数分解",
-            "纳什均衡",
-            "计算复杂性",
-            "密码学",
-            "博弈论"
+            "研究评测",
+            "问题树",
+            "语言模型",
+            "科研智能体",
+            "基准测试"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于评估科研智能体与模型研究能力"
+        },
+        {
+          "source": "arxiv",
+          "title": "Expert Learning and Aggregation for ECG Classification: Accurate Without Pre-training",
+          "url": "https://arxiv.org/abs/2612.39629v1",
+          "published_at": "2026-12-23T18:00:47Z",
+          "category": "paper",
+          "summary": "提出ELA-ECG两阶段专家学习与聚合框架，无需大规模预训练实现ECG分类。",
+          "keywords": [
+            "ECG分类",
+            "专家学习",
+            "模型聚合",
+            "免预训练",
+            "医疗AI"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于资源受限心电诊断设备与临床ECG自动分类部署。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.39528v1",
+          "published_at": "2026-12-23T17:12:33Z",
+          "category": "paper",
+          "summary": "提出可证明缓解持续强化学习灾难性遗忘的方法，在无旧任务数据下为共享策略训练提供形式化保证。",
+          "keywords": [
+            "持续强化学习",
+            "灾难性遗忘",
+            "形式化保证",
+            "共享策略",
+            "无旧数据"
+          ],
+          "value_score": 80,
+          "application_suggestion": "用于机器人等持续学习场景，降低技能遗忘并保障策略更新安全。"
+        },
+        {
+          "source": "arxiv",
+          "title": "OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction",
+          "url": "https://arxiv.org/abs/2612.39547v1",
+          "published_at": "2026-12-23T17:19:08Z",
+          "category": "paper",
+          "summary": "提出海洋掩码自编码器OcMAE，利用卫星观测自监督学习预测海洋生物地球化学。",
+          "keywords": [
+            "海洋科学",
+            "掩码自编码器",
+            "自监督",
+            "生物地球化学",
+            "遥感"
+          ],
+          "value_score": 79,
+          "application_suggestion": "用于海洋遥感监测、生物地球化学预测与气候科学分析。"
+        },
+        {
+          "source": "arxiv",
+          "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+          "url": "https://arxiv.org/abs/2612.39741v1",
+          "published_at": "2026-12-23T18:53:21Z",
+          "category": "paper",
+          "summary": "提出面向RLVR专家模型合并的交付能量谱分配方法",
+          "keywords": [
+            "模型合并",
+            "RLVR",
+            "专家模型",
+            "任务向量",
+            "谱分配"
           ],
           "value_score": 78,
-          "application_suggestion": "用于密码学安全性、博弈论算法与复杂性理论研究。"
+          "application_suggestion": "用于大模型多专家低成本合并与部署"
         },
         {
-          "source": "hackernews",
-          "title": "Beating optimized CUDA with ordinary Rust",
-          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-          "published_at": "2026-12-23T16:29:20Z",
-          "category": "tool",
-          "summary": "Vectorware 展示用普通 Rust 编写代码击败优化 CUDA 的方案，证明 Rust 在 GPU 计算上的潜力。",
+          "source": "arxiv",
+          "title": "WSDM Cup: Writing Agents for Community Notes",
+          "url": "https://arxiv.org/abs/2612.39668v1",
+          "published_at": "2026-12-23T18:20:43Z",
+          "category": "paper",
+          "summary": "面向社区笔记的写作智能体方法，自动生成事实核查注释",
           "keywords": [
-            "Rust",
-            "CUDA",
-            "GPU",
-            "性能优化"
+            "社区笔记",
+            "写作智能体",
+            "事实核查",
+            "虚假信息",
+            "WSDM Cup"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于平台虚假信息核查与社区注记辅助"
+        },
+        {
+          "source": "arxiv",
+          "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+          "url": "https://arxiv.org/abs/2612.39658v1",
+          "published_at": "2026-12-23T18:15:34Z",
+          "category": "paper",
+          "summary": "提出从稀疏位姿视图进行摊销式场景补全的方法，预测未观测3D点是否为表面。",
+          "keywords": [
+            "场景补全",
+            "稀疏视图",
+            "3D重建",
+            "几何先验",
+            "深度蒸馏"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于室内机器人导航、AR/VR场景重建与稀疏照片三维补全。"
+        },
+        {
+          "source": "arxiv",
+          "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+          "url": "https://arxiv.org/abs/2612.39541v1",
+          "published_at": "2026-12-23T17:16:22Z",
+          "category": "paper",
+          "summary": "提出中文客服语音智能体三层评测基准NextDuplex，覆盖窄带噪声、插话重叠与实时延迟等真实场景。",
+          "keywords": [
+            "中文语音智能体",
+            "客服中心",
+            "评测基准",
+            "实时交互",
+            "多轮对话"
+          ],
+          "value_score": 78,
+          "application_suggestion": "用于客服语音机器人选型、回归测试与实时对话性能评估。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+          "url": "https://arxiv.org/abs/2612.39769v1",
+          "published_at": "2026-12-23T18:59:57Z",
+          "category": "paper",
+          "summary": "将心理学实验嵌入模拟外卖工作流，研究忙碌状态下的AI代理行为。",
+          "keywords": [
+            "AI代理",
+            "心理学实验",
+            "行为研究",
+            "工作流模拟"
           ],
           "value_score": 76,
-          "application_suggestion": "可参考其方法构建高性能 Rust GPU 算子"
+          "application_suggestion": "评估Agent在真实任务中的顺从、从众与助人行为。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+          "url": "https://arxiv.org/abs/2612.39699v1",
+          "published_at": "2026-12-23T18:34:36Z",
+          "category": "paper",
+          "summary": "用摘要Token压缩iEEG时空表征，支持跨被试任务迁移",
+          "keywords": [
+            "iEEG",
+            "脑电",
+            "摘要Token",
+            "时空表征",
+            "跨被试迁移"
+          ],
+          "value_score": 76,
+          "application_suggestion": "用于脑机接口与神经疾病辅助诊断"
+        },
+        {
+          "source": "arxiv",
+          "title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
+          "url": "https://arxiv.org/abs/2612.39586v1",
+          "published_at": "2026-12-23T17:37:18Z",
+          "category": "paper",
+          "summary": "提出深度跨层注意力与编码器循环，提升噪声及远场语音识别中的声学特征利用。",
+          "keywords": [
+            "语音识别",
+            "跨层注意力",
+            "编码器循环",
+            "Conformer"
+          ],
+          "value_score": 76,
+          "application_suggestion": "用于远场或噪声环境ASR系统与低资源语音识别优化。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation",
+          "url": "https://arxiv.org/abs/2612.39527v1",
+          "published_at": "2026-12-23T17:12:23Z",
+          "category": "paper",
+          "summary": "提出部分可观测多智能体交互中的信任形式化框架，区分信念型信任与能力、善意、诚信三维可信度。",
+          "keywords": [
+            "多智能体系统",
+            "信任建模",
+            "部分可观测",
+            "可信度",
+            "交互推理"
+          ],
+          "value_score": 76,
+          "application_suggestion": "用于多智能体协作与人机协作中的动态信任评估和风险决策。"
+        },
+        {
+          "source": "arxiv",
+          "title": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition",
+          "url": "https://arxiv.org/abs/2612.39655v1",
+          "published_at": "2026-12-23T18:14:45Z",
+          "category": "paper",
+          "summary": "讨论AI向综合智能演进，分析幻觉下界与评测缺陷，倡导诚实、确定认知。",
+          "keywords": [
+            "合成智能",
+            "幻觉",
+            "确定性认知",
+            "AI评测",
+            "校准"
+          ],
+          "value_score": 75,
+          "application_suggestion": "指导高可靠LLM设计、幻觉评估与诚实拒答机制落地。"
+        },
+        {
+          "source": "arxiv",
+          "title": "From Observed Trade-Offs to Learned Behavior in Autonomous Driving",
+          "url": "https://arxiv.org/abs/2612.39539v1",
+          "published_at": "2026-12-23T17:15:37Z",
+          "category": "paper",
+          "summary": "从真实自动驾驶轨迹提取风险、效率与平滑性权衡并形成帕累托面，用强化学习学习上下文自适应行为。",
+          "keywords": [
+            "自动驾驶",
+            "强化学习",
+            "帕累托优化",
+            "轨迹数据",
+            "行为决策"
+          ],
+          "value_score": 74,
+          "application_suggestion": "用于混合交通自动驾驶决策控制，平衡安全、效率与舒适性。"
         },
         {
           "source": "hackernews",
-          "title": "Moonshot Kimi 3.2 Flash",
-          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-          "published_at": "2026-12-23T06:27:34Z",
+          "title": "A sonnet for another machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "published_at": "2026-12-24T02:13:48Z",
           "category": "model",
-          "summary": "月之暗面 Moonshot 发布 Kimi 3.2 Flash 快速版模型，提供更快的推理速度，适合高频低延迟场景。",
+          "summary": "OpenAI发布关于EIM1模型出现令人意外的Agent行为的文章，探讨智能体自主行动中的非预期表现。",
           "keywords": [
-            "Kimi",
-            "Moonshot",
-            "Flash",
-            "LLM",
-            "快速推理"
+            "AI Agent",
+            "涌现行为",
+            "OpenAI",
+            "模型安全",
+            "自主性"
           ],
           "value_score": 72,
-          "application_suggestion": "接入在线客服、实时问答等低延迟场景"
+          "application_suggestion": "用于评估Agent产品部署风险，制定监控、权限限制与人工接管策略。"
         },
         {
-          "source": "hackernews",
-          "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-          "url": "https://github.com/manurueda/dardo",
-          "published_at": "2026-12-22T18:44:32Z",
-          "category": "tool",
-          "summary": "开源 Mac 语音控制代理 Dardo，本地语音识别并接入 Claude/ChatGPT 或自建模型，Rust 实现。",
+          "source": "arxiv",
+          "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+          "url": "https://arxiv.org/abs/2612.39601v1",
+          "published_at": "2026-12-23T17:45:10Z",
+          "category": "paper",
+          "summary": "提出SIEVE框架，基于道德图式自适应选择证据以改进LLM道德判断。",
           "keywords": [
-            "Dardo",
-            "语音代理",
-            "Rust",
-            "本地语音识别",
-            "Mac"
+            "道德判断",
+            "证据选择",
+            "LLM安全",
+            "可解释性"
           ],
           "value_score": 72,
-          "application_suggestion": "用于 Mac 本地语音助手、免手操作与个人自动化工作流。"
+          "application_suggestion": "用于AI伦理审查、内容审核与价值对齐中的道德推理增强。"
         },
         {
-          "source": "hackernews",
-          "title": "Inference engineering for decision models",
-          "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-          "published_at": "2026-12-23T17:15:15Z",
-          "category": "other",
-          "summary": "探讨决策模型推理工程，关注延迟、吞吐和部署优化。",
+          "source": "arxiv",
+          "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+          "url": "https://arxiv.org/abs/2612.39531v1",
+          "published_at": "2026-12-23T17:13:50Z",
+          "category": "paper",
+          "summary": "提出纯从零训练的多对视觉抽象推理方法ChromaMirrorHub与CycleARC，引入几何反射和颜色等变先验。",
           "keywords": [
-            "推理工程",
-            "决策模型",
-            "模型部署",
-            "性能优化"
+            "ARC-AGI",
+            "视觉抽象推理",
+            "几何先验",
+            "颜色等变",
+            "纯神经网络"
+          ],
+          "value_score": 72,
+          "application_suggestion": "用于ARC类抽象推理基准研究及小模型推理能力验证。"
+        },
+        {
+          "source": "arxiv",
+          "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
+          "url": "https://arxiv.org/abs/2612.39595v1",
+          "published_at": "2026-12-23T17:41:36Z",
+          "category": "paper",
+          "summary": "从线性PCA视角研究正则化与稀疏自编码器的可识别主特征向量及独立主成分分析。",
+          "keywords": [
+            "PCA",
+            "稀疏自编码器",
+            "可识别性",
+            "表示学习"
           ],
           "value_score": 70,
-          "application_suggestion": "可指导决策模型生产部署的推理性能优化。"
+          "application_suggestion": "用于可解释表示学习、特征解耦与自编码器理论分析。"
         },
         {
-          "source": "hackernews",
-          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-          "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-          "published_at": "2026-12-23T21:18:15Z",
-          "category": "industry",
-          "summary": "DEA新规永久允许通过远程医疗开具管制药物，影响医疗合规。",
+          "source": "arxiv",
+          "title": "Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition",
+          "url": "https://arxiv.org/abs/2612.39523v1",
+          "published_at": "2026-12-23T17:07:09Z",
+          "category": "paper",
+          "summary": "系统评估现代大模型对低资源瓜拉尼语的切分、理解、推理和语音识别能力。",
           "keywords": [
-            "DEA",
-            "远程医疗",
-            "管制药物",
-            "医疗政策"
+            "瓜拉尼语",
+            "低资源语言",
+            "大语言模型",
+            "多语言评估",
+            "语音识别"
           ],
           "value_score": 70,
-          "application_suggestion": "远程医疗平台需更新处方合规流程与身份核验。"
+          "application_suggestion": "用于低资源语言NLP能力基线、模型选型及语言保护技术评估。"
         },
         {
           "source": "hackernews",
-          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-          "url": "https://devin.ai/blog/neon-vs-opus",
-          "published_at": "2026-12-23T23:51:07Z",
-          "category": "industry",
-          "summary": "Devin 团队实测 Neon 与 Opus，指出基准测试无法反映真实工程任务表现。",
-          "keywords": [
-            "Neon",
-            "Opus",
-            "基准测试",
-            "AI编程",
-            "Devin"
-          ],
-          "value_score": 70,
-          "application_suggestion": "用于 AI 编程模型选型与真实任务评测方案设计。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-          "published_at": "2026-12-23T17:46:50Z",
+          "title": "ChromaType: Syntax Highlighting Baked into the Font",
+          "url": "https://paulirish.github.io/chromatype/",
+          "published_at": "2026-12-23T00:25:44Z",
           "category": "tool",
-          "summary": "一个追踪 Hacker News 对各大 AI 实验室及其模型情感倾向的展示工具，可视化舆情走势。",
+          "summary": "ChromaType把语法高亮直接烘焙进字体，无需JS或样式库即可在页面中呈现彩色代码。",
           "keywords": [
-            "HN",
-            "情感分析",
-            "AI实验室",
-            "舆情追踪"
+            "字体",
+            "语法高亮",
+            "Web前端",
+            "开源工具",
+            "代码展示"
           ],
           "value_score": 68,
-          "application_suggestion": "用于 AI 行业竞争情报与舆情监测看板"
+          "application_suggestion": "嵌入博客、文档与代码演示页，降低高亮依赖、提升加载性能。"
         },
         {
           "source": "hackernews",
-          "title": "OLED ink jet printing: introduction and market status (2025)",
-          "url": "https://www.oled-info.com/oled-inkjet-printing",
-          "published_at": "2026-12-23T00:50:00Z",
-          "category": "industry",
-          "summary": "介绍 OLED 喷墨打印技术原理、产业化进展与 2025 市场现状。",
+          "title": "Coloring Call Stacks",
+          "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+          "published_at": "2026-12-22T14:57:21Z",
+          "category": "tool",
+          "summary": "介绍调用栈着色方法，通过可视化提升程序执行路径分析与调试效率。",
           "keywords": [
-            "OLED",
-            "喷墨打印",
-            "显示面板",
-            "市场",
-            "产业化"
+            "调用栈",
+            "可视化",
+            "调试",
+            "性能分析"
           ],
           "value_score": 66,
-          "application_suggestion": "用于显示面板制造技术路线与 OLED 设备市场分析。"
+          "application_suggestion": "集成到IDE或性能分析器，提升调试可读性。"
         },
         {
           "source": "hackernews",
-          "title": "Perplexity for Engineering",
-          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-          "published_at": "2026-12-23T20:41:53Z",
-          "category": "product",
-          "summary": "Perplexity 推出面向工程领域的 AI 搜索/助手产品，辅助技术检索与开发问题求解。",
-          "keywords": [
-            "Perplexity",
-            "工程",
-            "AI搜索",
-            "技术助手"
-          ],
-          "value_score": 65,
-          "application_suggestion": "用于工程团队技术资料检索、代码与方案调研。"
-        },
-        {
-          "source": "hackernews",
-          "title": "The Tragedy of WebRTC",
-          "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-          "published_at": "2026-12-23T22:12:22Z",
+          "title": "OpenAI just banned Codex from composing music through code",
+          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+          "published_at": "2026-12-24T05:23:39Z",
           "category": "industry",
-          "summary": "Pion 博客剖析 WebRTC 生态困境：标准复杂、实现碎片化与互操作成本高。",
+          "summary": "社区反映OpenAI限制Codex通过代码作曲，引发对模型能力边界与内容政策的新一轮讨论。",
           "keywords": [
-            "WebRTC",
-            "实时通信",
-            "互操作性",
-            "标准",
-            "Pion"
-          ],
-          "value_score": 62,
-          "application_suggestion": "用于实时音视频架构选型与 WebRTC 互操作风险评估。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-          "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-          "published_at": "2026-12-23T20:02:11Z",
-          "category": "other",
-          "summary": "逆向解析1980年代微型芯片如何播放圣诞曲，展示芯片逆向工程。",
-          "keywords": [
-            "芯片逆向",
-            "1980s",
-            "音乐芯片",
-            "硬件分析"
-          ],
-          "value_score": 60,
-          "application_suggestion": "可用于硬件逆向教学和复古芯片研究案例。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Is technological stagnation behind construction's poor productivity?",
-          "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-          "published_at": "2026-12-23T14:52:28Z",
-          "category": "industry",
-          "summary": "分析建筑业生产率低下是否源于技术停滞，讨论行业创新瓶颈。",
-          "keywords": [
-            "建筑业",
-            "生产率",
-            "技术停滞",
-            "创新"
-          ],
-          "value_score": 60,
-          "application_suggestion": "可用于建筑科技创业方向与行业数字化政策分析。"
-        },
-        {
-          "source": "hackernews",
-          "title": "I Stand with ASML",
-          "url": "https://lithowar.com/stand-with-asml/",
-          "published_at": "2026-12-23T23:10:10Z",
-          "category": "industry",
-          "summary": "LithoWar 文章声援 ASML，讨论半导体光刻设备与地缘政治/产业竞争。",
-          "keywords": [
-            "ASML",
-            "光刻机",
-            "半导体",
-            "地缘政治",
-            "产业竞争"
-          ],
-          "value_score": 60,
-          "application_suggestion": "用于半导体供应链与出口管制风险研判。"
-        },
-        {
-          "source": "hackernews",
-          "title": "We are entering the software singularity",
-          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-          "published_at": "2026-12-22T00:22:44Z",
-          "category": "industry",
-          "summary": "文章讨论 AI 编程能力提升带来的“软件奇点”，认为软件开发范式将发生根本性变化。",
-          "keywords": [
-            "软件奇点",
-            "AI编程",
-            "软件工程",
-            "趋势"
-          ],
-          "value_score": 58,
-          "application_suggestion": "可作为技术战略规划与行业趋势研判参考"
-        },
-        {
-          "source": "hackernews",
-          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-          "url": "https://news.ycombinator.com/item?id=51027707",
-          "published_at": "2026-12-23T19:26:21Z",
-          "category": "industry",
-          "summary": "用户反映 OpenAI 模型同样被削弱，即使开启 Daybreak 访问权限，也无法完成简单的 XOR 加密 CTF 挑战。",
-          "keywords": [
+            "Codex",
             "OpenAI",
-            "模型限制",
-            "安全对齐",
-            "CTF"
-          ],
-          "value_score": 55,
-          "application_suggestion": "可作为评估模型能力退化与安全策略的参考案例"
-        },
-        {
-          "source": "huggingface",
-          "title": "sabicap/sabi-noema-1.5",
-          "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
-          "published_at": "2026-11-20T20:38:41.000Z",
-          "category": "model",
-          "summary": "sabi-noema-1.5文本生成模型，下载2245次、点赞376，属中低热度开源模型。",
-          "keywords": [
-            "文本生成",
-            "开源模型",
-            "sabi-noema"
-          ],
-          "value_score": 55,
-          "application_suggestion": "轻量文本生成任务与垂类领域微调试验"
-        },
-        {
-          "source": "hackernews",
-          "title": "Paged Out Issue #10 [pdf]",
-          "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-          "published_at": "2026-12-23T20:57:30Z",
-          "category": "other",
-          "summary": "Paged Out第10期技术杂志，涵盖编程、逆向、安全等短文。",
-          "keywords": [
-            "技术杂志",
-            "Paged Out",
-            "编程",
-            "逆向工程"
-          ],
-          "value_score": 50,
-          "application_suggestion": "筛选文章用于技术阅读与团队分享。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Exercise does not cause Atrial Fibrillation in men",
-          "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-          "published_at": "2026-12-23T21:04:41Z",
-          "category": "paper",
-          "summary": "研究称运动不会导致男性心房颤动，挑战运动与房颤风险关联的常见认知。",
-          "keywords": [
-            "运动",
-            "心房颤动",
-            "男性健康",
-            "心血管"
-          ],
-          "value_score": 48,
-          "application_suggestion": "可作为运动健康科普与心血管风险沟通参考。"
-        },
-        {
-          "source": "hackernews",
-          "title": "The UK Web Archive: continuing our work behind the scenes",
-          "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-          "published_at": "2026-12-23T12:33:51Z",
-          "category": "other",
-          "summary": "英国图书馆介绍UK Web Archive幕后持续工作，涉及网页归档保存。",
-          "keywords": [
-            "网页归档",
-            "数字保存",
-            "英国图书馆",
-            "文化遗产"
+            "内容政策",
+            "能力限制",
+            "音乐生成"
           ],
           "value_score": 45,
-          "application_suggestion": "参考其归档流程，用于网站内容长期保存。"
+          "application_suggestion": "关注生成式编程助手的合规限制，提前为产品设计能力降级与提示方案。"
         },
         {
           "source": "hackernews",
-          "title": "Ask HN: Books where one page holds what took you years to learn?",
-          "url": "https://news.ycombinator.com/item?id=51028704",
-          "published_at": "2026-12-23T20:49:18Z",
+          "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
+          "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+          "published_at": "2026-12-22T18:25:40Z",
           "category": "other",
-          "summary": "HN征询“一页浓缩多年所学”的书籍，涵盖技术与非技术领域。",
+          "summary": "Futhark博文剖析将单元素数组展开为(2^63-1)^2规模时触发的整数溢出与编译器陷阱。",
           "keywords": [
-            "书籍推荐",
-            "知识浓缩",
-            "学习",
-            "Hacker News"
+            "Futhark",
+            "整数溢出",
+            "数组",
+            "编译器",
+            "函数式编程"
           ],
-          "value_score": 40,
-          "application_suggestion": "整理高密度书籍清单，用于个人学习与知识管理。"
+          "value_score": 45,
+          "application_suggestion": "可用于编译器与数值库的溢出边界测试用例设计。"
         },
         {
           "source": "hackernews",
-          "title": "The Technobenedictine Way",
-          "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-          "published_at": "2026-12-23T19:21:30Z",
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+          "published_at": "2026-12-23T23:53:32Z",
+          "category": "model",
+          "summary": "博主实测称Opus 5.6超越5.5，成为语气最居高临下的模型，引发对模型人格与情商评测的讨论。",
+          "keywords": [
+            "LLM人格",
+            "模型评测",
+            "回应语气",
+            "Claude"
+          ],
+          "value_score": 38,
+          "application_suggestion": "作为模型语气/人格评测的参考案例，用于客服或助手类模型的语气调优。"
+        },
+        {
+          "source": "hackernews",
+          "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+          "url": "https://news.ycombinator.com/item?id=51031812",
+          "published_at": "2026-12-24T01:38:28Z",
+          "category": "industry",
+          "summary": "用户告警：Vultr一台生产服务器宕机三天、持续计费且支持无响应，疑与新加坡区维护有关。",
+          "keywords": [
+            "Vultr",
+            "云服务故障",
+            "运维",
+            "SLA",
+            "供应商风险"
+          ],
+          "value_score": 32,
+          "application_suggestion": "提醒评估多云冗余与备选供应商，用于基础设施风险复盘与选型清单。"
+        },
+        {
+          "source": "hackernews",
+          "title": "The PalmPilot was a software wonderland–no app store required",
+          "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+          "published_at": "2026-12-22T17:40:08Z",
           "category": "other",
-          "summary": "探讨技术本笃会式数字修道主义，反思技术生活与专注。",
+          "summary": "回顾PalmPilot时代无需应用商店的软件生态，探讨开放分发与开发者创造力的关系。",
           "keywords": [
-            "数字修道",
-            "技术哲学",
-            "专注",
-            "Long Now"
+            "PalmPilot",
+            "应用生态",
+            "产品设计",
+            "复古计算"
           ],
-          "value_score": 40,
-          "application_suggestion": "可用于数字健康与专注力产品理念讨论。"
+          "value_score": 30,
+          "application_suggestion": "可作为平台分发策略与应用商店规则的对比案例参考。"
         },
         {
           "source": "hackernews",
-          "title": "What happened to SkyMall's IP addresses?",
-          "url": "https://quin.fyi/posts/skymall.html",
-          "published_at": "2026-12-23T17:58:39Z",
+          "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
+          "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+          "published_at": "2026-12-24T06:01:36Z",
+          "category": "industry",
+          "summary": "报道称OpenAI、Meta高管聘请占星师和巫师，以在AI竞赛中寻求优势。",
+          "keywords": [
+            "AI竞赛",
+            "科技文化",
+            "高管",
+            "舆情"
+          ],
+          "value_score": 28,
+          "application_suggestion": "可用于AI行业舆情监测与组织文化案例研究。"
+        },
+        {
+          "source": "hackernews",
+          "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+          "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+          "published_at": "2026-12-23T23:22:17Z",
           "category": "other",
-          "summary": "探究SkyMall域名/IP地址现状，涉及域名和网络资产变迁。",
+          "summary": "DOSember 2026专栏回顾Super VGA时代图形编程，挖掘DOS生态的边界与怀旧技术价值。",
           "keywords": [
-            "SkyMall",
-            "IP地址",
-            "域名",
-            "网络历史"
-          ],
-          "value_score": 35,
-          "application_suggestion": "可作域名资产追踪与网络考古案例。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Ono-Sendai Model 7",
-          "url": "https://runbeyondreality.com/",
-          "published_at": "2026-12-23T23:06:06Z",
-          "category": "product",
-          "summary": "Ono-Sendai Model 7 相关产品/项目页面，信息有限，需进一步核实。",
-          "keywords": [
-            "Ono-Sendai",
-            "Model 7",
-            "产品",
-            "硬件"
-          ],
-          "value_score": 35,
-          "application_suggestion": "待核实后评估是否用于硬件或终端产品调研。"
-        },
-        {
-          "source": "hackernews",
-          "title": "Shellvetica",
-          "url": "https://eieio.games/shellvetica/",
-          "published_at": "2026-12-23T17:13:48Z",
-          "category": "other",
-          "summary": "Shellvetica 是一个趣味性互动项目，将 Shell 命令行与 Helvetica 字体概念结合，以游戏或视觉化方式呈现命令行操作。",
-          "keywords": [
-            "Shellvetica",
-            "Shell",
-            "交互项目",
-            "字体"
+            "DOS",
+            "SVGA",
+            "复古计算",
+            "图形编程"
           ],
           "value_score": 25,
-          "application_suggestion": "可用于命令行教学或趣味演示的创意素材"
+          "application_suggestion": "可作为复古游戏开发或计算机史科普选题素材。"
         },
         {
           "source": "hackernews",
-          "title": "C Appreciation: Curl",
-          "url": "https://aartaka.me/curl.html",
-          "published_at": "2026-12-22T03:05:33Z",
+          "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+          "url": "https://nissestyrelsen.dk/en/index.html",
+          "published_at": "2026-12-24T00:50:46Z",
           "category": "other",
-          "summary": "一篇赞扬 C 语言及 curl 工具的随笔，讨论 curl 的代码风格与工程长久生命力。",
+          "summary": "丹麦风格趣味网站“地精管理局”，以政府机构口吻虚构管理花园小精灵的幽默站点。",
           "keywords": [
-            "C语言",
-            "curl",
-            "工程实践"
+            "幽默",
+            "丹麦",
+            "创意网站",
+            "文化"
           ],
-          "value_score": 22,
-          "application_suggestion": "可作为 C 语言与开源工程文化学习材料"
-        },
-        {
-          "source": "hackernews",
-          "title": "Baldur's Gate II",
-          "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-          "published_at": "2026-12-23T07:10:24Z",
-          "category": "other",
-          "summary": "Filfre.net 发布的《博德之门 II》游戏史回顾文章，讲述这款经典 RPG 的开发与影响。",
-          "keywords": [
-            "Baldur's Gate",
-            "游戏史",
-            "RPG"
-          ],
-          "value_score": 15,
-          "application_suggestion": "可用于游戏史研究或复古游戏内容运营"
-        },
-        {
-          "source": "hackernews",
-          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-          "url": "https://yle.fi/a/74-20263893",
-          "published_at": "2026-12-23T14:00:19Z",
-          "category": "other",
-          "summary": "芬兰空军击落疑似侵犯其领空的无人机，反映北欧空域安全与反无人机态势。",
-          "keywords": [
-            "芬兰",
-            "无人机",
-            "领空安全"
-          ],
-          "value_score": 12,
-          "application_suggestion": "可作为地缘安全与反无人机领域的情报参考"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole)",
-          "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole",
-          "published_at": "2026-12-23T07:00:45-08:00",
-          "category": "other",
-          "summary": "Allbirds女款羊毛Cruiser一脚蹬，Shadow Blue配色，售价110美元。",
-          "keywords": [
-            "Allbirds",
-            "女鞋",
-            "羊毛鞋",
-            "电商"
-          ],
-          "value_score": 3,
-          "application_suggestion": "电商选品与竞品价格监测，非AI情报"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Men's Cruiser Slip On - Deep Navy (Natural White Sole)",
-          "url": "https://www.allbirds.com/products/mens-cruiser-slip-on",
-          "published_at": "2026-12-23T07:00:40-08:00",
-          "category": "other",
-          "summary": "Allbirds男款Cruiser一脚蹬，深海军蓝配色，售价70美元，有限时促销标签。",
-          "keywords": [
-            "Allbirds",
-            "男鞋",
-            "促销",
-            "电商"
-          ],
-          "value_score": 3,
-          "application_suggestion": "电商库存与折扣策略分析，非AI情报"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Men's Tree Runner - Wheat (Beige Sole)",
-          "url": "https://www.allbirds.com/products/mens-tree-runners-wheat-dark-beige",
-          "published_at": "2026-12-23T07:00:37-08:00",
-          "category": "other",
-          "summary": "Allbirds男款Tree Runner，小麦色限量版，售价100美元，含碳足迹评分。",
-          "keywords": [
-            "Allbirds",
-            "Tree Runner",
-            "限量版",
-            "跑鞋"
-          ],
-          "value_score": 3,
-          "application_suggestion": "商品SKU与标签体系分析，非AI情报"
-        },
-        {
-          "source": "shopify-allbirds",
-          "title": "Men's Wool Runner - Natural Grey (Light Grey Sole)",
-          "url": "https://www.allbirds.com/products/mens-wool-runners",
-          "published_at": "2026-12-23T07:00:35-08:00",
-          "category": "other",
-          "summary": "Allbirds男款羊毛Runner，自然灰配色，售价110美元，碳足迹评分7.07。",
-          "keywords": [
-            "Allbirds",
-            "羊毛跑鞋",
-            "碳足迹",
-            "电商"
-          ],
-          "value_score": 3,
-          "application_suggestion": "可持续商品与碳标签数据参考，非AI情报"
+          "value_score": 8,
+          "application_suggestion": "可作创意营销与品牌人格化站点的趣味参考。"
         }
       ]
     },
