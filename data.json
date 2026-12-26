@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:20:38.599Z",
+  "generated_at": "2026-12-26T06:49:18.865Z",
   "collected": 140,
   "published": 0,
   "items": [],
@@ -8,15 +8,15 @@
     "total_collected": 140,
     "published": 0,
     "analyzed_ok": 0,
-    "pending": 11,
+    "pending": 3,
     "source_distribution": {},
     "category_distribution": {},
     "collected_source_distribution": {
       "arxiv": 30,
       "github": 30,
       "hackernews": 30,
-      "huggingface": 28,
-      "shopify-allbirds": 22
+      "huggingface": 29,
+      "shopify-allbirds": 21
     },
     "collected_category_distribution": {
       "other": 140
@@ -51,7 +51,7 @@
       "enabled": true,
       "endpoint_host": "huggingface.co",
       "limit": 30,
-      "collected_count": 28
+      "collected_count": 29
     },
     {
       "id": "arxiv",
@@ -91,12 +91,12 @@
       "enabled": true,
       "endpoint_host": "www.allbirds.com",
       "limit": 30,
-      "collected_count": 22
+      "collected_count": 21
     }
   ],
   "status": {
-    "generated_at": "2026-12-26T06:20:38.599Z",
-    "last_run_at": "2026-12-26T06:20:12.644Z",
+    "generated_at": "2026-12-26T06:49:18.865Z",
+    "last_run_at": "2026-12-26T06:49:01.265Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -107,18 +107,18 @@
     "llm_success_rate": 0.0,
     "total": 140,
     "analyzed_ok": 0,
-    "pending": 11,
+    "pending": 3,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 129,
-      "pending_llm": 11
+      "duplicate_history": 137,
+      "pending_llm": 3
     },
     "by_source": {
       "arxiv": 30,
       "github": 30,
       "hackernews": 30,
-      "huggingface": 28,
-      "shopify-allbirds": 22
+      "huggingface": 29,
+      "shopify-allbirds": 21
     },
     "provider": "",
     "model": "",
@@ -135,7 +135,7 @@
   "history": [
     {
       "date": "2026-12-26",
-      "generated_at": "2026-12-26T06:20:38.599Z",
+      "generated_at": "2026-12-26T06:49:18.865Z",
       "total": 140,
       "published": 0,
       "items": []
