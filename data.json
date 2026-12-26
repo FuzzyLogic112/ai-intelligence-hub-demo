@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:06:38.935Z",
+  "generated_at": "2026-12-26T00:25:33.169Z",
   "collected": 140,
   "published": 0,
   "items": [],
@@ -8,7 +8,7 @@
     "total_collected": 140,
     "published": 0,
     "analyzed_ok": 0,
-    "pending": 4,
+    "pending": 37,
     "source_distribution": {},
     "category_distribution": {},
     "collected_source_distribution": {
@@ -95,8 +95,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-25T07:06:38.935Z",
-    "last_run_at": "2026-12-25T07:06:26.493Z",
+    "generated_at": "2026-12-26T00:25:33.169Z",
+    "last_run_at": "2026-12-26T00:24:43.921Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -107,11 +107,11 @@
     "llm_success_rate": 0.0,
     "total": 140,
     "analyzed_ok": 0,
-    "pending": 4,
+    "pending": 37,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 136,
-      "pending_llm": 4
+      "duplicate_history": 103,
+      "pending_llm": 37
     },
     "by_source": {
       "arxiv": 30,
@@ -133,6 +133,13 @@
     "cost_note": "公开数据不包含账单明细；实际 Token 与实际费用仅在私有运行状态提供时展示，估算值会明确标注。"
   },
   "history": [
+    {
+      "date": "2026-12-26",
+      "generated_at": "2026-12-26T00:25:33.169Z",
+      "total": 140,
+      "published": 0,
+      "items": []
+    },
     {
       "date": "2026-12-25",
       "generated_at": "2026-12-25T07:06:38.935Z",
@@ -1928,47 +1935,6 @@
           ],
           "value_score": 20,
           "application_suggestion": "监控服务状态，稍后重试或联系苹果支持。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "generated_at": "2026-12-12T15:09:31.382Z",
-      "total": 140,
-      "published": 2,
-      "items": [
-        {
-          "source": "github",
-          "title": "unslothai/unsloth",
-          "url": "https://github.com/unslothai/unsloth",
-          "published_at": "2026-12-12T15:06:15Z",
-          "category": "framework",
-          "summary": "Unsloth 提供本地 UI 运行和训练大语言模型与扩散模型，支持 GGUF、MLX 及多种新模型。",
-          "keywords": [
-            "Unsloth",
-            "LLM训练",
-            "本地UI",
-            "扩散模型",
-            "GGUF"
-          ],
-          "value_score": 92,
-          "application_suggestion": "本地低资源微调与快速模型实验部署。"
-        },
-        {
-          "source": "hackernews",
-          "title": "What are your favorite niche books?",
-          "url": "https://news.ycombinator.com/item?id=50865757",
-          "published_at": "2026-12-12T14:19:14Z",
-          "category": "other",
-          "summary": "Hacker News 讨论冷门但极具趣味的书籍，涉及虚构、哲学与学科学习。",
-          "keywords": [
-            "冷门书籍",
-            "阅读推荐",
-            "跨学科",
-            "Hacker News"
-          ],
-          "value_score": 25,
-          "application_suggestion": "可用于生成冷门书单或阅读内容选题。"
         }
       ]
     }
