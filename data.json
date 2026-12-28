@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:25:53.950Z",
+  "generated_at": "2026-12-28T07:04:31.152Z",
   "collected": 140,
   "published": 0,
   "items": [],
@@ -8,7 +8,7 @@
     "total_collected": 140,
     "published": 0,
     "analyzed_ok": 0,
-    "pending": 56,
+    "pending": 53,
     "source_distribution": {},
     "category_distribution": {},
     "collected_source_distribution": {
@@ -95,8 +95,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-28T00:25:53.950Z",
-    "last_run_at": "2026-12-28T00:24:38.511Z",
+    "generated_at": "2026-12-28T07:04:31.152Z",
+    "last_run_at": "2026-12-28T07:03:17.149Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -107,11 +107,11 @@
     "llm_success_rate": 0.0,
     "total": 140,
     "analyzed_ok": 0,
-    "pending": 56,
+    "pending": 53,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 84,
-      "pending_llm": 56
+      "duplicate_history": 87,
+      "pending_llm": 53
     },
     "by_source": {
       "arxiv": 30,
@@ -135,7 +135,7 @@
   "history": [
     {
       "date": "2026-12-28",
-      "generated_at": "2026-12-28T00:25:53.950Z",
+      "generated_at": "2026-12-28T07:04:31.152Z",
       "total": 140,
       "published": 0,
       "items": []
