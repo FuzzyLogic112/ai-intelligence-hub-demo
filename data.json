@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:46:55.889Z",
+  "generated_at": "2026-12-30T00:26:22.467Z",
   "collected": 140,
   "published": 0,
   "items": [],
@@ -8,7 +8,7 @@
     "total_collected": 140,
     "published": 0,
     "analyzed_ok": 0,
-    "pending": 37,
+    "pending": 95,
     "source_distribution": {},
     "category_distribution": {},
     "collected_source_distribution": {
@@ -95,8 +95,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-29T07:46:55.889Z",
-    "last_run_at": "2026-12-29T07:46:05.939Z",
+    "generated_at": "2026-12-30T00:26:22.467Z",
+    "last_run_at": "2026-12-30T00:24:20.666Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -107,11 +107,11 @@
     "llm_success_rate": 0.0,
     "total": 140,
     "analyzed_ok": 0,
-    "pending": 37,
+    "pending": 95,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 103,
-      "pending_llm": 37
+      "duplicate_history": 45,
+      "pending_llm": 95
     },
     "by_source": {
       "arxiv": 30,
@@ -133,6 +133,13 @@
     "cost_note": "公开数据不包含账单明细；实际 Token 与实际费用仅在私有运行状态提供时展示，估算值会明确标注。"
   },
   "history": [
+    {
+      "date": "2026-12-30",
+      "generated_at": "2026-12-30T00:26:22.467Z",
+      "total": 140,
+      "published": 0,
+      "items": []
+    },
     {
       "date": "2026-12-29",
       "generated_at": "2026-12-29T07:46:55.889Z",
@@ -1034,31 +1041,6 @@
           ],
           "value_score": 35,
           "application_suggestion": "可作动画/影视标题字体与字幕排版参考。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "generated_at": "2026-12-16T11:58:25.549Z",
-      "total": 140,
-      "published": 1,
-      "items": [
-        {
-          "source": "github",
-          "title": "unslothai/unsloth",
-          "url": "https://github.com/unslothai/unsloth",
-          "published_at": "2026-12-16T11:57:05Z",
-          "category": "tool",
-          "summary": "Unsloth 提供本地化界面，可快速运行与训练大语言模型及扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等，GitHub 星标 8.4 万。",
-          "keywords": [
-            "Unsloth",
-            "本地训练",
-            "微调",
-            "GGUF",
-            "扩散模型"
-          ],
-          "value_score": 88,
-          "application_suggestion": "在本地低显存环境中微调开源大模型与扩散模型，适合作为私有化训练与推理的入门工具。"
         }
       ]
     }
