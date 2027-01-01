@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:30:19.657Z",
+  "generated_at": "2027-01-01T00:25:49.650Z",
   "collected": 140,
   "published": 0,
   "items": [],
@@ -8,7 +8,7 @@
     "total_collected": 140,
     "published": 0,
     "analyzed_ok": 0,
-    "pending": 33,
+    "pending": 67,
     "source_distribution": {},
     "category_distribution": {},
     "collected_source_distribution": {
@@ -95,8 +95,8 @@
     }
   ],
   "status": {
-    "generated_at": "2026-12-31T07:30:19.657Z",
-    "last_run_at": "2026-12-31T07:29:29.821Z",
+    "generated_at": "2027-01-01T00:25:49.650Z",
+    "last_run_at": "2027-01-01T00:24:22.286Z",
     "next_run_at": "",
     "schedule_label": "每日 08:17 (Asia/Shanghai)",
     "workflow_status": "success",
@@ -107,11 +107,11 @@
     "llm_success_rate": 0.0,
     "total": 140,
     "analyzed_ok": 0,
-    "pending": 33,
+    "pending": 67,
     "invalid": 0,
     "by_status": {
-      "duplicate_history": 107,
-      "pending_llm": 33
+      "duplicate_history": 73,
+      "pending_llm": 67
     },
     "by_source": {
       "arxiv": 30,
@@ -133,6 +133,13 @@
     "cost_note": "公开数据不包含账单明细；实际 Token 与实际费用仅在私有运行状态提供时展示，估算值会明确标注。"
   },
   "history": [
+    {
+      "date": "2027-01-01",
+      "generated_at": "2027-01-01T00:25:49.650Z",
+      "total": 140,
+      "published": 0,
+      "items": []
+    },
     {
       "date": "2026-12-31",
       "generated_at": "2026-12-31T07:30:19.657Z",
@@ -462,49 +469,6 @@
           ],
           "value_score": 28,
           "application_suggestion": "可用于城市短途出行与低价电动车市场竞品分析"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "generated_at": "2026-12-18T05:59:20.395Z",
-      "total": 140,
-      "published": 2,
-      "items": [
-        {
-          "source": "github",
-          "title": "unslothai/unsloth",
-          "url": "https://github.com/unslothai/unsloth",
-          "published_at": "2026-12-18T05:55:32Z",
-          "category": "framework",
-          "summary": "Unsloth：本地运行与训练LLM及扩散模型，支持GGUF、MLX与多种新架构，8.4万星。",
-          "keywords": [
-            "LLM微调",
-            "Unsloth",
-            "GGUF",
-            "MLX",
-            "本地部署",
-            "扩散模型"
-          ],
-          "value_score": 90,
-          "application_suggestion": "用于低成本本地微调大模型与扩散模型，适合企业私有化训练流水线。"
-        },
-        {
-          "source": "huggingface",
-          "title": "apple/FLiTo",
-          "url": "https://huggingface.co/apple/FLiTo",
-          "published_at": "2026-12-14T20:22:01.000Z",
-          "category": "model",
-          "summary": "苹果开源FLiTo图像转3D模型，支持从单张图像生成三维资产，获较高关注。",
-          "keywords": [
-            "image-to-3D",
-            "Apple",
-            "FLiTo",
-            "三维生成",
-            "开源模型"
-          ],
-          "value_score": 74,
-          "application_suggestion": "可用于电商商品3D建模、AR/VR内容生成与游戏资产快速制作。"
         }
       ]
     }
